@@ -1,5 +1,5 @@
 /** Datos globales del sitio, compartidos por metadata, JSON-LD y componentes. */
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://web10-seven.vercel.app").replace(/\/$/, "");
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://dosstudiomarketing.com").replace(/\/$/, "");
 
 export const contact = {
   email: "wearedosstudio@gmail.com",
