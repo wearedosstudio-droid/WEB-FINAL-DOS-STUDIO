@@ -37,22 +37,13 @@ export default function ContactForm() {
     const data = Object.fromEntries(new FormData(form).entries());
 
     try {
-      // FormSubmit reenvía el formulario por email a contact.email (sin cuenta ni claves).
-      // La primera vez envía un email de activación que hay que confirmar.
-      const res = await fetch(`https://formsubmit.co/ajax/${contact.email}`, {
+      const res = await fetch("/api/contact", {
         method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          ...data,
-          _subject: `Nuevo lead web: ${data.name ?? ""}${data.company ? ` (${data.company})` : ""}`,
-          _template: "table",
-        }),
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
       });
 
-      const json = await res.json().catch(() => null);
-      if (!res.ok || json?.success === false || json?.success === "false") {
-        throw new Error("request-failed");
-      }
+      if (!res.ok) throw new Error("request-failed");
       setStatus("success");
       form.reset();
     } catch {
@@ -108,8 +99,6 @@ export default function ContactForm() {
           onSubmit={handleSubmit}
           className="space-y-5 rounded-[2rem] border border-line bg-paper p-6 shadow-[0_30px_80px_-60px_rgba(20,18,42,0.6)] md:p-10"
         >
-          {/* Campo trampa anti-spam: invisible para personas, los bots lo rellenan */}
-          <input type="text" name="_honey" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
           {plan && (
             <div className="flex items-start justify-between gap-4 rounded-2xl bg-violet-soft p-4">
               <div>
