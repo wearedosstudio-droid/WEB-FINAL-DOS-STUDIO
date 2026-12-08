@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { CONSENT_EVENT } from "./GoogleTagManager";
 
 const STORAGE_KEY = "dos-studio-cookie-consent";
 
@@ -20,6 +21,7 @@ export default function CookieBanner() {
   function decide(value: "accepted" | "rejected") {
     try {
       window.localStorage.setItem(STORAGE_KEY, value);
+      window.dispatchEvent(new Event(CONSENT_EVENT));
     } catch {
       // si el navegador bloquea localStorage, simplemente no persistimos la elección
     }
