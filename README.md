@@ -53,8 +53,10 @@ versión del PDF, sustituye también `public/portfolio/dos-studio-portfolio-2026
 ## Dominio
 
 La URL usada en SEO (canonical, sitemap, Open Graph) se toma de la variable
-`NEXT_PUBLIC_SITE_URL` (por defecto `https://dosstudiomarketing.com`). Cuando
-tengáis dominio propio, añádela en Vercel → Settings → Environment Variables.
+`NEXT_PUBLIC_SITE_URL` (por defecto `https://www.dosstudiomarketing.com`). Debe
+ser siempre la versión **con www**: la versión sin www redirige a ella y es la
+propiedad verificada en Search Console. Si definís la variable en Vercel,
+usad exactamente ese valor.
 
 ## Datos de contacto
 

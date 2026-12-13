@@ -1,15 +1,27 @@
+import { pricingPosts } from "./blog-pricing";
+
+/** Bloque de contenido de un artículo: párrafo, subtítulo, lista o llamada a la acción. */
+export type ContentBlock =
+  | string
+  | { type: "h2"; text: string }
+  | { type: "ul"; items: string[] }
+  | { type: "cta"; text: string; href: string; label: string };
+
 export type BlogPost = {
   slug: string;
   title: string;
+  /** Título para buscadores, si difiere del H1. */
+  seoTitle?: string;
   excerpt: string;
   category: string;
   date: string;
   readTime: string;
   variant: number;
-  content: string[];
+  content: ContentBlock[];
 };
 
 export const blogPosts: BlogPost[] = [
+  ...pricingPosts,
   {
     slug: "como-elegir-el-canal-de-adquisicion-adecuado",
     title: "Cómo elegir el canal de adquisición adecuado para tu negocio",

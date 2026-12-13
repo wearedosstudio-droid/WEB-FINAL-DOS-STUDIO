@@ -5,7 +5,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Container from "@/components/ui/Container";
 import AbstractVisual from "@/components/ui/AbstractVisual";
-import { blogPosts, getPostBySlug } from "@/lib/blog";
+import JsonLd, { breadcrumbJsonLd } from "@/components/seo/JsonLd";
+import { blogPosts, getPostBySlug, type ContentBlock } from "@/lib/blog";
+import { siteUrl } from "@/lib/site";
 
 export function generateStaticParams() {
   return blogPosts.map((post) => ({ slug: post.slug }));
@@ -19,9 +21,46 @@ export function generateMetadata({
   const post = getPostBySlug(params.slug);
   if (!post) return {};
   return {
-    title: post.title,
+    title: { absolute: `${post.seoTitle ?? post.title} · Dos Studio` },
     description: post.excerpt,
+    alternates: { canonical: `/blog/${post.slug}` },
+    openGraph: {
+      type: "article",
+      title: post.title,
+      description: post.excerpt,
+      url: `/blog/${post.slug}`,
+      publishedTime: post.date,
+    },
   };
+}
+
+function Block({ block }: { block: ContentBlock }) {
+  if (typeof block === "string") {
+    return <p className="text-[1.05rem] leading-relaxed text-ink">{block}</p>;
+  }
+  if (block.type === "h2") {
+    return <h2 className="!mt-12 font-display text-2xl font-bold tracking-tight">{block.text}</h2>;
+  }
+  if (block.type === "ul") {
+    return (
+      <ul className="space-y-3">
+        {block.items.map((item) => (
+          <li key={item} className="flex gap-3 text-[1.05rem] leading-relaxed text-ink">
+            <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-violet" />
+            <span>{item}</span>
+          </li>
+        ))}
+      </ul>
+    );
+  }
+  return (
+    <div className="!mt-12 rounded-2xl bg-midnight p-7 text-white">
+      <p className="leading-relaxed text-white/85">{block.text}</p>
+      <Link href={block.href} className="btn-light mt-5">
+        {block.label} <span aria-hidden="true">→</span>
+      </Link>
+    </div>
+  );
 }
 
 function formatDate(iso: string) {
@@ -77,10 +116,8 @@ export default function BlogPostPage({
             </div>
 
             <div className="mx-auto mt-12 max-w-2xl space-y-6">
-              {post.content.map((paragraph, i) => (
-                <p key={i} className="text-[1.05rem] leading-relaxed text-ink">
-                  {paragraph}
-                </p>
+              {post.content.map((block, i) => (
+                <Block key={i} block={block} />
               ))}
             </div>
 
@@ -94,9 +131,9 @@ export default function BlogPostPage({
               </p>
               <Link
                 href="/contacto"
-                className="mt-5 inline-block rounded-full bg-ink px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-violet"
+                className="mt-5 inline-block rounded-full bg-violet px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-violet-deep"
               >
-                Escríbenos
+                Agendar una llamada
               </Link>
             </div>
           </Container>
@@ -126,6 +163,30 @@ export default function BlogPostPage({
             </div>
           </Container>
         </section>
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "BlogPosting",
+            headline: post.title,
+            description: post.excerpt,
+            datePublished: post.date,
+            inLanguage: "es-ES",
+            mainEntityOfPage: `${siteUrl}/blog/${post.slug}`,
+            author: { "@type": "Organization", name: "Dos Studio", url: siteUrl },
+            publisher: {
+              "@type": "Organization",
+              name: "Dos Studio",
+              logo: { "@type": "ImageObject", url: `${siteUrl}/brand/isotype.png` },
+            },
+          }}
+        />
+        <JsonLd
+          data={breadcrumbJsonLd([
+            ["Inicio", "/"],
+            ["Blog", "/blog"],
+            [post.title, `/blog/${post.slug}`],
+          ])}
+        />
       </main>
       <Footer />
     </>
