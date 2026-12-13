@@ -98,25 +98,29 @@ export default function Hero() {
 
         <Container className="relative grid items-center gap-14 pb-16 pt-16 md:pb-24 md:pt-24 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
-            <motion.span
-              initial={{ opacity: 0, y: 12 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, ease }}
-              className="eyebrow-dark"
-            >
-              <span className="h-1.5 w-1.5 rounded-full bg-violet-light" />
-              Agencia de marketing digital · Barcelona
-            </motion.span>
+            {/* Un único H1 con la búsqueda principal + el titular de marca */}
+            <h1>
+              <motion.span
+                initial={{ opacity: 0, y: 12 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, ease }}
+                className="eyebrow-dark"
+              >
+                <span className="h-1.5 w-1.5 rounded-full bg-violet-light" />
+                Agencia de marketing digital en Barcelona
+              </motion.span>
+              <span className="sr-only">: </span>
 
-            <motion.h1
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.05, ease }}
-              className="mt-7 text-balance font-display text-[2.7rem] font-bold leading-[1.02] tracking-tight sm:text-6xl xl:text-[5rem]"
-            >
-              Construimos y hacemos crecer tu{" "}
-              <span className="text-violet-light">ecosistema digital.</span>
-            </motion.h1>
+              <motion.span
+                initial={{ opacity: 0, y: 16 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.8, delay: 0.05, ease }}
+                className="mt-7 block text-balance font-display text-[2.7rem] font-bold leading-[1.02] tracking-tight sm:text-6xl xl:text-[5rem]"
+              >
+                Construimos y hacemos crecer tu{" "}
+                <span className="text-violet-light">ecosistema digital.</span>
+              </motion.span>
+            </h1>
 
             <motion.p
               initial={{ opacity: 0, y: 16 }}

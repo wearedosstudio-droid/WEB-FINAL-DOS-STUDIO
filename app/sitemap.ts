@@ -21,6 +21,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...staticRoutes.map((r) => ({ url: `${siteUrl}${r.path}`, lastModified: now, priority: r.priority })),
     ...services.map((s) => ({ url: `${siteUrl}/servicios/${s.slug}`, lastModified: now, priority: 0.7 })),
-    ...blogPosts.map((p) => ({ url: `${siteUrl}/blog/${p.slug}`, lastModified: now, priority: 0.4 })),
+    ...blogPosts.map((p) => ({ url: `${siteUrl}/blog/${p.slug}`, lastModified: new Date(p.date), priority: 0.6 })),
   ];
 }

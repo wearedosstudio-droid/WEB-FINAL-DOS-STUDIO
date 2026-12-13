@@ -7,6 +7,8 @@ import Container from "@/components/ui/Container";
 import ServiceIcon from "@/components/ui/ServiceIcon";
 import Accordion from "@/components/ui/Accordion";
 import CtaBanner from "@/components/CtaBanner";
+import JsonLd, { breadcrumbJsonLd } from "@/components/seo/JsonLd";
+import { siteUrl } from "@/lib/site";
 import { services, getServiceBySlug } from "@/lib/services";
 import { categories, priceSuffix, pricedCategoryBySlug, startingPrice } from "@/lib/portfolio";
 
@@ -23,8 +25,9 @@ export function generateMetadata({
   if (!service) return {};
   return {
     title: `${service.title} en Barcelona`,
-    description: service.summary,
+    description: `${service.summary} Agencia de marketing digital en Barcelona.`,
     alternates: { canonical: `/servicios/${service.slug}` },
+    openGraph: { title: `${service.title} en Barcelona · Dos Studio`, url: `/servicios/${service.slug}` },
   };
 }
 
@@ -59,7 +62,7 @@ export default function ServiceDetailPage({
                   <ServiceIcon slug={service.slug} className="h-7 w-7" />
                 </div>
                 <h1 className="text-balance mt-5 font-display text-4xl font-bold tracking-tight md:text-5xl">
-                  {service.title}
+                  {service.title} <span className="text-violet">en Barcelona</span>
                 </h1>
                 <p className="mt-5 text-lg text-graphite">{service.tagline}</p>
                 <div className="mt-8 flex flex-wrap gap-4">
@@ -223,6 +226,33 @@ export default function ServiceDetailPage({
           text="Cuéntanos tu objetivo. Empezamos con una llamada de 30 minutos para entender tu negocio y decirte por dónde empezaríamos."
           primary={{ href: "/contacto", label: "Solicitar una propuesta" }}
           secondary={{ href: "/servicios", label: "Ver servicios y tarifas" }}
+        />
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "Service",
+            name: service.title,
+            serviceType: service.title,
+            description: service.description,
+            url: `${siteUrl}/servicios/${service.slug}`,
+            areaServed: [{ "@type": "City", name: "Barcelona" }, { "@type": "Country", name: "España" }],
+            provider: { "@type": "ProfessionalService", name: "Dos Studio", url: siteUrl },
+            ...(fromPlan && {
+              offers: {
+                "@type": "Offer",
+                price: fromPlan.price.replace(/[^\d]/g, ""),
+                priceCurrency: "EUR",
+                url: `${siteUrl}/servicios#${category?.id}`,
+              },
+            }),
+          }}
+        />
+        <JsonLd
+          data={breadcrumbJsonLd([
+            ["Inicio", "/"],
+            ["Servicios", "/servicios"],
+            [service.title, `/servicios/${service.slug}`],
+          ])}
         />
       </main>
       <Footer />
