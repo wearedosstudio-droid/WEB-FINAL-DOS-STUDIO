@@ -4,6 +4,7 @@ import Footer from "@/components/Footer";
 import Container from "@/components/ui/Container";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/politica-de-cookies" },
   title: "Política de cookies",
   description: "Qué cookies utiliza el sitio web de Dos Studio y para qué.",
 };

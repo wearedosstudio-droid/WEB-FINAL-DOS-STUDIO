@@ -4,6 +4,7 @@ import Footer from "@/components/Footer";
 import Container from "@/components/ui/Container";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/politica-de-privacidad" },
   title: "Política de privacidad",
   description: "Cómo Dos Studio recoge, usa y protege tus datos personales.",
 };
