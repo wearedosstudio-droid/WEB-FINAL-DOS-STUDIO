@@ -126,7 +126,7 @@ export default function Services() {
                     ))}
                   </ul>
                   <Link href={`/servicios/${service.slug}`} className="btn-primary mt-10">
-                    Descubre {service.title.toLowerCase()} <span aria-hidden="true">→</span>
+                    Descubre {service.title === service.title.toUpperCase() ? service.title : service.title.toLowerCase()} <span aria-hidden="true">→</span>
                   </Link>
                 </div>
 
