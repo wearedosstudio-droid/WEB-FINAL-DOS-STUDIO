@@ -4,6 +4,7 @@ import Footer from "@/components/Footer";
 import Container from "@/components/ui/Container";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/aviso-legal" },
   title: "Aviso legal",
   description: "Información legal del titular del sitio web de Dos Studio.",
 };

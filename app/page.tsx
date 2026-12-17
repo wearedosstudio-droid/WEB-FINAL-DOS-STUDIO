@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import ValueProposition from "@/components/ValueProposition";
@@ -11,6 +12,10 @@ import ExploreCards from "@/components/ExploreCards";
 import CtaBanner from "@/components/CtaBanner";
 import Footer from "@/components/Footer";
 import { generalFaq } from "@/lib/faq";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 function FaqJsonLd() {
   const data = {

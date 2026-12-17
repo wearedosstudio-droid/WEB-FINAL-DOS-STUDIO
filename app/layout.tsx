@@ -29,7 +29,6 @@ export const metadata: Metadata = {
   },
   description:
     "Dos Studio es una agencia de marketing digital en Barcelona. Construimos y hacemos crecer el ecosistema digital de tu empresa: estrategia, web, SEO, contenido, redes y datos, con servicios de precio cerrado.",
-  alternates: { canonical: "/" },
   openGraph: {
     title: "Dos Studio — Agencia de marketing digital en Barcelona",
     description:
