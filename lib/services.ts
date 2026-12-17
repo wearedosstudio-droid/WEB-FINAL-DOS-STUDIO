@@ -6,6 +6,8 @@ export type Service = {
   description: string;
   deliverables: string[];
   idealFor: string;
+  /** Texto de la sección "<servicio> en Barcelona" (SEO local, sin datos inventados). */
+  local: string[];
   steps: { title: string; description: string }[];
   faq: { question: string; answer: string }[];
 };
@@ -28,6 +30,11 @@ export const services: Service[] = [
     ],
     idealFor:
       "Marcas que ya tienen presencia en redes pero necesitan constancia, dirección creativa y una lectura clara de qué está funcionando.",
+    local: [
+      "Gestionamos las redes sociales de empresas de Barcelona y su área metropolitana como un canal de negocio: cada publicación responde a un objetivo del mes y se adapta al lenguaje real de cada plataforma, ya sea Instagram, TikTok o LinkedIn.",
+      "Trabajas directamente con los dos socios del estudio, sin intermediarios. Eso significa que quien planifica tu calendario es quien conoce tu negocio, y que los ajustes se hacen en días, no en semanas.",
+      "Si tu empresa está fuera de Barcelona también podemos ayudarte: la estrategia, la publicación y los informes se gestionan en remoto.",
+    ],
     steps: [
       { title: "Auditoría de canales", description: "Revisamos tu historial, tu competencia directa y qué formatos ya funcionan con tu audiencia." },
       { title: "Línea editorial", description: "Definimos pilares de contenido, tono de voz y una cadencia de publicación sostenible." },
@@ -56,6 +63,11 @@ export const services: Service[] = [
     ],
     idealFor:
       "Negocios que necesitan un sitio nuevo, o que están perdiendo leads por un sitio lento, desactualizado o difícil de mantener.",
+    local: [
+      "Diseñamos y desarrollamos páginas web para empresas de Barcelona que necesitan algo más que una web bonita: una web rápida, preparada para Google desde el primer día y pensada para convertir visitas en contactos o ventas.",
+      "Cada proyecto tiene alcance cerrado y precio publicado, desde una landing de campaña hasta una tienda online. Sabes qué recibes y cuánto cuesta antes de empezar, y al terminar la web, los contenidos y los accesos son tuyos.",
+      "Trabajamos con negocios de toda el área metropolitana de Barcelona y, en remoto, con empresas del resto de España.",
+    ],
     steps: [
       { title: "Descubrimiento", description: "Entendemos tu producto, tu proceso de venta y qué debe lograr el sitio en los primeros 3 meses." },
       { title: "Diseño y prototipo", description: "Diseñamos cada página clave y la validamos contigo antes de escribir una sola línea de código." },
@@ -84,6 +96,11 @@ export const services: Service[] = [
     ],
     idealFor:
       "Marcas naciendo desde cero, o negocios en crecimiento cuya identidad actual ya no representa lo que realmente venden.",
+    local: [
+      "Creamos y ordenamos la identidad de marca de empresas de Barcelona que necesitan verse igual de profesionales en su web, sus redes y cualquier pieza impresa.",
+      "Empezamos por la estrategia (posicionamiento, competencia y tono de voz) antes de diseñar nada, y entregamos un sistema de marca con lineamientos claros para que tu equipo pueda aplicarlo sin depender de nosotros.",
+      "El branding se presupuesta a medida y se coordina con el resto del ecosistema digital: una marca bien definida es la base de una buena web y de unas redes reconocibles.",
+    ],
     steps: [
       { title: "Estrategia", description: "Entrevistas, análisis de competencia y definición de posicionamiento antes de diseñar nada." },
       { title: "Sistema de marca", description: "Construimos la identidad visual y verbal completa, con variaciones para cada uso real." },
@@ -112,6 +129,11 @@ export const services: Service[] = [
     ],
     idealFor:
       "Marcas que ya venden en digital y necesitan que la inversión publicitaria sea predecible y rentable, no una caja negra.",
+    local: [
+      "Gestionamos campañas de publicidad digital para empresas de Barcelona con un objetivo de coste por resultado, no solo de alcance: tracking bien configurado, pruebas creativas y optimización semanal.",
+      "La inversión en anuncios se paga directamente a las plataformas y se decide contigo según tus objetivos; nosotros nos ocupamos de la estrategia, la configuración y la optimización.",
+      "La publicidad rinde más cuando la web convierte y el mensaje es coherente con tus redes, por eso la trabajamos dentro del mismo sistema que el resto de canales.",
+    ],
     steps: [
       { title: "Configuración", description: "Instalamos tracking correcto y estructuramos campañas desde cero o auditamos las existentes." },
       { title: "Pruebas creativas", description: "Lanzamos variaciones de anuncios y públicos para encontrar qué combinación realmente rinde." },
@@ -140,6 +162,11 @@ export const services: Service[] = [
     ],
     idealFor:
       "Negocios que dependen demasiado de canales pagos y quieren un canal de adquisición propio a mediano plazo.",
+    local: [
+      "Trabajamos el posicionamiento SEO de empresas de Barcelona que quieren aparecer cuando sus clientes las buscan en Google, sin depender únicamente de la publicidad.",
+      "Para negocios que atienden sobre todo a clientes de su zona, el SEO local es el punto de partida: ficha de Google Business, presencia en Google Maps y páginas optimizadas para búsquedas en Barcelona y alrededores.",
+      "El SEO es un trabajo acumulativo: los primeros resultados suelen verse a partir del tercer mes. Por eso cada plan empieza con una auditoría, se mide con un informe mensual de posiciones y tráfico, y se trabaja a medio plazo.",
+    ],
     steps: [
       { title: "Auditoría", description: "Revisamos la salud técnica del sitio y dónde estás perdiendo posiciones frente a tu competencia." },
       { title: "Arquitectura y contenido", description: "Reestructuramos lo necesario y publicamos contenido pensado para intención de búsqueda real." },
@@ -168,6 +195,11 @@ export const services: Service[] = [
     ],
     idealFor:
       "Ecommerce y negocios con base de clientes propia que hoy no está siendo aprovechada más allá de un newsletter esporádico.",
+    local: [
+      "Ayudamos a empresas de Barcelona a convertir su base de contactos en un canal de ventas: segmentación por comportamiento, automatizaciones que trabajan solas y campañas con objetivo.",
+      "El email marketing suele ser el canal más rentable para negocios que ya tienen clientes o una lista de contactos y no les están vendiendo nada más allá de la primera compra.",
+      "Se presupuesta a medida y se coordina con la web, las redes y la automatización para que cada mensaje llegue en el momento adecuado.",
+    ],
     steps: [
       { title: "Segmentación", description: "Ordenamos tu base según comportamiento real de compra e interés." },
       { title: "Automatizaciones", description: "Construimos los flujos que trabajan solos: bienvenida, recuperación, fidelización." },
@@ -196,6 +228,11 @@ export const services: Service[] = [
     ],
     idealFor:
       "Equipos comerciales que reciben leads pero los gestionan manualmente, con riesgo de perder oportunidades por demora.",
+    local: [
+      "Automatizamos los procesos de marketing y ventas de empresas de Barcelona para que ningún lead se quede sin respuesta: asignación, seguimiento y alertas conectando las herramientas que ya usas.",
+      "Primero mapeamos tu proceso actual de principio a fin para detectar dónde se pierden oportunidades, y después construimos los flujos y los ajustamos según los resultados reales.",
+      "La automatización se presupuesta a medida y se integra con tu web, tu CRM y tu email marketing.",
+    ],
     steps: [
       { title: "Mapeo", description: "Revisamos tu proceso actual de principio a fin y detectamos dónde se pierden leads." },
       { title: "Construcción de flujos", description: "Conectamos tus herramientas para automatizar asignación, seguimiento y alertas." },
@@ -224,6 +261,11 @@ export const services: Service[] = [
     ],
     idealFor:
       "Equipos con varios canales activos (y a veces varias agencias) que necesitan una sola cabeza estratégica ordenando el conjunto.",
+    local: [
+      "Acompañamos a empresas de Barcelona que no tienen departamento de marketing, o que tienen equipo pero les falta dirección: objetivos, prioridades, presupuesto y un plan común para todos los canales.",
+      "Coordinamos a quien ejecuta, sea nuestro equipo o tus proveedores actuales, y medimos lo que funciona con un cuadro de mando con los KPI de tu negocio.",
+      "Puedes empezar con una consultoría mensual o con la dirección de marketing externa, según el nivel de acompañamiento que necesites.",
+    ],
     steps: [
       { title: "Diagnóstico", description: "Revisamos cada canal activo, su rendimiento real y dónde hay solapamiento o vacíos." },
       { title: "Plan trimestral", description: "Definimos prioridades, KPIs y un plan de trabajo claro para los siguientes 90 días." },
