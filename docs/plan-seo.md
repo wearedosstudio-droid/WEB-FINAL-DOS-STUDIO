@@ -21,7 +21,7 @@ como hecha con la fecha y el pull request.
 
 ## Tareas
 - [x] 2026-12-17 · Páginas de servicio: títulos con precio, tabla de precios, sección "… en Barcelona", FAQ con marcado (PR #7)
-- [ ] Gestión de redes sociales: temas de la competencia (qué red necesita tu empresa, community manager interno vs. freelance vs. agencia, reels y TikTok, cómo es un mes de trabajo, sectores) + cabecera de servicio con `PageHero` en estilo de marca
+- [x] 2026-12-18 · Gestión de redes sociales: temas de la competencia (qué red necesita tu empresa, por qué no venden, mes de trabajo, reels y TikTok, interno vs. freelance vs. agencia), corrección de datos según el Portfolio y cabecera PageHero en todos los servicios (PR #8)
 - [ ] Diseño web: tipos de web, agencia o freelance, plataformas (Shopify, WooCommerce), qué debe incluir un presupuesto
 - [ ] SEO: cuánto cuesta una agencia SEO en Barcelona, SEO local por barrios, visibilidad en buscadores de IA (GEO)
 - [ ] Diseño: plantilla de artículo del blog (cabecera, índice de contenidos, lectura cómoda, artículos relacionados por categoría) y listado del blog
