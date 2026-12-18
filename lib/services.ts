@@ -1,3 +1,13 @@
+/** Sección de contenido tipo guía en la página de un servicio (temas que cubre la competencia). */
+export type GuideSection = {
+  title: string;
+  intro?: string;
+  /** "cards": rejilla de tarjetas; "steps": pasos numerados en orden. */
+  variant?: "cards" | "steps";
+  items: { title: string; text: string }[];
+  note?: string;
+};
+
 export type Service = {
   slug: string;
   title: string;
@@ -8,6 +18,7 @@ export type Service = {
   idealFor: string;
   /** Texto de la sección "<servicio> en Barcelona" (SEO local, sin datos inventados). */
   local: string[];
+  guide?: GuideSection[];
   steps: { title: string; description: string }[];
   faq: { question: string; answer: string }[];
 };
@@ -22,11 +33,11 @@ export const services: Service[] = [
     description:
       "Gestionamos tus redes como un canal de negocio, no como un escaparate. Cada pieza responde a un objetivo del mes — reconocimiento, consideración o conversión — y se adapta al lenguaje real de cada plataforma en lugar de repetir el mismo contenido en todas.",
     deliverables: [
-      "Calendario editorial mensual alineado a objetivos de negocio",
-      "Producción de contenido nativo por plataforma (Instagram, TikTok, LinkedIn)",
-      "Gestión de comunidad y respuesta a mensajes en horario comercial",
-      "Reporte mensual de alcance, interacción y crecimiento de comunidad",
-      "Sesión de contenido en formato foto/video una vez al mes",
+      "Estrategia y calendario editorial mensual alineado a objetivos de negocio",
+      "Diseño gráfico y edición de vídeo nativo por plataforma (Instagram, TikTok, LinkedIn)",
+      "Copywriting y publicación",
+      "Informe mensual de resultados",
+      "Gestión de comunidad incluida en el Plan Premium y como complemento en Starter y Growth",
     ],
     idealFor:
       "Marcas que ya tienen presencia en redes pero necesitan constancia, dirección creativa y una lectura clara de qué está funcionando.",
@@ -35,15 +46,127 @@ export const services: Service[] = [
       "Trabajas directamente con los dos socios del estudio, sin intermediarios. Eso significa que quien planifica tu calendario es quien conoce tu negocio, y que los ajustes se hacen en días, no en semanas.",
       "Si tu empresa está fuera de Barcelona también podemos ayudarte: la estrategia, la publicación y los informes se gestionan en remoto.",
     ],
+    guide: [
+      {
+        "title": "Qué red social necesita tu empresa",
+        "intro": "No hace falta estar en todas. Lo importante es estar bien donde está tu cliente: por eso el Plan Starter trabaja una sola red, el Growth Instagram, TikTok y LinkedIn, y el Premium hasta cuatro.",
+        "variant": "cards",
+        "items": [
+          {
+            "title": "Instagram",
+            "text": "La red más visual: encaja con restauración, comercio, belleza, hostelería y servicios locales. Reels, carruseles e historias para mostrar producto y día a día."
+          },
+          {
+            "title": "TikTok",
+            "text": "Vídeo corto y descubrimiento: permite llegar a gente que aún no te conoce. Exige constancia y formatos nativos, no anuncios reciclados."
+          },
+          {
+            "title": "LinkedIn",
+            "text": "La red B2B: servicios profesionales, empresas que venden a otras empresas, captación de talento y marca personal de los fundadores."
+          },
+          {
+            "title": "Facebook",
+            "text": "Público más adulto y comunidades locales. Hoy rinde sobre todo como soporte de publicidad, más que como canal orgánico principal."
+          }
+        ]
+      },
+      {
+        "title": "Por qué muchas redes de empresa no venden",
+        "intro": "Casi nunca es un problema de la red social, sino de cómo se trabaja.",
+        "variant": "cards",
+        "items": [
+          {
+            "title": "Publicar sin estrategia ni constancia",
+            "text": "Cada publicación debe responder a un objetivo del mes y seguir un calendario. Sin eso, las redes se convierten en un escaparate que nadie mira."
+          },
+          {
+            "title": "Una imagen de marca inconsistente",
+            "text": "Si cada pieza parece de una marca distinta, no se recuerda ninguna. El diseño y el tono tienen que ser reconocibles en todo el feed."
+          },
+          {
+            "title": "Falta de tiempo para crear contenido",
+            "text": "Las redes se abandonan cuando dependen del rato libre de alguien del equipo. Por eso nos ocupamos de la estrategia, el diseño, el vídeo y la publicación."
+          },
+          {
+            "title": "No saber si las redes traen clientes",
+            "text": "Los seguidores no pagan facturas. El informe mensual se lee en clave de negocio: qué contenidos generan contactos y cuáles no."
+          }
+        ]
+      },
+      {
+        "title": "Cómo es un mes de trabajo",
+        "intro": "Todos los planes siguen el mismo ciclo mensual; lo que cambia es el número de redes y el volumen de contenido.",
+        "variant": "steps",
+        "items": [
+          {
+            "title": "Estrategia y calendario editorial",
+            "text": "Fijamos el objetivo del mes y planificamos qué se publica, en qué red y con qué formato."
+          },
+          {
+            "title": "Diseño y edición de vídeo",
+            "text": "Producimos las piezas gráficas y los vídeos adaptados al lenguaje de cada plataforma."
+          },
+          {
+            "title": "Copywriting y publicación",
+            "text": "Redactamos los textos y publicamos según el calendario. Con gestión de comunidad, respondemos comentarios y mensajes en horario laboral."
+          },
+          {
+            "title": "Informe mensual de resultados",
+            "text": "Revisamos qué ha funcionado y ajustamos el calendario del mes siguiente."
+          }
+        ]
+      },
+      {
+        "title": "Reels y TikTok: vídeo con un objetivo",
+        "intro": "El vídeo corto es el formato que más alcance consigue hoy, pero solo funciona si está pensado para la plataforma.",
+        "variant": "cards",
+        "items": [
+          {
+            "title": "Gancho en los primeros segundos",
+            "text": "Cada vídeo empieza por lo que hace que alguien deje de deslizar: una pregunta, un resultado o un problema reconocible."
+          },
+          {
+            "title": "Formato nativo",
+            "text": "Vertical, con subtítulos y con el ritmo de cada red. No reutilizamos el mismo vídeo en todas sin adaptarlo."
+          },
+          {
+            "title": "Llamada a la acción",
+            "text": "Cada pieza termina con un siguiente paso claro: escribir, reservar, visitar la web o guardar el contenido."
+          }
+        ],
+        "note": "Los planes incluyen vídeo cada mes (2, 4 u 8 según el plan). Si necesitas contenido propio grabado en tus instalaciones, la jornada de producción mensual (RS11) se añade como complemento."
+      },
+      {
+        "title": "Community manager interno, freelance o agencia",
+        "intro": "Las tres opciones pueden funcionar; depende de tu volumen, tu presupuesto y de cuánto quieras implicarte.",
+        "variant": "cards",
+        "items": [
+          {
+            "title": "Community manager interno",
+            "text": "Conoce el negocio a fondo y está siempre disponible, pero supone un salario fijo y depende de una sola persona para estrategia, diseño, vídeo y análisis."
+          },
+          {
+            "title": "Freelance",
+            "text": "Flexible y cercano. Funciona bien para volúmenes pequeños, aunque suele cubrir solo una parte del trabajo y su disponibilidad es limitada."
+          },
+          {
+            "title": "Agencia",
+            "text": "Reúne estrategia, diseño, vídeo y medición en un mismo equipo. En Dos Studio hablas directamente con los dos socios que ejecutan tu cuenta, con precio y alcance cerrados."
+          }
+        ]
+      }
+    ],
     steps: [
       { title: "Auditoría de canales", description: "Revisamos tu historial, tu competencia directa y qué formatos ya funcionan con tu audiencia." },
       { title: "Línea editorial", description: "Definimos pilares de contenido, tono de voz y una cadencia de publicación sostenible." },
       { title: "Producción y gestión", description: "Ejecutamos el calendario, gestionamos la comunidad y ajustamos según el desempeño semanal." },
     ],
     faq: [
-      { question: "¿Cuántas publicaciones incluye el servicio?", answer: "Se define según plataforma y objetivo en la fase de estrategia; lo habitual son entre 3 y 5 publicaciones semanales por canal, más contenido efímero (historias)." },
-      { question: "¿Ustedes graban el contenido o lo hace nuestro equipo?", answer: "Incluimos una sesión de producción mensual. Para marcas que necesitan más volumen, se puede ampliar la producción según el plan acordado." },
-      { question: "¿Gestionan también la publicidad dentro de redes?", answer: "La gestión orgánica y la publicidad paga son servicios distintos (este y Publicidad digital), pero se coordinan bajo el mismo calendario si contratas ambos." },
+      { question: "¿Cuántas publicaciones incluye cada plan?", answer: "Depende del plan: Starter incluye 8 publicaciones al mes en 1 red social (2 de ellas en vídeo); Growth, 12 publicaciones y 4 vídeos al mes en Instagram, TikTok y LinkedIn, más stories; y Premium, 16 publicaciones y 8 vídeos al mes en hasta 4 redes." },
+      { question: "¿Quién graba las fotos y los vídeos?", answer: "Todos los planes incluyen diseño gráfico y edición de vídeo. Si quieres contenido propio grabado en tus instalaciones, puedes añadir la jornada de producción mensual: media jornada de foto y vídeo para generar contenido de tu marca." },
+      { question: "¿Respondéis los comentarios y mensajes?", answer: "Sí: la gestión de comunidad está incluida en el Plan Premium y se puede añadir como complemento a Starter y Growth. Respondemos comentarios y mensajes directos en horario laboral." },
+      { question: "¿Me quedo con las cuentas si dejamos de trabajar juntos?", answer: "Sí. Las cuentas y los contenidos son del cliente una vez abonados, y los accesos se entregan al finalizar." },
+      { question: "¿Gestionan también la publicidad dentro de redes?", answer: "La inversión en publicidad pagada en redes no está incluida en los planes de gestión. La campaña se trabaja como servicio de publicidad digital y se coordina con el mismo calendario si contratas ambos." },
     ],
   },
   {
