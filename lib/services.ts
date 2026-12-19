@@ -1,3 +1,8 @@
+import { getPlanByCode } from "./portfolio";
+
+/** Precio de un plan del Portfolio 2026, p. ej. "590 €". */
+const price = (code: string) => getPlanByCode(code)?.price ?? "";
+
 /** Sección de contenido tipo guía en la página de un servicio (temas que cubre la competencia). */
 export type GuideSection = {
   title: string;
@@ -191,6 +196,63 @@ export const services: Service[] = [
       "Cada proyecto tiene alcance cerrado y precio publicado, desde una landing de campaña hasta una tienda online. Sabes qué recibes y cuánto cuesta antes de empezar, y al terminar la web, los contenidos y los accesos son tuyos.",
       "Trabajamos con negocios de toda el área metropolitana de Barcelona y, en remoto, con empresas del resto de España.",
     ],
+    guide: [
+      {
+        title: "Qué tipo de web necesita tu empresa",
+        intro: "No todas las empresas necesitan lo mismo. Estos son los cuatro tipos de proyecto que hacemos, con precio cerrado y pago único.",
+        variant: "cards",
+        items: [
+          { title: `Landing de campaña · ${price("WEB01")}`, text: "Una sola página orientada a una acción concreta: lanzar un servicio, una promoción o un evento. Formulario, WhatsApp y medición de conversiones." },
+          { title: `Web One Page · ${price("WEB02")}`, text: "Presencia profesional rápida en una página: diseño personalizado, responsive, SEO básico, formulario, WhatsApp y textos legales." },
+          { title: `Web corporativa · desde ${price("WEB03")}`, text: "Para captar clientes desde Google: hasta 8 páginas con blog y SEO inicial, o hasta 15 páginas en 2 idiomas con landings por servicio en la versión Pro." },
+          { title: `Tienda online · desde ${price("ECO01")}`, text: "Shopify o WooCommerce con métodos de pago, envíos y SEO inicial; la versión Pro admite hasta 300 productos, filtros, 2 idiomas e integraciones." },
+        ],
+      },
+      {
+        title: "Por qué una web no genera contactos",
+        intro: "Una web puede ser bonita y no traer ni un cliente. Estos son los motivos más habituales.",
+        variant: "cards",
+        items: [
+          { title: "Nadie la encuentra", text: "Si la web no está pensada para Google desde el principio, no aparece cuando tus clientes buscan lo que haces. Por eso cada proyecto incluye SEO desde el inicio." },
+          { title: "No guía a una acción", text: "Cada página tiene que llevar a un siguiente paso claro: llamar, escribir por WhatsApp o rellenar un formulario. Sin eso, la visita se va." },
+          { title: "Es lenta o falla en el móvil", text: "La mayoría de visitas llegan desde el móvil. Una web lenta o que se ve mal en pantallas pequeñas pierde contactos antes de que lean nada." },
+          { title: "Se degrada con el tiempo", text: "Sin actualizaciones ni copias de seguridad, una web se vuelve lenta e insegura. Por eso ofrecemos mantenimiento con cuota mensual." },
+        ],
+      },
+      {
+        title: "Qué debe incluir un presupuesto de diseño web",
+        intro: "Para comparar presupuestos de verdad, comprueba que todos responden a estas preguntas. En los nuestros están todas por escrito.",
+        variant: "cards",
+        items: [
+          { title: "Alcance cerrado", text: "Cuántas páginas, cuántos idiomas y qué funcionalidades incluye. Lo que quede fuera se presupuesta antes de empezar." },
+          { title: "Diseño personalizado o plantilla", text: "Si el diseño se hace a medida sobre tu marca o se adapta una plantilla genérica. Cambia el resultado y el precio." },
+          { title: "SEO y velocidad", text: "Si la web sale preparada para Google (estructura, títulos, velocidad) o eso se cobra aparte más adelante." },
+          { title: "Qué no está incluido", text: "Dominio, hosting, textos e imágenes. En nuestros proyectos el dominio y el hosting se contratan aparte, y los textos e imágenes los aporta el cliente salvo que se contrate su creación." },
+          { title: "Forma de pago", text: "Cuándo se paga y cuánto. Nosotros trabajamos con un 50 % al inicio y un 50 % a la entrega." },
+          { title: "De quién es la web", text: "Que la web, los contenidos y las cuentas sean tuyos al terminar, con todos los accesos. En Dos Studio lo son una vez abonados." },
+        ],
+      },
+      {
+        title: "Con qué plataforma trabajamos",
+        intro: "La plataforma se elige según lo que necesita el proyecto y quién va a mantenerlo, no por costumbre.",
+        variant: "cards",
+        items: [
+          { title: "Webs corporativas a medida", text: "Desarrollo con Next.js y React: webs muy rápidas, seguras y fáciles de mantener, con la estructura pensada para SEO desde el primer día." },
+          { title: "Shopify", text: "Para tiendas que quieren una plataforma estable y sencilla de gestionar, con pagos y envíos integrados." },
+          { title: "WooCommerce", text: "Para tiendas que necesitan más flexibilidad o integrarse con herramientas existentes sobre WordPress." },
+        ],
+      },
+      {
+        title: "Agencia o diseñador web freelance",
+        intro: "Las dos opciones pueden funcionar. La diferencia está en lo que necesitas después del lanzamiento.",
+        variant: "cards",
+        items: [
+          { title: "Diseñador freelance", text: "Cercano y normalmente más económico. Encaja en proyectos pequeños, aunque suele cubrir solo diseño o desarrollo y su disponibilidad es limitada." },
+          { title: "Agencia grande", text: "Equipo amplio y procesos definidos, pero con más capas entre tú y quien hace el trabajo, y presupuestos más altos." },
+          { title: "Un estudio como Dos Studio", text: "Estrategia, diseño, desarrollo y SEO en un mismo equipo pequeño. Hablas directamente con los dos socios que hacen tu web, con precio cerrado." },
+        ],
+      },
+    ],
     steps: [
       { title: "Descubrimiento", description: "Entendemos tu producto, tu proceso de venta y qué debe lograr el sitio en los primeros 3 meses." },
       { title: "Diseño y prototipo", description: "Diseñamos cada página clave y la validamos contigo antes de escribir una sola línea de código." },
@@ -200,6 +262,11 @@ export const services: Service[] = [
       { question: "¿Qué tecnología usan para desarrollar?", answer: "Trabajamos principalmente con Next.js y React por su rendimiento y facilidad de mantenimiento, adaptando la elección si tu proyecto lo requiere." },
       { question: "¿Puedo editar el contenido yo mismo después?", answer: "Sí. Entregamos capacitación y, según el proyecto, un panel de edición de contenido para que no dependas de nosotros para cambios simples." },
       { question: "¿Cuánto tarda un proyecto típico?", answer: "Un sitio corporativo de alcance medio suele tomar entre 4 y 8 semanas desde el descubrimiento hasta el lanzamiento." },
+      { question: "¿El dominio y el hosting están incluidos?", answer: `No están incluidos en el proyecto web. Se contratan aparte con el servicio de hosting gestionado y dominio (${price("HST01")}/mes), que incluye alojamiento, certificado SSL, dominio y cuentas de correo básicas.` },
+      { question: "¿Quién aporta los textos y las imágenes?", answer: "Los textos, las imágenes y la identidad corporativa los aporta el cliente, salvo que se contrate su creación." },
+      { question: "¿Cómo se paga una web?", answer: "Los proyectos web se pagan un 50 % al inicio y un 50 % a la entrega. El precio es cerrado y sin IVA." },
+      { question: "¿Hacéis mantenimiento después de entregar la web?", answer: `Sí, con cuota mensual: Mantenimiento Esencial (${price("MNT01")}/mes), Pro (${price("MNT02")}/mes) o Ecommerce (${price("MNT03")}/mes), con actualizaciones, copias de seguridad, seguridad y horas de cambios incluidas.` },
+      { question: "¿La web será mía?", answer: "Sí. La web, los contenidos y las cuentas son del cliente una vez abonados, y los accesos se entregan al finalizar el proyecto." },
     ],
   },
   {
