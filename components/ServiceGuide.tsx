@@ -34,7 +34,7 @@ export default function ServiceGuide({ sections }: { sections: GuideSection[] })
             ) : (
               <ul
                 className={`mt-12 grid gap-4 sm:grid-cols-2 ${
-                  section.items.length === 3 ? "lg:grid-cols-3" : "lg:grid-cols-4"
+                  section.items.length % 3 === 0 ? "lg:grid-cols-3" : "lg:grid-cols-4"
                 }`}
               >
                 {section.items.map((item, i) => (

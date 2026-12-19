@@ -22,7 +22,7 @@ como hecha con la fecha y el pull request.
 ## Tareas
 - [x] 2026-12-17 · Páginas de servicio: títulos con precio, tabla de precios, sección "… en Barcelona", FAQ con marcado (PR #7)
 - [x] 2026-12-18 · Gestión de redes sociales: temas de la competencia (qué red necesita tu empresa, por qué no venden, mes de trabajo, reels y TikTok, interno vs. freelance vs. agencia), corrección de datos según el Portfolio y cabecera PageHero en todos los servicios (PR #8)
-- [ ] Diseño web: tipos de web, agencia o freelance, plataformas (Shopify, WooCommerce), qué debe incluir un presupuesto
+- [x] 2026-12-19 · Diseño web: tipos de web, por qué una web no genera contactos, qué debe incluir un presupuesto, plataformas (a medida, Shopify, WooCommerce), agencia o freelance y FAQ del Portfolio (PR #9)
 - [ ] SEO: cuánto cuesta una agencia SEO en Barcelona, SEO local por barrios, visibilidad en buscadores de IA (GEO)
 - [ ] Diseño: plantilla de artículo del blog (cabecera, índice de contenidos, lectura cómoda, artículos relacionados por categoría) y listado del blog
 - [ ] Home: sección "Agencia de marketing digital en Barcelona: qué hacemos y para quién" con búsquedas clave
