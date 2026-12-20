@@ -19,6 +19,12 @@ como hecha con la fecha y el pull request.
   capturas a 1440, 820 y 390 px sin scroll horizontal, canónica y JSON-LD
   válidos, enlaces internos sin 404.
 
+## Revisión semanal (lunes)
+Además de la tarea del día:
+1. Rastrear la web publicada: sitemap, canónicas, 404, redirecciones y velocidad en móvil. Corregir lo que falle.
+2. Pedir al usuario la captura de Search Console (consultas con impresiones y posición de los últimos 7 días) y repriorizar el plan.
+3. Mantener al menos 5 tareas pendientes con criterio propio: primero las búsquedas con impresiones, después los temas de la competencia.
+
 ## Tareas
 
 > Prioridad: primero las búsquedas que ya tienen impresiones en Search Console (revisión del 2026-12-19).
@@ -27,9 +33,12 @@ como hecha con la fecha y el pull request.
 - [x] 2026-12-18 · Gestión de redes sociales: temas de la competencia (qué red necesita tu empresa, por qué no venden, mes de trabajo, reels y TikTok, interno vs. freelance vs. agencia), corrección de datos según el Portfolio y cabecera PageHero en todos los servicios (PR #8)
 - [x] 2026-12-19 · Diseño web: tipos de web, por qué una web no genera contactos, qué debe incluir un presupuesto, plataformas (a medida, Shopify, WooCommerce), agencia o freelance y FAQ del Portfolio (PR #9)
 - [x] 2026-12-20 · Branding: H1 "Estudio de branding en Barcelona", servicios de branding, branding vs. identidad vs. logotipo, rebranding, manual de marca, cómo elegir estudio y FAQ (PR #11)
-- [ ] Consultoría estratégica (prioridad por Search Console: "consultoría estratégica marketing", "consultora estratégica barcelona"): ampliar con los temas de la competencia y FAQ con datos del Portfolio (EST01, EST02)
-- [ ] Blog: reorientar el artículo de rediseño a la búsqueda "cómo saber si mi web necesita un rediseño" (título, subtítulos, lista de señales) y enlazarlo con diseño web
-- [ ] Diseño web: incluir de forma natural "estudio de diseño web en Barcelona" (búsqueda con impresiones) en la cabecera y la sección local
+- [x] 2026-12-20 · Consultoría estratégica: H1 "Consultoría estratégica de marketing en Barcelona", cuándo la necesitas, qué incluye, EST01 vs. EST02, consultora vs. agencia, FAQ corregida según el Portfolio (PR #PRNUM)
+- [x] 2026-12-20 · Blog: artículo reorientado a "cómo saber si mi web necesita un rediseño" (8 señales, comprobación en 15 min, precios del Portfolio), misma URL (PR #PRNUM)
+- [x] 2026-12-20 · Diseño web: "estudio de diseño web en Barcelona" en entradilla, descripción y texto local + artículos relacionados en cada servicio (PR #PRNUM)
+- [ ] Artículo: "Consultoría de marketing: qué es, cuándo contratarla y cuánto cuesta" (refuerza "consultoría estratégica marketing"), enlazado con el servicio
+- [ ] Artículo: "Branding para pymes: qué incluye y por dónde empezar" (refuerza "servicios de branding"), enlazado con el servicio
+- [ ] Blog: ordenar el listado por fecha (lo más reciente primero) y mostrar la fecha de actualización en los artículos reescritos
 - [ ] SEO: cuánto cuesta una agencia SEO en Barcelona, SEO local por barrios, visibilidad en buscadores de IA (GEO)
 - [ ] Diseño: plantilla de artículo del blog (cabecera, índice de contenidos, lectura cómoda, artículos relacionados por categoría) y listado del blog
 - [ ] Home: sección "Agencia de marketing digital en Barcelona: qué hacemos y para quién" con búsquedas clave

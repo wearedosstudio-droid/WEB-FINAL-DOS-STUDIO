@@ -14,6 +14,16 @@ import { siteUrl } from "@/lib/site";
 import PlanTable from "@/components/pricing/PlanTable";
 import Callout from "@/components/ui/Callout";
 import { services, getServiceBySlug, type Service } from "@/lib/services";
+import { blogPosts } from "@/lib/blog";
+
+/** Categoría del blog relacionada con cada servicio (enlazado interno). */
+const blogCategoryBySlug: Record<string, string> = {
+  "diseno-web": "Diseño web",
+  seo: "SEO",
+  "gestion-redes-sociales": "Redes sociales",
+  "consultoria-estrategica": "Estrategia",
+  automatizacion: "Automatización",
+};
 import {
   categories,
   priceSuffix,
@@ -112,6 +122,7 @@ export default function ServiceDetailPage({
   const otherServices = services.filter((s) => s.slug !== service.slug).slice(0, 3);
   const { category, fromPlan } = pricing(service);
   const faq = [...service.faq, ...commercialFaq(service, category, fromPlan)];
+  const relatedPosts = blogPosts.filter((p) => p.category === blogCategoryBySlug[service.slug]).slice(0, 3);
 
   return (
     <>
@@ -299,6 +310,34 @@ export default function ServiceDetailPage({
             <Accordion items={faq} />
           </Container>
         </section>
+
+        {relatedPosts.length > 0 && (
+          <section className="border-t border-line bg-[#F7F5FF] py-20">
+            <Container>
+              <h2 className="font-display text-2xl font-bold tracking-tight md:text-3xl">
+                Artículos sobre {lower(service.title)}
+              </h2>
+              <div className="mt-10 grid grid-cols-1 gap-4 md:grid-cols-3">
+                {relatedPosts.map((post) => (
+                  <Link
+                    key={post.slug}
+                    href={`/blog/${post.slug}`}
+                    className="group flex flex-col rounded-[1.5rem] border border-line bg-paper p-7 transition-all duration-500 hover:-translate-y-1 hover:border-violet/40 hover:shadow-[0_30px_70px_-45px_rgba(27,14,102,0.55)]"
+                  >
+                    <span className="self-start rounded-full bg-violet-soft px-3 py-1 text-xs font-semibold text-violet">
+                      {post.category}
+                    </span>
+                    <h3 className="mt-4 font-display text-lg font-bold leading-snug">{post.title}</h3>
+                    <p className="mt-3 text-sm leading-relaxed text-graphite">{post.excerpt}</p>
+                    <span className="link-arrow mt-auto pt-6">
+                      Leer artículo <span aria-hidden="true">→</span>
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </Container>
+          </section>
+        )}
 
         <section className="border-t border-line py-20">
           <Container>

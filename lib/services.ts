@@ -179,9 +179,9 @@ export const services: Service[] = [
   {
     slug: "diseno-web",
     title: "Diseño web",
-    tagline: "Sitios rápidos, medibles y construidos para convertir, no solo para verse bien.",
+    tagline: "Estudio de diseño web en Barcelona: sitios rápidos, medibles y construidos para convertir, no solo para verse bien.",
     summary:
-      "Sitios y tiendas rápidos, medibles y fáciles de mantener, construidos sobre una base técnica sólida en lugar de plantillas genéricas.",
+      "Estudio de diseño web en Barcelona: webs y tiendas online rápidas, medibles y fáciles de mantener, construidas sobre una base técnica sólida en lugar de plantillas genéricas.",
     description:
       "Diseñamos y desarrollamos sitios web con una arquitectura pensada desde el primer día para SEO, velocidad de carga y conversión. Nada de plantillas genéricas: cada sección responde a cómo navega y decide tu cliente real.",
     deliverables: [
@@ -194,7 +194,7 @@ export const services: Service[] = [
     idealFor:
       "Negocios que necesitan un sitio nuevo, o que están perdiendo leads por un sitio lento, desactualizado o difícil de mantener.",
     local: [
-      "Diseñamos y desarrollamos páginas web para empresas de Barcelona que necesitan algo más que una web bonita: una web rápida, preparada para Google desde el primer día y pensada para convertir visitas en contactos o ventas.",
+      "Somos un estudio de diseño web en Barcelona: diseñamos y desarrollamos páginas web para empresas que necesitan algo más que una web bonita: una web rápida, preparada para Google desde el primer día y pensada para convertir visitas en contactos o ventas.",
       "Cada proyecto tiene alcance cerrado y precio publicado, desde una landing de campaña hasta una tienda online. Sabes qué recibes y cuánto cuesta antes de empezar, y al terminar la web, los contenidos y los accesos son tuyos.",
       "Trabajamos con negocios de toda el área metropolitana de Barcelona y, en remoto, con empresas del resto de España.",
     ],
@@ -504,7 +504,8 @@ export const services: Service[] = [
   {
     slug: "consultoria-estrategica",
     title: "Consultoría estratégica",
-    tagline: "Cuando el reto no es ejecutar más, sino decidir qué ejecutar primero.",
+    heading: "Consultoría estratégica de marketing",
+    tagline: "Una consultora estratégica para cuando el reto no es ejecutar más, sino decidir qué ejecutar primero.",
     summary:
       "Diagnóstico, plan trimestral y prioridades claras cuando el reto no es ejecutar más, sino decidir qué ejecutar primero.",
     description:
@@ -523,6 +524,49 @@ export const services: Service[] = [
       "Coordinamos a quien ejecuta, sea nuestro equipo o tus proveedores actuales, y medimos lo que funciona con un cuadro de mando con los KPI de tu negocio.",
       "Puedes empezar con una consultoría mensual o con la dirección de marketing externa, según el nivel de acompañamiento que necesites.",
     ],
+    guide: [
+      {
+        title: "Cuándo necesita tu empresa una consultoría estratégica",
+        intro: "Es para empresas que no tienen departamento de marketing, o que tienen equipo pero les falta dirección. Estas son las señales más habituales.",
+        variant: "cards",
+        items: [
+          { title: "Acciones sueltas sin un plan común", text: "Redes, web, anuncios y email avanzan por separado. Cada acción tiene sentido por sí sola, pero no suman hacia un mismo objetivo." },
+          { title: "No sabes en qué invertir primero", text: "Hay más ideas que presupuesto. Hace falta priorizar qué mueve el negocio este trimestre y qué puede esperar." },
+          { title: "Proveedores sin coordinación", text: "Trabajas con varios freelances o agencias y nadie tiene la visión de conjunto. Coordinarlos acaba siendo tu trabajo." },
+          { title: "Decisiones sin datos", text: "Se decide por intuición porque no hay un cuadro de mando con los KPI del negocio que diga qué funciona y qué no." },
+        ],
+      },
+      {
+        title: "Qué incluye la consultoría estratégica de marketing",
+        intro: "Definimos objetivos, prioridades y presupuesto, coordinamos a quien ejecuta y medimos lo que funciona.",
+        variant: "cards",
+        items: [
+          { title: "Plan de marketing", text: "Objetivos y prioridades por trimestre, con un plan de acción claro en lugar de una lista infinita de recomendaciones." },
+          { title: "Sesiones con dirección", text: "Sesiones de trabajo periódicas para tomar decisiones con el contexto completo de tu negocio." },
+          { title: "Coordinación de canales y proveedores", text: "Ordenamos quién hace qué, sea nuestro equipo, tu equipo interno o tus proveedores actuales." },
+          { title: "Cuadro de mando", text: "Los KPI de tu negocio en un mismo lugar, para decidir con datos y ajustar el plan cada mes." },
+        ],
+      },
+      {
+        title: "Consultoría mensual o dirección de marketing externa",
+        intro: "Dos niveles de acompañamiento, con precio cerrado y compromiso de 3 meses.",
+        variant: "cards",
+        items: [
+          { title: `Consultoría estratégica · ${price("EST01")}/mes`, text: "Una sesión mensual de 2 horas, plan de acción y seguimiento por email. Para empresas que ejecutan con su equipo y necesitan criterio externo." },
+          { title: `Dirección de marketing externa · ${price("EST02")}/mes`, text: "Dos sesiones al mes, plan trimestral, coordinación de canales y proveedores, cuadro de mando e informe mensual. Funciona como tu departamento de marketing externo." },
+        ],
+      },
+      {
+        title: "Consultora estratégica o agencia de marketing",
+        intro: "No son lo mismo, aunque muchas empresas necesitan las dos cosas.",
+        variant: "cards",
+        items: [
+          { title: "Consultora estratégica", text: "Define el rumbo: objetivos, prioridades, presupuesto y cómo se mide. No necesariamente ejecuta." },
+          { title: "Agencia de marketing", text: "Ejecuta acciones: web, redes, SEO o campañas. Sin una estrategia común, cada canal puede tirar hacia un lado distinto." },
+          { title: "Dos Studio", text: "Hacemos las dos: la consultoría marca el plan y, si lo necesitas, ejecutamos con nuestros servicios de web, SEO y redes bajo la misma estrategia." },
+        ],
+      },
+    ],
     steps: [
       { title: "Diagnóstico", description: "Revisamos cada canal activo, su rendimiento real y dónde hay solapamiento o vacíos." },
       { title: "Plan trimestral", description: "Definimos prioridades, KPIs y un plan de trabajo claro para los siguientes 90 días." },
@@ -530,8 +574,12 @@ export const services: Service[] = [
     ],
     faq: [
       { question: "¿Esto sustituye a mi agencia o equipo actual?", answer: "No necesariamente: muchas veces trabajamos como la cabeza estratégica que coordina a tu equipo interno o a otros proveedores, no para reemplazarlos." },
-      { question: "¿Cada cuánto se revisa el plan?", answer: "El plan es trimestral, con una sesión mensual de seguimiento para ajustar lo que haga falta sin esperar al siguiente trimestre." },
+      { question: "¿Cada cuánto nos reunimos?", answer: "Depende del plan: la consultoría estratégica incluye una sesión mensual de 2 horas con plan de acción y seguimiento por email; la dirección de marketing externa incluye dos sesiones al mes, plan trimestral e informe mensual." },
       { question: "¿Es un servicio solo de diagnóstico o también ejecutan?", answer: "La consultoría se centra en diagnóstico y estrategia; la ejecución puede sumarse combinando este servicio con cualquiera de los otros siete." },
+      { question: "¿Qué es una consultoría estratégica de marketing?", answer: "Es un servicio para definir objetivos, prioridades y presupuesto de marketing, coordinar a quien ejecuta y medir lo que funciona con los KPI del negocio, en lugar de hacer acciones sueltas." },
+      { question: "¿Podéis actuar como departamento de marketing externo?", answer: "Sí: la dirección de marketing externa incluye dos sesiones al mes, plan trimestral, coordinación de canales y proveedores, cuadro de mando e informe mensual." },
+      { question: "¿Es adecuada para pymes?", answer: "Sí. Está pensada para empresas que no tienen departamento de marketing, o que tienen equipo pero les falta dirección." },
+      { question: "¿Qué diferencia hay entre una consultora estratégica y una agencia de marketing?", answer: "La consultora define el rumbo y el plan; la agencia ejecuta las acciones. En Dos Studio puedes contratar solo la estrategia o combinarla con la ejecución." },
     ],
   },
 ];
