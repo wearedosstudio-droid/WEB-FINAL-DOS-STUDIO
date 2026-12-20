@@ -15,6 +15,7 @@ como hecha con la fecha y el pull request.
   midnight `#14122A`, negro `#0A0A0B`; Space Grotesk + Inter; isotipo y
   cuarto de círculo. Reutilizar componentes (`PageHero`, `SectionHeading`,
   `components/pricing/*`, `Reveal`…). Sin fotos de stock ni efectos de más.
+- **GEO y AEO** (para aparecer en buscadores con IA y en fragmentos destacados): en cada página nueva o ampliada, al menos una pregunta como encabezado con respuesta directa de 40–60 palabras justo debajo, definiciones claras ("X es…"), listas o tablas que Google pueda usar como fragmento destacado, y datos concretos y verificables que los buscadores de IA puedan citar.
 - **Verificación antes de publicar:** `npm run lint`, `npm run build`,
   capturas a 1440, 820 y 390 px sin scroll horizontal, canónica y JSON-LD
   válidos, enlaces internos sin 404.
@@ -36,6 +37,7 @@ Además de la tarea del día:
 - [x] 2026-12-20 · Consultoría estratégica: H1 "Consultoría estratégica de marketing en Barcelona", cuándo la necesitas, qué incluye, EST01 vs. EST02, consultora vs. agencia, FAQ corregida según el Portfolio (PR #12)
 - [x] 2026-12-20 · Blog: artículo reorientado a "cómo saber si mi web necesita un rediseño" (8 señales, comprobación en 15 min, precios del Portfolio), misma URL (PR #12)
 - [x] 2026-12-20 · Diseño web: "estudio de diseño web en Barcelona" en entradilla, descripción y texto local + artículos relacionados en cada servicio (PR #12)
+- [ ] Auditoría completa SEO/GEO/AEO de la web publicada (título, descripciones, encabezados, datos estructurados, E-E-A-T, respuestas directas, FAQ) con informe para el usuario, y añadir al plan sus recomendaciones prioritarias
 - [ ] Artículo: "Consultoría de marketing: qué es, cuándo contratarla y cuánto cuesta" (refuerza "consultoría estratégica marketing"), enlazado con el servicio
 - [ ] Artículo: "Branding para pymes: qué incluye y por dónde empezar" (refuerza "servicios de branding"), enlazado con el servicio
 - [ ] Blog: ordenar el listado por fecha (lo más reciente primero) y mostrar la fecha de actualización en los artículos reescritos
