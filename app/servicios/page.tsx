@@ -22,18 +22,19 @@ import {
   allPlans,
   priceSuffix,
 } from "@/lib/portfolio";
-import { siteUrl } from "@/lib/site";
+import { ogImages, siteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Servicios paquetizados y tarifas de marketing digital",
+  title: "Servicios y tarifas de marketing digital",
   description:
-    "Auditorías, webs y ecommerce, mantenimiento, redes sociales, SEO, estrategia y Packs Dos Studio con precio, alcance y compromiso cerrados. Agencia de marketing digital en Barcelona.",
+    "Precios cerrados de auditorías, diseño web, mantenimiento, redes sociales, SEO, estrategia y Packs Dos Studio. Agencia de marketing digital en Barcelona.",
   alternates: { canonical: "/servicios" },
   openGraph: {
     title: "Servicios paquetizados · Dos Studio",
     description:
       "Qué ofrecemos y cuánto cuesta: servicios de marketing digital con precio y alcance cerrados antes de empezar.",
     url: "/servicios",
+    images: ogImages,
   },
 };
 

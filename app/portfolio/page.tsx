@@ -20,17 +20,18 @@ import {
   structure,
   type Plan,
 } from "@/lib/portfolio";
-import { contact } from "@/lib/site";
+import { contact, ogImages } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Portfolio 2026: servicios y planes",
   description:
-    "Portfolio 2026 de Dos Studio, agencia de marketing digital en Barcelona: estructura de servicios, auditorías, web y ecommerce, mantenimiento, redes sociales, SEO, estrategia, packs y condiciones.",
+    "Portfolio 2026 de Dos Studio, agencia de marketing digital en Barcelona: servicios, planes, precios, packs y condiciones de contratación.",
   alternates: { canonical: "/portfolio" },
   openGraph: {
     title: "Portfolio 2026 · Dos Studio",
     description: "Nuestra propuesta comercial completa: servicios, planes, tarifas y condiciones.",
     url: "/portfolio",
+    images: ogImages,
   },
 };
 

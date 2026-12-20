@@ -111,27 +111,18 @@ export default function Hero() {
               </motion.span>
               <span className="sr-only">: </span>
 
-              <motion.span
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, delay: 0.05, ease }}
-                className="mt-7 block text-balance font-display text-[2.7rem] font-bold leading-[1.02] tracking-tight sm:text-6xl xl:text-[5rem]"
-              >
+              {/* Sin animación de opacidad: es el elemento LCP y debe pintarse en el primer render. */}
+              <span className="mt-7 block text-balance font-display text-[2.7rem] font-bold leading-[1.02] tracking-tight sm:text-6xl xl:text-[5rem]">
                 Construimos y hacemos crecer tu{" "}
                 <span className="text-violet-light">ecosistema digital.</span>
-              </motion.span>
+              </span>
             </h1>
 
-            <motion.p
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.15, ease }}
-              className="mt-7 max-w-xl text-lg leading-relaxed text-white/75"
-            >
+            <p className="mt-7 max-w-xl text-lg leading-relaxed text-white/75">
               Estrategia, web, SEO, contenido y datos trabajando como un solo
               sistema. Dos socios al frente de cada proyecto y servicios con
               precio y alcance cerrados antes de empezar.
-            </motion.p>
+            </p>
 
             <motion.div
               initial={{ opacity: 0, y: 16 }}

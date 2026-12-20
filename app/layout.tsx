@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     template: "%s · Dos Studio",
   },
   description:
-    "Dos Studio es una agencia de marketing digital en Barcelona. Construimos y hacemos crecer el ecosistema digital de tu empresa: estrategia, web, SEO, contenido, redes y datos, con servicios de precio cerrado.",
+    "Agencia de marketing digital en Barcelona: estrategia, diseño web, SEO, redes sociales y branding con precio cerrado. Construimos tu ecosistema digital.",
   openGraph: {
     title: "Dos Studio — Agencia de marketing digital en Barcelona",
     description:

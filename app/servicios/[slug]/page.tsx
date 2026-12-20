@@ -10,7 +10,7 @@ import CtaBanner from "@/components/CtaBanner";
 import ServiceGuide from "@/components/ServiceGuide";
 import PageHero from "@/components/ui/PageHero";
 import JsonLd, { breadcrumbJsonLd } from "@/components/seo/JsonLd";
-import { siteUrl } from "@/lib/site";
+import { fitDescription, ogImages, siteUrl } from "@/lib/site";
 import PlanTable from "@/components/pricing/PlanTable";
 import Callout from "@/components/ui/Callout";
 import { services, getServiceBySlug, type Service } from "@/lib/services";
@@ -96,18 +96,24 @@ export function generateMetadata({
   const { fromPlan } = pricing(service);
   // Con precio: "Diseño web en Barcelona desde 590 €" (el precio mejora el CTR en Google).
   const name = service.heading ?? service.title;
-  const title = fromPlan
-    ? `${name} en Barcelona desde ${shortPrice(fromPlan)}`
-    : `${name} en Barcelona`;
-  const description = fromPlan
-    ? `${name} en Barcelona desde ${fromPlan.price} ${priceSuffix(fromPlan)}, sin IVA. ${service.summary}`
-    : `${service.summary} Agencia de marketing digital en Barcelona.`;
+  // Títulos de ≤60 caracteres (Google corta a partir de ahí): con precio si cabe,
+  // con la marca si cabe, y si no, solo la búsqueda principal.
+  const withPrice = fromPlan ? `${name} en Barcelona desde ${shortPrice(fromPlan)}` : "";
+  const base = `${name} en Barcelona`;
+  const title =
+    withPrice && withPrice.length <= 60
+      ? { absolute: withPrice.length <= 47 ? `${withPrice} · Dos Studio` : withPrice }
+      : { absolute: base.length <= 47 ? `${base} · Dos Studio` : base };
+  const description = fitDescription(
+    fromPlan
+      ? `${base} desde ${fromPlan.price} ${priceSuffix(fromPlan)}, sin IVA. ${service.summary}`
+      : `${service.summary} Agencia de marketing digital en Barcelona.`
+  );
   return {
-    // Los títulos largos se publican sin la marca para que Google no los corte.
-    title: title.length > 48 ? { absolute: title } : title,
+    title,
     description,
     alternates: { canonical: `/servicios/${service.slug}` },
-    openGraph: { title: `${title} · Dos Studio`, description, url: `/servicios/${service.slug}` },
+    openGraph: { title: title.absolute, description, url: `/servicios/${service.slug}`, images: ogImages },
   };
 }
 
