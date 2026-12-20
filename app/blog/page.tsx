@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import Container from "@/components/ui/Container";
 import PageHero from "@/components/ui/PageHero";
 import AbstractVisual from "@/components/ui/AbstractVisual";
-import { blogPosts } from "@/lib/blog";
+import { postsByDate } from "@/lib/blog";
 
 export const metadata: Metadata = {
   title: "Blog de marketing digital",
@@ -40,7 +40,7 @@ export default function BlogPage() {
         <section className="py-20">
           <Container>
             <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3">
-              {blogPosts.map((post) => (
+              {postsByDate.map((post) => (
                 <Link key={post.slug} href={`/blog/${post.slug}`} className="group">
                   <div className="aspect-[4/3] overflow-hidden rounded-2xl">
                     <div className="h-full w-full transition-transform duration-500 group-hover:scale-105">
@@ -50,7 +50,7 @@ export default function BlogPage() {
                   <div className="mt-4 flex items-center gap-3 text-xs text-graphite">
                     <span className="font-medium text-violet">{post.category}</span>
                     <span aria-hidden="true">·</span>
-                    <span>{formatDate(post.date)}</span>
+                    <time dateTime={post.updated ?? post.date}>{formatDate(post.updated ?? post.date)}</time>
                     <span aria-hidden="true">·</span>
                     <span>{post.readTime}</span>
                   </div>

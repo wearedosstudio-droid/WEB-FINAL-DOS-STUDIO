@@ -40,13 +40,13 @@ Además de la tarea del día:
 - [x] 2026-12-20 · Auditoría completa SEO/GEO/AEO (SEO 7/10, GEO 5/10, AEO 6/10; informe Word y PDF entregado al usuario). Recomendaciones añadidas abajo
 - [x] 2026-12-20 · Técnico (auditoría): og:image en todas las páginas, títulos ≤60 y descripciones ≤160, image y dateModified en BlogPosting (PR #16)
 - [x] 2026-12-20 · Velocidad (auditoría): el titular de la home se pinta sin esperar a la animación; LCP = primer pintado (PR #16)
-- [ ] AEO (auditoría): pregunta + respuesta directa de 40–60 palabras en la home y en /proceso; tablas de precios y FAQ con marcado FAQPage en los artículos de precios
+- [x] 2026-12-20 · AEO (auditoría): pregunta + respuesta directa en la home y en /proceso; respuesta corta, tablas de planes y FAQ con FAQPage en los 3 artículos de precios (PR #18)
 - [ ] GEO (auditoría, necesita datos del usuario): nombres, trayectoria, foto y LinkedIn de los dos socios en /nosotros; autor en los artículos con marcado Person; sameAs con los perfiles sociales; dirección o zona de servicio en web y datos estructurados
 - [ ] Contenido (auditoría): ampliar los 3 artículos antiguos (540–585 palabras) con subtítulos, listas y FAQ
 - [x] 2026-12-20 · GEO (auditoría): /llms.txt generado con los datos de la web (PR #16)
 - [ ] Artículo: "Consultoría de marketing: qué es, cuándo contratarla y cuánto cuesta" (refuerza "consultoría estratégica marketing"), enlazado con el servicio
 - [ ] Artículo: "Branding para pymes: qué incluye y por dónde empezar" (refuerza "servicios de branding"), enlazado con el servicio
-- [ ] Blog: ordenar el listado por fecha (lo más reciente primero) y mostrar la fecha de actualización en los artículos reescritos
+- [x] 2026-12-20 · Blog: listado ordenado por fecha, fecha de actualización visible y en el sitemap; artículos relacionados de la misma categoría primero (PR #18)
 - [ ] SEO: cuánto cuesta una agencia SEO en Barcelona, SEO local por barrios, visibilidad en buscadores de IA (GEO)
 - [ ] Diseño: plantilla de artículo del blog (cabecera, índice de contenidos, lectura cómoda, artículos relacionados por categoría) y listado del blog
 - [ ] Home: sección "Agencia de marketing digital en Barcelona: qué hacemos y para quién" con búsquedas clave
@@ -57,4 +57,4 @@ Además de la tarea del día:
 - [ ] Diseño: página de contacto con más confianza (qué pasa tras enviar, plazos, llamada de 30 minutos)
 - [ ] Artículo: guía de SEO local en Barcelona y ficha de Google Business
 - [ ] Imagen para redes (Open Graph) propia por artículo y por servicio
-- [ ] Rendimiento: revisar el LCP de la home en móvil
+- [x] 2026-12-20 · Rendimiento: LCP de la home en móvil = primer pintado, 0,8–1,1 s en producción (PR #16)

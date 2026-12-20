@@ -27,9 +27,14 @@ export const pricingPosts: BlogPost[] = [
     excerpt: `Precios reales de diseño web para empresas: desde una landing de ${price("WEB01")} hasta una tienda online. Qué incluye cada opción y qué costes no debes olvidar.`,
     category: "Diseño web",
     date: "2026-12-13",
+    updated: "2026-12-20",
     readTime: "7 min de lectura",
     variant: 2,
     content: [
+      {
+        type: "answer",
+        text: `Una página web profesional en Barcelona cuesta entre ${price("WEB01")} y ${price("WEB04")} sin IVA, según el alcance: ${price("WEB01")} una landing de campaña, ${price("WEB02")} una web de una página, ${price("WEB03")} una web corporativa y ${price("WEB04")} la versión Pro. Una tienda online parte de ${price("ECO01")}. Aparte, el mantenimiento va de ${price("MNT01")} a ${price("MNT03")} al mes.`,
+      },
       "\"¿Cuánto cuesta una página web?\" es una de las primeras preguntas que se hace cualquier empresa antes de contactar con una agencia, y casi nunca recibe una respuesta clara. En este artículo te damos precios concretos, los mismos que aplicamos en Dos Studio, y te explicamos qué hace que una web cueste más o menos.",
       { type: "h2", text: "Qué determina el precio de una página web" },
       "El precio de una web no depende de las horas de diseño, sino del alcance. Estos son los factores que más lo mueven:",
@@ -46,13 +51,13 @@ export const pricingPosts: BlogPost[] = [
       },
       { type: "h2", text: "Precios de diseño web (sin IVA)" },
       "Todos nuestros proyectos web tienen alcance cerrado y pago único, así que sabes qué recibes y cuánto cuesta antes de empezar:",
-      { type: "ul", items: [line("WEB01"), line("WEB02"), line("WEB03"), line("WEB04")] },
+      { type: "plans", caption: "Precios de diseño web sin IVA, pago único", codes: ["WEB01", "WEB02", "WEB03", "WEB04"] },
       { type: "h2", text: "¿Y cuánto cuesta una tienda online?" },
       "Una tienda online necesita más que diseño: catálogo, pasarela de pago, envíos y una estructura pensada para que cada categoría pueda posicionar en Google.",
-      { type: "ul", items: [line("ECO01"), line("ECO02")] },
+      { type: "plans", caption: "Precios de tienda online sin IVA, pago único", codes: ["ECO01", "ECO02"] },
       { type: "h2", text: "Los costes que no debes olvidar: mantenimiento y hosting" },
       "Una web sin mantenimiento se vuelve lenta, insegura y se queda desactualizada. Por eso conviene presupuestar también una cuota mensual:",
-      { type: "ul", items: [line("MNT01"), line("MNT02"), line("MNT03"), line("HST01")] },
+      { type: "plans", caption: "Precios de mantenimiento y hosting sin IVA, cuota mensual", codes: ["MNT01", "MNT02", "MNT03", "HST01"] },
       { type: "h2", text: "¿Qué web necesita tu empresa?" },
       {
         type: "ul",
@@ -72,6 +77,24 @@ export const pricingPosts: BlogPost[] = [
         label: "Ver planes de diseño web",
       },
     ],
+    faq: [
+      {
+        question: "¿Los precios de diseño web incluyen IVA?",
+        answer: "No. Todos los precios de Dos Studio se indican sin IVA, que se añade en la factura.",
+      },
+      {
+        question: "¿Cómo se paga una página web?",
+        answer: "Los proyectos web se pagan en dos partes: un 50 % al inicio y el 50 % restante a la entrega. Es un pago único, sin permanencia.",
+      },
+      {
+        question: "¿El dominio y el hosting están incluidos en el precio de la web?",
+        answer: `No. Se contratan aparte como servicio mensual: el hosting gestionado con dominio, certificado SSL y cuentas de correo básicas cuesta ${price("HST01")} al mes, con compromiso anual.`,
+      },
+      {
+        question: "¿De quién es la web una vez terminada?",
+        answer: "Tuya. La web, los contenidos y las cuentas son del cliente una vez abonados, y los accesos se entregan al finalizar el proyecto.",
+      },
+    ],
   },
   {
     slug: "cuanto-cuesta-el-seo-al-mes",
@@ -80,9 +103,14 @@ export const pricingPosts: BlogPost[] = [
     excerpt: `El posicionamiento SEO se contrata como servicio mensual. Te explicamos qué incluye, por qué requiere tiempo y cuánto cuesta: desde ${price("SEO01")} al mes.`,
     category: "SEO",
     date: "2026-12-13",
+    updated: "2026-12-20",
     readTime: "6 min de lectura",
     variant: 1,
     content: [
+      {
+        type: "answer",
+        text: `El SEO profesional cuesta entre ${price("SEO01")} y ${price("SEO03")} al mes sin IVA: ${price("SEO01")} el SEO Local, ${price("SEO02")} el SEO Growth y ${price("SEO03")} el SEO Pro. Todos tienen un compromiso mínimo de 6 meses, porque los primeros resultados suelen verse a partir del tercer mes. El punto de partida es una auditoría SEO de ${price("AUD03")}.`,
+      },
       "El SEO es la forma de que te encuentren quienes ya están buscando lo que haces, sin pagar por cada clic. Pero a diferencia de una web, que se entrega y se paga una vez, el SEO es un trabajo continuado. Por eso la pregunta correcta no es cuánto cuesta el SEO, sino cuánto cuesta al mes y qué incluye esa cuota.",
       { type: "h2", text: "Por qué el SEO se paga cada mes" },
       "Google reevalúa las páginas de forma constante, la competencia publica contenido nuevo y las búsquedas cambian. Un buen servicio SEO trabaja cada mes en tres frentes: la parte técnica de la web, el contenido y la autoridad (los enlaces que recibe tu dominio).",
@@ -97,7 +125,7 @@ export const pricingPosts: BlogPost[] = [
         ],
       },
       { type: "h2", text: "Precios de SEO al mes (sin IVA)" },
-      { type: "ul", items: [line("SEO01"), line("SEO02"), line("SEO03")] },
+      { type: "plans", caption: "Precios de SEO sin IVA, cuota mensual", codes: ["SEO01", "SEO02", "SEO03"] },
       `Si tu negocio atiende sobre todo a clientes de tu zona (por ejemplo, en Barcelona), el SEO Local es el plan más rentable para empezar: trabaja tu ficha de Google Business para aparecer en Google Maps y en las búsquedas "cerca de mí".`,
       { type: "h2", text: "Por qué los planes SEO tienen un compromiso de 6 meses" },
       "El SEO es un trabajo acumulativo: los primeros resultados suelen verse a partir del tercer mes. Comprometernos a medio plazo es la única forma honesta de trabajarlo. Desconfía de quien promete la primera posición en pocas semanas.",
@@ -112,6 +140,24 @@ export const pricingPosts: BlogPost[] = [
         label: "Ver planes de SEO",
       },
     ],
+    faq: [
+      {
+        question: "¿Cuánto tarda el SEO en dar resultados?",
+        answer: "El SEO es un trabajo acumulativo: los primeros resultados suelen verse a partir del tercer mes. Desconfía de quien promete la primera posición en pocas semanas.",
+      },
+      {
+        question: "¿Hay permanencia en los planes de SEO?",
+        answer: "Sí, una permanencia mínima de 6 cuotas. Después el servicio pasa a ser mensual y la baja se comunica con 30 días de antelación.",
+      },
+      {
+        question: "¿Se descuenta la auditoría SEO si después contrato un plan?",
+        answer: `Sí. Si en los 60 días siguientes contratas un servicio de Dos Studio, el importe de la auditoría (${price("AUD03")}) se descuenta del primer pago.`,
+      },
+      {
+        question: "¿Qué plan de SEO conviene a un negocio local?",
+        answer: `El SEO Local (${price("SEO01")} al mes): trabaja la ficha de Google Business de una ubicación, hasta 10 palabras clave, la optimización de 5 páginas y 1 artículo al mes.`,
+      },
+    ],
   },
   {
     slug: "cuanto-cuesta-la-gestion-de-redes-sociales",
@@ -120,9 +166,14 @@ export const pricingPosts: BlogPost[] = [
     excerpt: `Qué incluye la gestión profesional de redes sociales y cuánto cuesta: planes desde ${price("RS01")} al mes, complementos y lo que no entra en la cuota.`,
     category: "Redes sociales",
     date: "2026-12-12",
+    updated: "2026-12-20",
     readTime: "5 min de lectura",
     variant: 0,
     content: [
+      {
+        type: "answer",
+        text: `La gestión de redes sociales de una empresa cuesta entre ${price("RS01")} y ${price("RS03")} al mes sin IVA, según el número de redes y el volumen de contenido: ${price("RS01")} el Plan Starter, ${price("RS02")} el Growth y ${price("RS03")} el Premium. Tienen una permanencia mínima de 3 meses y la inversión en publicidad se paga aparte.`,
+      },
       "Publicar en redes sin estrategia ni constancia es una de las formas más habituales de invertir tiempo sin resultados. Contratar la gestión a una agencia resuelve el problema, pero los precios y lo que incluye cada propuesta varían mucho. Aquí tienes una referencia clara.",
       { type: "h2", text: "Qué incluye una gestión de redes sociales profesional" },
       "Todos nuestros planes incluyen lo mismo en cuanto a método; lo que cambia es el número de redes y el volumen de contenido:",
@@ -136,9 +187,9 @@ export const pricingPosts: BlogPost[] = [
         ],
       },
       { type: "h2", text: "Precios de gestión de redes sociales (sin IVA)" },
-      { type: "ul", items: [line("RS01"), line("RS02"), line("RS03")] },
+      { type: "plans", caption: "Precios de gestión de redes sociales sin IVA, cuota mensual", codes: ["RS01", "RS02", "RS03"] },
       { type: "h2", text: "Complementos que puedes añadir" },
-      { type: "ul", items: [line("RS10"), line("RS11")] },
+      { type: "plans", caption: "Complementos de redes sociales sin IVA, cuota mensual", codes: ["RS10", "RS11"] },
       { type: "h2", text: "Lo que no incluye la cuota" },
       "La inversión en publicidad pagada en redes no está incluida: es el presupuesto que se paga directamente a las plataformas para mostrar anuncios, y se decide aparte según tus objetivos.",
       { type: "h2", text: "Por qué hay un compromiso de 3 meses" },
@@ -157,6 +208,24 @@ export const pricingPosts: BlogPost[] = [
         text: "Si no tienes claro por dónde empezar, una Auditoría de Redes Sociales analiza tus perfiles, tu contenido y a 3 competidores.",
         href: "/servicios#redes-sociales",
         label: "Ver planes de redes sociales",
+      },
+    ],
+    faq: [
+      {
+        question: "¿La publicidad en redes está incluida en la cuota?",
+        answer: "No. La inversión en anuncios se paga directamente a las plataformas y se decide aparte, según tus objetivos.",
+      },
+      {
+        question: "¿Hay permanencia en la gestión de redes sociales?",
+        answer: "Sí, una permanencia mínima de 3 cuotas, porque las redes necesitan tiempo para dar resultados. Después los planes pasan a ser mensuales.",
+      },
+      {
+        question: "¿Cuántas publicaciones incluye cada plan?",
+        answer: `Starter: 1 red y 8 publicaciones al mes (2 en vídeo). Growth: Instagram, TikTok y LinkedIn con 12 publicaciones y 4 vídeos al mes, más stories. Premium: hasta 4 redes con 16 publicaciones y 8 vídeos al mes.`,
+      },
+      {
+        question: "¿Está incluida la gestión de comunidad?",
+        answer: `En el Plan Premium sí. En los demás planes se puede añadir como complemento por ${price("RS10")} al mes.`,
       },
     ],
   },

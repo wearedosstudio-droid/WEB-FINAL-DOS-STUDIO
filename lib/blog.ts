@@ -4,12 +4,18 @@ import { getPlanByCode } from "./portfolio";
 /** Precio de un plan del Portfolio 2026, p. ej. "890 €". */
 const price = (code: string) => getPlanByCode(code)?.price ?? "";
 
-/** Bloque de contenido de un artículo: párrafo, subtítulo, lista o llamada a la acción. */
+/** Bloque de contenido de un artículo: párrafo, subtítulo, lista, llamada a la acción… */
 export type ContentBlock =
   | string
   | { type: "h2"; text: string }
   | { type: "ul"; items: string[] }
-  | { type: "cta"; text: string; href: string; label: string };
+  | { type: "cta"; text: string; href: string; label: string }
+  /** Respuesta directa de 40–60 palabras a la pregunta del artículo (AEO). */
+  | { type: "answer"; text: string }
+  /** Tabla de planes leída del Portfolio 2026 por código. */
+  | { type: "plans"; caption: string; codes: string[] };
+
+export type FaqItem = { question: string; answer: string };
 
 export type BlogPost = {
   slug: string;
@@ -24,6 +30,8 @@ export type BlogPost = {
   readTime: string;
   variant: number;
   content: ContentBlock[];
+  /** Preguntas frecuentes al final del artículo (con marcado FAQPage). */
+  faq?: FaqItem[];
 };
 
 export const blogPosts: BlogPost[] = [
@@ -144,6 +152,11 @@ export const blogPosts: BlogPost[] = [
     ],
   },
 ];
+
+/** Artículos del más reciente al más antiguo (por fecha de actualización o publicación). */
+export const postsByDate: BlogPost[] = [...blogPosts].sort((a, b) =>
+  (b.updated ?? b.date).localeCompare(a.updated ?? a.date),
+);
 
 export function getPostBySlug(slug: string) {
   return blogPosts.find((p) => p.slug === slug);
