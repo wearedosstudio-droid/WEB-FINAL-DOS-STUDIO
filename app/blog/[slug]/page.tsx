@@ -6,7 +6,8 @@ import Footer from "@/components/Footer";
 import Container from "@/components/ui/Container";
 import AbstractVisual from "@/components/ui/AbstractVisual";
 import JsonLd, { breadcrumbJsonLd } from "@/components/seo/JsonLd";
-import { blogPosts, getPostBySlug, type ContentBlock } from "@/lib/blog";
+import { blogPosts, getPostBySlug, postsByDate, type ContentBlock } from "@/lib/blog";
+import { getPlanByCode, priceSuffix } from "@/lib/portfolio";
 import { fitDescription, ogImages, siteUrl } from "@/lib/site";
 
 export function generateStaticParams() {
@@ -49,6 +50,54 @@ function Block({ block }: { block: ContentBlock }) {
   if (block.type === "h2") {
     return <h2 className="!mt-12 font-display text-2xl font-bold tracking-tight">{block.text}</h2>;
   }
+  if (block.type === "answer") {
+    return (
+      <div className="rounded-2xl border border-violet/20 bg-violet-soft/60 p-6 md:p-7">
+        <p className="text-xs font-semibold uppercase tracking-[0.14em] text-violet">Respuesta corta</p>
+        <p className="mt-3 text-[1.05rem] font-medium leading-relaxed text-ink">{block.text}</p>
+      </div>
+    );
+  }
+  if (block.type === "plans") {
+    const plans = block.codes.map((code) => {
+      const plan = getPlanByCode(code);
+      if (!plan) throw new Error(`Plan ${code} no encontrado en el Portfolio`);
+      return plan;
+    });
+    return (
+      <div className="overflow-hidden rounded-2xl border border-line">
+        <table className="w-full text-left text-sm">
+          <caption className="sr-only">{block.caption}</caption>
+          <thead className="bg-violet-soft/40 text-xs uppercase tracking-wider text-graphite">
+            <tr>
+              <th scope="col" className="px-5 py-3 font-semibold">Plan</th>
+              <th scope="col" className="px-5 py-3 font-semibold">Precio<span className="hidden md:inline"> (sin IVA)</span></th>
+              <th scope="col" className="hidden px-5 py-3 font-semibold md:table-cell">Qué incluye</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-line">
+            {plans.map((plan) => (
+              <tr key={plan.code} className="align-top">
+                <th scope="row" className="px-5 py-4 font-semibold text-ink">
+                  {plan.name}
+                  <span className="mt-0.5 block font-mono text-[0.7rem] font-medium text-graphite">{plan.code}</span>
+                  <span className="mt-2 block font-normal leading-relaxed text-graphite md:hidden">{plan.description}</span>
+                </th>
+                <td className="px-5 py-4 text-ink md:whitespace-nowrap">
+                  <span className="font-display text-base font-bold">{plan.price}</span>{" "}
+                  <span className="text-graphite">{priceSuffix(plan)}</span>
+                  {plan.commitment !== "Sin compromiso" && plan.commitment !== "Mensual" && (
+                    <span className="mt-0.5 block text-xs text-graphite">Compromiso: {plan.commitment}</span>
+                  )}
+                </td>
+                <td className="hidden px-5 py-4 leading-relaxed text-graphite md:table-cell">{plan.description}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    );
+  }
   if (block.type === "ul") {
     return (
       <ul className="space-y-3">
@@ -87,7 +136,10 @@ export default function BlogPostPage({
   const post = getPostBySlug(params.slug);
   if (!post) notFound();
 
-  const related = blogPosts.filter((p) => p.slug !== post.slug).slice(0, 2);
+  const related = [
+    ...postsByDate.filter((p) => p.slug !== post.slug && p.category === post.category),
+    ...postsByDate.filter((p) => p.slug !== post.slug && p.category !== post.category),
+  ].slice(0, 2);
 
   return (
     <>
@@ -128,6 +180,20 @@ export default function BlogPostPage({
                 <Block key={i} block={block} />
               ))}
             </div>
+
+            {post.faq && post.faq.length > 0 && (
+              <div className="mx-auto mt-16 max-w-2xl">
+                <h2 className="font-display text-2xl font-bold tracking-tight">Preguntas frecuentes</h2>
+                <div className="mt-6 divide-y divide-line border-y border-line">
+                  {post.faq.map((f) => (
+                    <div key={f.question} className="py-6">
+                      <h3 className="font-display text-lg font-semibold">{f.question}</h3>
+                      <p className="mt-2 leading-relaxed text-graphite">{f.answer}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
 
             <div className="mx-auto mt-16 max-w-2xl rounded-2xl border border-line bg-violet-soft/60 p-8">
               <h2 className="font-display text-lg font-semibold">
@@ -190,6 +256,19 @@ export default function BlogPostPage({
             },
           }}
         />
+        {post.faq && post.faq.length > 0 && (
+          <JsonLd
+            data={{
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              mainEntity: post.faq.map((f) => ({
+                "@type": "Question",
+                name: f.question,
+                acceptedAnswer: { "@type": "Answer", text: f.answer },
+              })),
+            }}
+          />
+        )}
         <JsonLd
           data={breadcrumbJsonLd([
             ["Inicio", "/"],

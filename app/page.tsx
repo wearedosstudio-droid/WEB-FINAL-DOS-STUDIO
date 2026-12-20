@@ -4,6 +4,7 @@ import Hero from "@/components/Hero";
 import Manifesto from "@/components/Manifesto";
 import ValueProposition from "@/components/ValueProposition";
 import Problems from "@/components/Problems";
+import AnswerBlock from "@/components/AnswerBlock";
 import About from "@/components/About";
 import Process from "@/components/Process";
 import Services from "@/components/Services";
@@ -39,6 +40,16 @@ export default function Home() {
         <Hero />
         <Manifesto />
         <ValueProposition />
+        <AnswerBlock
+          eyebrow="Qué hacemos"
+          question="¿Qué hace una agencia de marketing digital como Dos Studio?"
+          answer="Una agencia de marketing digital diseña y pone en marcha lo que una empresa necesita para conseguir clientes en internet: estrategia, página web, SEO, redes sociales, contenido y medición. En Dos Studio, desde Barcelona, lo trabajamos como un solo sistema, con dos socios al frente de cada proyecto y servicios con precio y alcance cerrados antes de empezar."
+          links={[
+            { href: "/servicios", label: "Servicios y tarifas" },
+            { href: "/proceso", label: "Cómo trabajamos" },
+          ]}
+          className="!pt-4 md:!pt-6"
+        />
         <Problems />
         <div className="h-3 md:h-4" />
         <About />

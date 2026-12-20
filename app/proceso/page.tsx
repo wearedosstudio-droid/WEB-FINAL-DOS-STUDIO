@@ -4,6 +4,7 @@ import Footer from "@/components/Footer";
 import Container from "@/components/ui/Container";
 import PageHero from "@/components/ui/PageHero";
 import CtaBanner from "@/components/CtaBanner";
+import AnswerBlock from "@/components/AnswerBlock";
 import { processSteps } from "@/lib/process";
 
 export const metadata: Metadata = {
@@ -26,6 +27,13 @@ export default function ProcesoPage() {
             </>
           }
           intro="No improvisamos por cuenta. Cada proyecto pasa por el mismo proceso: lo que cambia es el contenido de cada etapa, nunca la disciplina detrás."
+        />
+
+        <AnswerBlock
+          eyebrow="En resumen"
+          question="¿Cómo trabaja una agencia de marketing digital?"
+          answer="En Dos Studio cada proyecto pasa por cinco etapas: diagnóstico en la primera semana, estrategia trimestral en la segunda, producción continua bajo un mismo calendario, medición con un informe mensual en lenguaje de negocio y, a partir del segundo trimestre, escalado de lo que funciona. Cada objetivo lleva un indicador medible."
+          className="border-b border-line"
         />
 
         <section className="py-20">
