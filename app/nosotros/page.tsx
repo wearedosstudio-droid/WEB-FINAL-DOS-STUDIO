@@ -6,7 +6,7 @@ import PageHero from "@/components/ui/PageHero";
 import CtaBanner from "@/components/CtaBanner";
 
 export const metadata: Metadata = {
-  title: "Nosotros: agencia de marketing digital en Barcelona",
+  title: "Nosotros: agencia de marketing en Barcelona",
   description:
     "Conoce a Dos Studio: dos socios fundadores en Barcelona que cubren estrategia, diseño, desarrollo y marketing digital, sin intermediarios.",
   alternates: { canonical: "/nosotros" },

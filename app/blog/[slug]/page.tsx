@@ -7,7 +7,7 @@ import Container from "@/components/ui/Container";
 import AbstractVisual from "@/components/ui/AbstractVisual";
 import JsonLd, { breadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { blogPosts, getPostBySlug, type ContentBlock } from "@/lib/blog";
-import { siteUrl } from "@/lib/site";
+import { fitDescription, ogImages, siteUrl } from "@/lib/site";
 
 export function generateStaticParams() {
   return blogPosts.map((post) => ({ slug: post.slug }));
@@ -28,7 +28,7 @@ export function generateMetadata({
           ? post.seoTitle ?? post.title
           : `${post.seoTitle ?? post.title} · Dos Studio`,
     },
-    description: post.excerpt,
+    description: fitDescription(post.excerpt),
     alternates: { canonical: `/blog/${post.slug}` },
     openGraph: {
       type: "article",
@@ -36,6 +36,8 @@ export function generateMetadata({
       description: post.excerpt,
       url: `/blog/${post.slug}`,
       publishedTime: post.date,
+      modifiedTime: post.updated ?? post.date,
+      images: ogImages,
     },
   };
 }
@@ -104,7 +106,7 @@ export default function BlogPostPage({
               <div className="flex items-center gap-3 text-xs text-graphite">
                 <span className="font-medium text-violet">{post.category}</span>
                 <span aria-hidden="true">·</span>
-                <span>{formatDate(post.date)}</span>
+                <time dateTime={post.updated ?? post.date}>{formatDate(post.updated ?? post.date)}</time>
                 <span aria-hidden="true">·</span>
                 <span>{post.readTime}</span>
               </div>
@@ -176,6 +178,8 @@ export default function BlogPostPage({
             headline: post.title,
             description: post.excerpt,
             datePublished: post.date,
+            dateModified: post.updated ?? post.date,
+            image: `${siteUrl}/opengraph-image`,
             inLanguage: "es-ES",
             mainEntityOfPage: `${siteUrl}/blog/${post.slug}`,
             author: { "@type": "Organization", name: "Dos Studio", url: siteUrl },

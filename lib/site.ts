@@ -14,3 +14,19 @@ export const contact = {
   ],
   city: "Barcelona, España",
 };
+
+/**
+ * Imagen para redes (Open Graph). Las páginas que definen su propio
+ * `openGraph` sustituyen el del layout, así que deben incluirla.
+ */
+export const ogImages = [
+  { url: "/opengraph-image", width: 1200, height: 630, alt: "Dos Studio — Agencia de marketing digital en Barcelona" },
+];
+
+/** Ajusta una descripción a `max` caracteres sin cortar palabras (Google corta a partir de ~160). */
+export function fitDescription(text: string, max = 158): string {
+  const clean = text.replace(/\s+/g, " ").trim();
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max - 1);
+  return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:.\s]+$/, "") + "…";
+}

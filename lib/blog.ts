@@ -19,6 +19,8 @@ export type BlogPost = {
   excerpt: string;
   category: string;
   date: string;
+  /** Fecha de la última actualización importante (dateModified). */
+  updated?: string;
   readTime: string;
   variant: number;
   content: ContentBlock[];
@@ -125,6 +127,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "automatizacion-de-marketing-por-donde-empezar",
+    seoTitle: "Automatización de marketing: por dónde empezar",
     title: "Automatización de marketing: por dónde empezar sin complicarte",
     excerpt:
       "No hace falta un sistema complejo para empezar a automatizar. Estos son los tres flujos con mejor retorno para arrancar.",
