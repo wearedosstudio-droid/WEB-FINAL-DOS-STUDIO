@@ -23,6 +23,8 @@ export type Service = {
   idealFor: string;
   /** Texto de la sección "<servicio> en Barcelona" (SEO local, sin datos inventados). */
   local: string[];
+  /** Titular propio cuando la búsqueda principal no es el nombre del servicio (p. ej. "Estudio de branding"). */
+  heading?: string;
   guide?: GuideSection[];
   steps: { title: string; description: string }[];
   faq: { question: string; answer: string }[];
@@ -272,9 +274,10 @@ export const services: Service[] = [
   {
     slug: "branding",
     title: "Branding",
-    tagline: "Una identidad que se reconoce igual en un post, un empaque o una factura.",
+    heading: "Estudio de branding",
+    tagline: "Servicios de branding y diseño estratégico para que tu marca se reconozca igual en un post, un empaque o una factura.",
     summary:
-      "Identidad verbal y visual coherente: naming, sistema de marca, tono de voz y lineamientos que se sostienen en cada punto de contacto.",
+      "Estudio de branding y diseño estratégico en Barcelona: naming, identidad visual, tono de voz y manual de marca, con un sistema que se sostiene en cada punto de contacto.",
     description:
       "Construimos marcas que no dependen de quién esté diseñando ese día. Definimos un sistema — visual y verbal — lo suficientemente claro como para que cualquier persona de tu equipo pueda aplicarlo con criterio.",
     deliverables: [
@@ -291,6 +294,66 @@ export const services: Service[] = [
       "Empezamos por la estrategia (posicionamiento, competencia y tono de voz) antes de diseñar nada, y entregamos un sistema de marca con lineamientos claros para que tu equipo pueda aplicarlo sin depender de nosotros.",
       "El branding se presupuesta a medida y se coordina con el resto del ecosistema digital: una marca bien definida es la base de una buena web y de unas redes reconocibles.",
     ],
+    guide: [
+      {
+        title: "Qué incluyen nuestros servicios de branding",
+        intro: "Un proyecto de branding no es solo un logotipo: es un sistema completo que tu equipo puede aplicar con criterio. Cada proyecto se presupuesta según las piezas que necesitas.",
+        variant: "cards",
+        items: [
+          { title: "Estrategia de marca", text: "Propósito, posicionamiento y personalidad, a partir de entrevistas y del análisis de tu competencia. Es la base de todas las decisiones de diseño." },
+          { title: "Naming", text: "Si todavía no tienes nombre, lo trabajamos dentro de la fase de estrategia como parte separada del proyecto." },
+          { title: "Identidad visual", text: "Logotipo, paleta de color, tipografías y sistema gráfico, con variaciones pensadas para cada uso real." },
+          { title: "Tono de voz", text: "Cómo habla tu marca: palabras, estilo y mensajes clave para que la web, las redes y los correos suenen igual." },
+          { title: "Manual de marca", text: "Las reglas de uso de todo el sistema, explicadas con ejemplos para que cualquiera de tu equipo pueda aplicarlo." },
+          { title: "Aplicaciones y plantillas", text: "La marca aplicada a redes, papelería y punto de venta, con plantillas listas para el uso diario." },
+        ],
+      },
+      {
+        title: "Branding, identidad corporativa y logotipo: no son lo mismo",
+        intro: "Se usan como sinónimos, pero cada uno es una capa distinta de tu marca.",
+        variant: "cards",
+        items: [
+          { title: "Logotipo", text: "El símbolo o la firma que identifica a tu empresa. Es una pieza importante, pero por sí solo no construye una marca." },
+          { title: "Identidad corporativa", text: "El sistema visual y verbal completo: logotipo, colores, tipografías, imágenes y tono. Es lo que hace que tu marca se reconozca." },
+          { title: "Branding", text: "La estrategia que da sentido a todo lo anterior: qué representa tu marca, para quién y por qué deberían elegirte a ti." },
+        ],
+      },
+      {
+        title: "Cuándo necesitas un rebranding",
+        intro: "No hace falta empezar de cero cada pocos años. Pero hay señales claras de que tu marca se ha quedado atrás.",
+        variant: "cards",
+        items: [
+          { title: "Ya no representa lo que vendes", text: "Tu empresa ha crecido, ha cambiado de servicios o de público, y la marca sigue contando la historia de hace años." },
+          { title: "Cada canal parece una marca distinta", text: "La web, las redes y los documentos usan colores, tipografías y mensajes diferentes, y nadie recuerda ninguno." },
+          { title: "Te cuesta diferenciarte", text: "Tu nombre o tu logotipo se parecen demasiado a los de tu competencia, o son tan genéricos que no se recuerdan." },
+          { title: "Vas a renovar la web", text: "Es el mejor momento para revisar la marca: rediseñar la web sobre una identidad que ya no funciona es invertir dos veces." },
+        ],
+      },
+      {
+        title: "Qué incluye un manual de marca",
+        intro: "El manual es lo que hace que la marca siga siendo coherente cuando ya no estamos en el proyecto.",
+        variant: "cards",
+        items: [
+          { title: "Logotipo y variantes", text: "Versiones horizontal, vertical y símbolo, áreas de respeto, tamaños mínimos y usos incorrectos." },
+          { title: "Color", text: "Paleta principal y secundaria con sus códigos para pantalla e impresión." },
+          { title: "Tipografía", text: "Familias tipográficas, jerarquías de títulos y textos, y alternativas para web y documentos." },
+          { title: "Sistema gráfico", text: "Formas, iconos, estilo de imagen y recursos que hacen reconocible la marca más allá del logotipo." },
+          { title: "Tono de voz", text: "Cómo escribe tu marca, con ejemplos de lo que sí y lo que no." },
+          { title: "Ejemplos de aplicación", text: "Redes sociales, papelería, presentaciones y punto de venta, para aplicar la marca sin dudas." },
+        ],
+      },
+      {
+        title: "Cómo elegir un estudio de branding",
+        intro: "Antes de pedir presupuestos, comprueba estos cuatro puntos.",
+        variant: "cards",
+        items: [
+          { title: "Que empiece por la estrategia", text: "Si la primera propuesta son bocetos de logotipo, falta la base. El diseño estratégico parte de entender tu negocio y tu competencia." },
+          { title: "Que entregue un sistema, no solo un logo", text: "Pregunta qué recibes al terminar: identidad completa, manual de marca y plantillas para el uso diario." },
+          { title: "Que los archivos sean tuyos", text: "Logotipo en formatos vectoriales y de imagen, archivos editables y el manual completo, sin depender del estudio para cada uso." },
+          { title: "Que piense en digital", text: "Tu marca vive sobre todo en la web y en redes. En Dos Studio la diseñamos junto al resto de tu ecosistema digital, con el mismo equipo." },
+        ],
+      },
+    ],
     steps: [
       { title: "Estrategia", description: "Entrevistas, análisis de competencia y definición de posicionamiento antes de diseñar nada." },
       { title: "Sistema de marca", description: "Construimos la identidad visual y verbal completa, con variaciones para cada uso real." },
@@ -300,6 +363,10 @@ export const services: Service[] = [
       { question: "¿El proceso incluye el naming de la marca?", answer: "Sí, si todavía no tienes nombre definido podemos trabajarlo dentro de la fase de estrategia, como parte separada del proyecto." },
       { question: "¿Entregan los archivos editables?", answer: "Sí, recibes el logotipo en todos los formatos necesarios (vectorial y raster) junto con el manual de marca completo." },
       { question: "¿Pueden rediseñar una marca que ya existe?", answer: "Sí, trabajamos tanto identidades desde cero como rebrandings de marcas que necesitan evolucionar sin perder lo que ya las identifica." },
+      { question: "¿Qué es el branding y por qué importa a mi empresa?", answer: "El branding es la estrategia que define qué representa tu marca, para quién y por qué deberían elegirte. Una marca clara hace que tu web, tus redes y tu comunicación se reconozcan y transmitan confianza." },
+      { question: "¿Qué diferencia hay entre branding e identidad corporativa?", answer: "La identidad corporativa es el sistema visual y verbal (logotipo, colores, tipografías, tono). El branding es la estrategia que hay detrás y que da sentido a ese sistema." },
+      { question: "¿Trabajáis con marcas fuera de Barcelona?", answer: "Sí. Nuestro estudio está en Barcelona, pero trabajamos en remoto con empresas del resto de España." },
+      { question: "¿La marca y los archivos son míos?", answer: "Sí. Los contenidos y archivos del proyecto son del cliente una vez abonado, y se entregan todos al finalizar." },
     ],
   },
   {
