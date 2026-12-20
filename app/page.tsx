@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import Manifesto from "@/components/Manifesto";
 import ValueProposition from "@/components/ValueProposition";
 import Problems from "@/components/Problems";
 import About from "@/components/About";
@@ -36,6 +37,7 @@ export default function Home() {
       <Header />
       <main id="contenido">
         <Hero />
+        <Manifesto />
         <ValueProposition />
         <Problems />
         <div className="h-3 md:h-4" />
