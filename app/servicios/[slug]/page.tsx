@@ -85,11 +85,12 @@ export function generateMetadata({
   if (!service) return {};
   const { fromPlan } = pricing(service);
   // Con precio: "Diseño web en Barcelona desde 590 €" (el precio mejora el CTR en Google).
+  const name = service.heading ?? service.title;
   const title = fromPlan
-    ? `${service.title} en Barcelona desde ${shortPrice(fromPlan)}`
-    : `${service.title} en Barcelona`;
+    ? `${name} en Barcelona desde ${shortPrice(fromPlan)}`
+    : `${name} en Barcelona`;
   const description = fromPlan
-    ? `${service.title} en Barcelona desde ${fromPlan.price} ${priceSuffix(fromPlan)}, sin IVA. ${service.summary}`
+    ? `${name} en Barcelona desde ${fromPlan.price} ${priceSuffix(fromPlan)}, sin IVA. ${service.summary}`
     : `${service.summary} Agencia de marketing digital en Barcelona.`;
   return {
     // Los títulos largos se publican sin la marca para que Google no los corte.
@@ -125,7 +126,7 @@ export default function ServiceDetailPage({
           eyebrow="Agencia de marketing digital en Barcelona"
           title={
             <>
-              {service.title} <span className="text-violet-light">en Barcelona</span>
+              {service.heading ?? service.title} <span className="text-violet-light">en Barcelona</span>
             </>
           }
           intro={service.tagline}
