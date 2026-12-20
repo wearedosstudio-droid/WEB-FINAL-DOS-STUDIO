@@ -38,12 +38,12 @@ Además de la tarea del día:
 - [x] 2026-12-20 · Blog: artículo reorientado a "cómo saber si mi web necesita un rediseño" (8 señales, comprobación en 15 min, precios del Portfolio), misma URL (PR #12)
 - [x] 2026-12-20 · Diseño web: "estudio de diseño web en Barcelona" en entradilla, descripción y texto local + artículos relacionados en cada servicio (PR #12)
 - [x] 2026-12-20 · Auditoría completa SEO/GEO/AEO (SEO 7/10, GEO 5/10, AEO 6/10; informe Word y PDF entregado al usuario). Recomendaciones añadidas abajo
-- [ ] Técnico (auditoría): imagen para redes (og:image) en servicios, /servicios, /portfolio y artículos; acortar 11 meta descripciones a ≤160 caracteres y 4 títulos a ≤60; añadir image y dateModified a BlogPosting
-- [ ] Velocidad (auditoría): bajar el LCP móvil de la home de 3,5 s a menos de 2,5 s (el titular no debe esperar a la animación)
+- [x] 2026-12-20 · Técnico (auditoría): og:image en todas las páginas, títulos ≤60 y descripciones ≤160, image y dateModified en BlogPosting (PR #16)
+- [x] 2026-12-20 · Velocidad (auditoría): el titular de la home se pinta sin esperar a la animación; LCP = primer pintado (PR #16)
 - [ ] AEO (auditoría): pregunta + respuesta directa de 40–60 palabras en la home y en /proceso; tablas de precios y FAQ con marcado FAQPage en los artículos de precios
 - [ ] GEO (auditoría, necesita datos del usuario): nombres, trayectoria, foto y LinkedIn de los dos socios en /nosotros; autor en los artículos con marcado Person; sameAs con los perfiles sociales; dirección o zona de servicio en web y datos estructurados
 - [ ] Contenido (auditoría): ampliar los 3 artículos antiguos (540–585 palabras) con subtítulos, listas y FAQ
-- [ ] GEO (auditoría): publicar /llms.txt con resumen de servicios, precios y páginas clave
+- [x] 2026-12-20 · GEO (auditoría): /llms.txt generado con los datos de la web (PR #16)
 - [ ] Artículo: "Consultoría de marketing: qué es, cuándo contratarla y cuánto cuesta" (refuerza "consultoría estratégica marketing"), enlazado con el servicio
 - [ ] Artículo: "Branding para pymes: qué incluye y por dónde empezar" (refuerza "servicios de branding"), enlazado con el servicio
 - [ ] Blog: ordenar el listado por fecha (lo más reciente primero) y mostrar la fecha de actualización en los artículos reescritos
