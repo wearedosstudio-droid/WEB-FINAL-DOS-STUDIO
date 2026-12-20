@@ -33,9 +33,9 @@ Además de la tarea del día:
 - [x] 2026-12-18 · Gestión de redes sociales: temas de la competencia (qué red necesita tu empresa, por qué no venden, mes de trabajo, reels y TikTok, interno vs. freelance vs. agencia), corrección de datos según el Portfolio y cabecera PageHero en todos los servicios (PR #8)
 - [x] 2026-12-19 · Diseño web: tipos de web, por qué una web no genera contactos, qué debe incluir un presupuesto, plataformas (a medida, Shopify, WooCommerce), agencia o freelance y FAQ del Portfolio (PR #9)
 - [x] 2026-12-20 · Branding: H1 "Estudio de branding en Barcelona", servicios de branding, branding vs. identidad vs. logotipo, rebranding, manual de marca, cómo elegir estudio y FAQ (PR #11)
-- [x] 2026-12-20 · Consultoría estratégica: H1 "Consultoría estratégica de marketing en Barcelona", cuándo la necesitas, qué incluye, EST01 vs. EST02, consultora vs. agencia, FAQ corregida según el Portfolio (PR #PRNUM)
-- [x] 2026-12-20 · Blog: artículo reorientado a "cómo saber si mi web necesita un rediseño" (8 señales, comprobación en 15 min, precios del Portfolio), misma URL (PR #PRNUM)
-- [x] 2026-12-20 · Diseño web: "estudio de diseño web en Barcelona" en entradilla, descripción y texto local + artículos relacionados en cada servicio (PR #PRNUM)
+- [x] 2026-12-20 · Consultoría estratégica: H1 "Consultoría estratégica de marketing en Barcelona", cuándo la necesitas, qué incluye, EST01 vs. EST02, consultora vs. agencia, FAQ corregida según el Portfolio (PR #12)
+- [x] 2026-12-20 · Blog: artículo reorientado a "cómo saber si mi web necesita un rediseño" (8 señales, comprobación en 15 min, precios del Portfolio), misma URL (PR #12)
+- [x] 2026-12-20 · Diseño web: "estudio de diseño web en Barcelona" en entradilla, descripción y texto local + artículos relacionados en cada servicio (PR #12)
 - [ ] Artículo: "Consultoría de marketing: qué es, cuándo contratarla y cuánto cuesta" (refuerza "consultoría estratégica marketing"), enlazado con el servicio
 - [ ] Artículo: "Branding para pymes: qué incluye y por dónde empezar" (refuerza "servicios de branding"), enlazado con el servicio
 - [ ] Blog: ordenar el listado por fecha (lo más reciente primero) y mostrar la fecha de actualización en los artículos reescritos
