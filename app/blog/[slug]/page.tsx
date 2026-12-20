@@ -21,7 +21,13 @@ export function generateMetadata({
   const post = getPostBySlug(params.slug);
   if (!post) return {};
   return {
-    title: { absolute: `${post.seoTitle ?? post.title} · Dos Studio` },
+    // Con la marca solo si cabe: Google corta los títulos a partir de unos 60 caracteres.
+    title: {
+      absolute:
+        (post.seoTitle ?? post.title).length > 48
+          ? post.seoTitle ?? post.title
+          : `${post.seoTitle ?? post.title} · Dos Studio`,
+    },
     description: post.excerpt,
     alternates: { canonical: `/blog/${post.slug}` },
     openGraph: {

@@ -1,4 +1,8 @@
 import { pricingPosts } from "./blog-pricing";
+import { getPlanByCode } from "./portfolio";
+
+/** Precio de un plan del Portfolio 2026, p. ej. "890 €". */
+const price = (code: string) => getPlanByCode(code)?.price ?? "";
 
 /** Bloque de contenido de un artículo: párrafo, subtítulo, lista o llamada a la acción. */
 export type ContentBlock =
@@ -58,19 +62,65 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "que-revisar-antes-de-redisenar-tu-web",
-    title: "Qué revisar antes de rediseñar la web de tu marca",
+    title: "¿Cómo saber si tu web necesita un rediseño? 8 señales y qué revisar antes",
+    seoTitle: "Cómo saber si mi web necesita un rediseño: 8 señales claras",
     excerpt:
-      "Un rediseño mal planteado puede hacerte perder el poco posicionamiento que ya tenías. Esto es lo primero que hay que mirar.",
+      "Las 8 señales de que tu web necesita un rediseño, cómo comprobarlas en 15 minutos y qué revisar antes de empezar para no perder el posicionamiento que ya tienes.",
     category: "Diseño web",
-    date: "2026-09-25",
-    readTime: "7 min de lectura",
+    date: "2026-12-20",
+    readTime: "8 min de lectura",
     variant: 2,
     content: [
-      "\"Nuestra web se ve anticuada\" es casi siempre el motivo que dispara un rediseño. El problema es que la estética suele ser el síntoma menos importante: antes de rediseñar vale la pena entender qué está pasando realmente con el sitio actual.",
-      "Lo primero es revisar los datos: ¿de dónde viene el tráfico que ya tienes? ¿Qué páginas generan más conversiones, aunque se vean desactualizadas? Rediseñar sin mirar esto es arriesgarte a perder justamente lo que sí estaba funcionando.",
-      "Segundo, revisa el posicionamiento orgánico actual. Un rediseño que cambia URLs, estructura o contenido sin un plan de redirecciones puede borrar meses o años de trabajo de SEO en cuestión de días. Esto es, con diferencia, el error más costoso y más común.",
-      "Tercero, define qué debe lograr el sitio nuevo que el actual no logra. \"Que se vea más profesional\" no es un objetivo medible. \"Reducir la tasa de rebote en la página de servicios\" o \"aumentar los formularios completados\" sí lo es, y permite diseñar con un criterio claro en vez de solo gusto estético.",
-      "Un rediseño bien planteado no es un proyecto de diseño, es un proyecto de negocio con una capa de diseño encima. Empezar por los datos, no por el mood board, es lo que separa un sitio nuevo que mejora resultados de uno que simplemente se ve distinto.",
+      "\"Nuestra web se ve anticuada\" es casi siempre el motivo que dispara un rediseño. Pero la estética suele ser el síntoma menos importante. La pregunta útil es otra: ¿tu web está ayudando a tu negocio o le está restando clientes? Estas son las señales para saberlo.",
+      { type: "h2", text: "8 señales de que tu web necesita un rediseño" },
+      {
+        type: "ul",
+        items: [
+          "No genera contactos: tienes visitas, pero casi nadie llama, escribe ni rellena el formulario.",
+          "Es lenta, sobre todo en el móvil: si tarda varios segundos en cargar, muchas visitas se van antes de verla.",
+          "Se ve mal en el móvil: textos diminutos, botones difíciles de pulsar o contenido que se sale de la pantalla.",
+          "No aparece en Google cuando te buscan: tu competencia sale y tú no, ni siquiera para tus servicios en tu ciudad.",
+          "Ya no representa lo que vendes: has cambiado de servicios, de precios o de público, y la web sigue contando lo de antes.",
+          "Dependes de alguien para cada cambio: actualizar un texto o una foto requiere llamar a un proveedor y esperar.",
+          "Está desactualizada o es insegura: plataforma y plugins sin actualizar, avisos de seguridad o caídas.",
+          "No puedes medir nada: no sabes cuántas visitas llegan, de dónde vienen ni cuántas acaban en contacto.",
+        ],
+      },
+      "Si te reconoces en dos o tres de estas señales, probablemente no basta con retocar colores: conviene replantear la web.",
+      { type: "h2", text: "Cómo comprobarlo en 15 minutos" },
+      {
+        type: "ul",
+        items: [
+          "Ábrela en tu móvil e intenta encontrar tu teléfono, tus precios o el formulario de contacto en menos de 10 segundos.",
+          "Pasa tu web por PageSpeed Insights, la herramienta gratuita de Google, y mira la puntuación en móvil.",
+          "Revisa en Google Search Console por qué búsquedas apareces y cuántos clics recibes.",
+          "Mira en tu herramienta de analítica qué páginas reciben visitas y cuáles generan contactos.",
+          "Pide a alguien que no conozca tu empresa que te explique qué haces después de ver la portada durante 5 segundos.",
+        ],
+      },
+      { type: "h2", text: "Qué revisar antes de rediseñar" },
+      "Lo primero son los datos: de dónde viene el tráfico que ya tienes y qué páginas generan más contactos, aunque se vean desactualizadas. Rediseñar sin mirar esto es arriesgarte a perder justamente lo que sí funcionaba.",
+      "Lo segundo, el posicionamiento orgánico. Un rediseño que cambia URLs, estructura o contenido sin un plan de redirecciones puede borrar en días el trabajo SEO de meses o años. Es, con diferencia, el error más costoso y más común.",
+      "Y lo tercero, el objetivo. \"Que se vea más profesional\" no es medible; \"aumentar los formularios completados\" o \"que las páginas de servicio aparezcan en Google\" sí lo es, y permite diseñar con criterio en lugar de por gusto.",
+      { type: "h2", text: "¿Rediseño o mantenimiento?" },
+      "No siempre hace falta empezar de cero. Si la web cumple su objetivo pero se ha vuelto lenta o insegura, a veces basta con actualizarla y mantenerla: actualizaciones, copias de seguridad, seguridad y pequeños cambios mensuales. Si el problema es que no genera contactos, no aparece en Google o ya no representa tu negocio, entonces sí toca rediseñar.",
+      { type: "h2", text: "Cuánto cuesta rediseñar una web" },
+      {
+        type: "ul",
+        items: [
+          `Web One Page: ${price("WEB02")}, diseño personalizado, responsive, SEO básico, formulario, WhatsApp y textos legales.`,
+          `Web Corporativa: ${price("WEB03")}, hasta 8 páginas con blog, SEO inicial, formularios, Analytics y optimización de velocidad.`,
+          `Web Corporativa Pro: ${price("WEB04")}, hasta 15 páginas, 2 idiomas, landings por servicio, integración con CRM o newsletter y SEO por página.`,
+          `Si no tienes claro el diagnóstico, la Auditoría Express (${price("AUD01")}) revisa tu web y SEO básico y te da 3 oportunidades prioritarias. Es descontable si contratas un servicio en los 60 días siguientes.`,
+        ],
+      },
+      "Todos los precios son sin IVA y con alcance cerrado. Un rediseño bien planteado no es un proyecto de diseño: es un proyecto de negocio con una capa de diseño encima.",
+      {
+        type: "cta",
+        text: "¿Quieres saber si tu web necesita un rediseño o basta con mejorarla? Empezamos con una llamada de 30 minutos.",
+        href: "/servicios/diseno-web",
+        label: "Ver diseño web en Barcelona",
+      },
     ],
   },
   {
