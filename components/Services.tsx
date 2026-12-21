@@ -174,6 +174,21 @@ export default function Services() {
             </AnimatePresence>
           </div>
         </div>
+
+        {/* Enlaces de texto a todas las páginas de servicio: las pestañas solo
+            muestran el enlace del servicio activo y Google no ve el resto. */}
+        <nav aria-label="Todos los servicios" className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm">
+          <span className="font-semibold text-graphite">Todos los servicios:</span>
+          {services.map((s) => (
+            <Link
+              key={s.slug}
+              href={`/servicios/${s.slug}`}
+              className="font-medium text-ink underline decoration-violet/30 underline-offset-4 transition-colors hover:text-violet hover:decoration-violet"
+            >
+              {s.heading ?? s.title}
+            </Link>
+          ))}
+        </nav>
       </Container>
     </section>
   );
