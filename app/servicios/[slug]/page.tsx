@@ -64,13 +64,13 @@ const toolsBySlug: Record<string, { groups: ("web" | "design" | "data" | "ads" |
     groups: ["ads", "data"],
     title: "Plataformas de publicidad y medición",
     intro:
-      "Gestionamos campañas en Meta Ads y Google Ads, y medimos cada euro invertido con Google Analytics para saber qué anuncio trae clientes.",
+      "Gestionamos campañas en Meta Ads, Google Ads y TikTok Ads, y medimos cada euro invertido con Google Analytics para saber qué anuncio trae clientes.",
   },
   "email-marketing": {
     groups: ["ads"],
     title: "Herramientas de email marketing y CRM",
     intro:
-      "Trabajamos con Mailchimp, Klaviyo y HubSpot, y elegimos la más adecuada según tu volumen de contactos y las herramientas que ya usas.",
+      "Trabajamos con Mailchimp, Klaviyo, Brevo y HubSpot, y elegimos la más adecuada según tu volumen de contactos y las herramientas que ya usas.",
   },
   seo: {
     groups: ["data"],
