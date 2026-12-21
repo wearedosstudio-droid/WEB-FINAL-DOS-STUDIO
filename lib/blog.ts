@@ -13,7 +13,9 @@ export type ContentBlock =
   /** Respuesta directa de 40–60 palabras a la pregunta del artículo (AEO). */
   | { type: "answer"; text: string }
   /** Tabla de planes leída del Portfolio 2026 por código. */
-  | { type: "plans"; caption: string; codes: string[] };
+  | { type: "plans"; caption: string; codes: string[] }
+  /** Tabla comparativa libre (en móvil se muestra como fichas). */
+  | { type: "table"; caption: string; head: string[]; rows: string[][] };
 
 export type FaqItem = { question: string; answer: string };
 
@@ -39,35 +41,206 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-elegir-el-canal-de-adquisicion-adecuado",
     title: "Cómo elegir el canal de adquisición adecuado para tu negocio",
+    seoTitle: "Cómo elegir canales de marketing digital para tu negocio",
     excerpt:
-      "SEO, publicidad paga, redes sociales, email... no todos los canales sirven en la misma etapa. Una forma simple de decidir por dónde empezar.",
+      "SEO, publicidad, redes sociales, email… No todos los canales sirven en la misma etapa. Tres preguntas para decidir por dónde empezar y cuándo sumar el siguiente.",
     category: "Estrategia",
     date: "2026-09-02",
-    readTime: "6 min de lectura",
+    updated: "2026-12-21",
+    readTime: "8 min de lectura",
     variant: 0,
     content: [
-      "Uno de los errores más comunes al empezar a invertir en marketing digital es intentar estar en todos los canales a la vez. El resultado casi siempre es el mismo: presupuesto disperso, ningún canal con suficiente inversión para dar señal real, y la sensación de que \"el marketing no funciona\".",
-      "Antes de elegir un canal, conviene responder tres preguntas: ¿tu producto resuelve un problema que la gente ya está buscando activamente, o hay que despertar el interés? ¿Cuánto puedes esperar para ver resultados — necesitas ventas este mes o puedes invertir en construir un activo a 6 meses? ¿Tienes ya una base de clientes que no estás aprovechando?",
-      "Si la gente ya busca lo que vendes, SEO y SEM suelen ser el punto de partida más eficiente: capturan una demanda que ya existe. Si tu producto necesita ser descubierto — es nuevo, es una categoría poco conocida — la publicidad en redes sociales suele rendir mejor, porque permite mostrarlo a quien aún no lo estaba buscando.",
-      "Si ya tienes clientes o una lista de contactos y no les estás vendiendo nada más allá de la compra inicial, el email marketing suele ser el canal con mejor retorno por euro invertido, simplemente porque ya existe una relación de confianza previa.",
-      "La recomendación práctica: elige un canal principal, dale presupuesto y tiempo suficiente para generar datos reales (al menos 8 a 12 semanas), y solo entonces decide si sumar un segundo canal. Escalar lo que funciona casi siempre rinde más que dispersar la apuesta desde el día uno.",
+      {
+        type: "answer",
+        text: "Para elegir un canal de captación, responde tres preguntas: si tus clientes ya buscan lo que vendes, cuánto puedes esperar y si tienes clientes sin aprovechar. Si la demanda ya existe, empieza por SEO o anuncios en buscadores; si hay que despertarla, por redes sociales. Elige un canal principal y dale entre 8 y 12 semanas.",
+      },
+      "Uno de los errores más comunes al empezar a invertir en marketing digital es intentar estar en todos los canales a la vez. El resultado casi siempre es el mismo: presupuesto repartido, ningún canal con inversión suficiente para dar datos fiables y la sensación de que \"el marketing no funciona\".",
+      { type: "h2", text: "Antes de elegir: a quién te diriges y qué necesitas conseguir" },
+      "Un canal no es bueno o malo en abstracto: es bueno para un cliente concreto y un objetivo concreto. Antes de abrir ninguno, deja por escrito cuatro cosas:",
+      {
+        type: "ul",
+        items: [
+          "Tu cliente ideal: quién compra, qué problema tiene y dónde busca soluciones (Google, redes, recomendaciones).",
+          "Un objetivo medible: contactos, reservas, ventas o citas al mes. \"Tener más presencia\" no se puede medir.",
+          "El presupuesto y el tiempo reales: cuánto puedes invertir cada mes y si necesitas ventas este mes o puedes construir algo a medio plazo.",
+          "Lo que ya funciona: de dónde llegan hoy tus clientes. A menudo hay un canal infrautilizado que rinde más que abrir uno nuevo.",
+        ],
+      },
+      { type: "h2", text: "Las tres preguntas que deciden el canal" },
+      {
+        type: "ul",
+        items: [
+          "¿La gente ya busca lo que vendes? Si la respuesta es sí, SEO y publicidad en buscadores (SEM) capturan una demanda que ya existe y suelen ser el punto de partida más eficiente.",
+          "¿Hay que despertar el interés? Si tu producto es nuevo o la categoría es poco conocida, nadie lo está buscando todavía: la publicidad y el contenido en redes sociales permiten mostrarlo a quien encaja con tu cliente ideal.",
+          "¿Tienes clientes o contactos que no estás aprovechando? Si solo les vendes una vez, el email marketing suele ser el canal con mejor retorno, porque ya existe una relación de confianza.",
+        ],
+      },
+      { type: "h2", text: "Canales de marketing digital: para qué sirve cada uno" },
+      {
+        type: "table",
+        caption: "Comparativa de canales de marketing digital",
+        head: ["Canal", "Para qué sirve", "Cuándo da resultados", "Qué cuesta"],
+        rows: [
+          ["Web", "Es la base de todos los canales: convierte las visitas en contactos o ventas", "Desde que se publica", "Proyecto de pago único más mantenimiento"],
+          ["SEO", "Captar a quien ya busca lo que haces en Google", "Medio plazo: los primeros resultados suelen verse a partir del tercer mes", "Trabajo mensual, sin pagar por cada clic"],
+          ["Publicidad en buscadores (SEM)", "Vender ya, cubrir fechas puntuales o validar si hay demanda", "Desde el primer día de campaña", "Pagas cada clic mientras la campaña está activa"],
+          ["Redes sociales", "Dar a conocer la marca, generar confianza y despertar demanda", "Medio plazo en orgánico; días con publicidad", "Producción de contenido y, si hay anuncios, inversión aparte"],
+          ["Email marketing", "Volver a vender a quien ya te conoce", "Rápido, si ya tienes una base de contactos", "Bajo, pero necesita contactos con permiso"],
+        ],
+      },
+      { type: "h2", text: "La web va primero" },
+      "Todos los canales acaban llevando a la misma página: tu web. Si no explica bien qué haces, no carga rápido en el móvil o no facilita contactar, cada euro invertido en SEO, anuncios o redes rinde menos. Por eso, antes de abrir canales de captación, conviene revisar que la web convierte.",
+      { type: "h2", text: "Cómo empezar: un canal principal durante 8–12 semanas" },
+      {
+        type: "ul",
+        items: [
+          "Elige un canal principal según las tres preguntas anteriores.",
+          "Fija un indicador que importe al negocio (contactos o ventas, no seguidores ni impresiones) y apunta el punto de partida.",
+          "Asigna presupuesto y tiempo suficientes para que el canal genere datos fiables: al menos 8 a 12 semanas.",
+          "Revisa los resultados cada mes y ajusta mensajes, segmentación o contenidos.",
+          "Al final del periodo decide con datos: escalar, corregir o cambiar de canal.",
+        ],
+      },
+      { type: "h2", text: "Cuándo sumar un segundo canal" },
+      "Cuando el primer canal es rentable de forma estable, es el momento de añadir otro, a ser posible uno que lo complemente. Algunos ejemplos: anuncios en buscadores mientras el SEO madura; contenido en redes que alimenta una lista de email; o email para recuperar a quien llegó por SEO y no compró. Escalar lo que funciona casi siempre rinde más que repartir la apuesta desde el primer día.",
+      { type: "h2", text: "Errores frecuentes al elegir canales" },
+      {
+        type: "ul",
+        items: [
+          "Abrir todos los canales a la vez con un presupuesto que no alcanza para ninguno.",
+          "Medir el éxito con seguidores o \"me gusta\" en lugar de contactos y ventas.",
+          "Cambiar de canal cada mes, antes de tener datos suficientes para decidir.",
+          "Copiar lo que hace la competencia sin saber si a ellos les funciona.",
+          "No registrar de dónde llega cada contacto, y por tanto no saber qué canal rinde.",
+        ],
+      },
+      {
+        type: "cta",
+        text: "¿No tienes claro qué canal priorizar? En una sesión de consultoría estratégica analizamos tu caso y te decimos por dónde empezaríamos.",
+        href: "/servicios/consultoria-estrategica",
+        label: "Ver consultoría estratégica",
+      },
+    ],
+    faq: [
+      {
+        question: "¿Cuál es el mejor canal de marketing digital para una pyme?",
+        answer: "No hay uno mejor para todas. Si tus clientes ya buscan lo que vendes, empieza por SEO o anuncios en buscadores; si hay que dar a conocer el producto, por redes sociales; y si ya tienes clientes, por email marketing.",
+      },
+      {
+        question: "¿Cuánto tiempo hay que probar un canal antes de decidir?",
+        answer: "Entre 8 y 12 semanas como mínimo, con presupuesto suficiente y un indicador de negocio definido. Con menos tiempo los datos no son fiables y es fácil abandonar un canal que habría funcionado.",
+      },
+      {
+        question: "¿Puedo empezar con varios canales a la vez?",
+        answer: "Solo si el presupuesto permite dar a cada uno la inversión y el tiempo que necesita. Si no, es mejor un canal principal bien trabajado y sumar el segundo cuando el primero sea rentable.",
+      },
+      {
+        question: "¿Qué canal es más barato?",
+        answer: "El email marketing, si ya tienes una base de contactos con permiso. El SEO no cobra por clic pero requiere trabajo mensual y tiempo; la publicidad da resultados rápidos, pero cuesta mientras está activa.",
+      },
     ],
   },
   {
     slug: "seo-vs-sem-que-conviene-segun-tu-etapa",
     title: "SEO vs. SEM: qué conviene según la etapa de tu negocio",
+    seoTitle: "SEO vs. SEM: diferencias y cuál conviene a tu negocio",
     excerpt:
-      "No es una pregunta de cuál es mejor, sino de cuál resuelve lo que necesitas ahora. Una guía corta para decidir sin perder meses.",
+      "SEO y SEM compiten por el mismo espacio en Google, pero funcionan al revés. Diferencias, cuándo conviene cada uno y cómo combinarlos según la etapa de tu negocio.",
     category: "SEO",
     date: "2026-09-16",
-    readTime: "5 min de lectura",
+    updated: "2026-12-21",
+    readTime: "8 min de lectura",
     variant: 1,
     content: [
-      "SEO y SEM compiten por el mismo espacio — los resultados de búsqueda — pero funcionan de forma casi opuesta. SEM (publicidad en buscadores) da visibilidad inmediata mientras pagas; SEO construye visibilidad que permanece, pero toma tiempo en madurar.",
-      "Si necesitas ventas esta semana — un lanzamiento, una fecha comercial puntual, validar si existe demanda real para un producto nuevo — SEM es la herramienta correcta. Te da datos en días, no en meses.",
-      "Si tu negocio ya tiene cierta estabilidad y quieres reducir la dependencia de pagar por cada clic a largo plazo, SEO es la inversión que tiene sentido. El problema es que mucha gente lo abandona a los dos meses porque no ve resultados inmediatos, cuando en realidad recién empieza a dar señal entre el mes 3 y el mes 6.",
-      "La combinación más sana, cuando el presupuesto lo permite, es usar SEM para generar ventas mientras el trabajo de SEO madura en segundo plano. Así no dependes de un solo canal mientras construyes el que te va a dar estabilidad a futuro.",
-      "Lo que no tiene sentido es invertir en SEO esperando resultados de SEM, ni invertir en SEM esperando que el gasto baje solo con el tiempo — son herramientas distintas, para momentos distintos del negocio.",
+      {
+        type: "answer",
+        text: "El SEO consigue visitas desde los resultados orgánicos de Google sin pagar por clic, pero tarda meses en madurar; el SEM compra visibilidad inmediata con anuncios y desaparece cuando dejas de pagar. Conviene el SEM para vender ya o validar demanda, el SEO para reducir el coste por cliente a largo plazo, y combinarlos cuando el presupuesto lo permite.",
+      },
+      "SEO y SEM compiten por el mismo espacio, los resultados de búsqueda, pero funcionan de forma casi opuesta. La pregunta útil no es cuál es mejor, sino cuál resuelve lo que tu negocio necesita ahora.",
+      { type: "h2", text: "Qué es el SEO y qué es el SEM" },
+      "El SEO (posicionamiento orgánico) es el trabajo para que tu web aparezca en los resultados naturales de Google: contenido que responde a lo que busca tu cliente, una web técnicamente sana y autoridad, es decir, otras webs que te enlazan. No pagas por cada visita, pero requiere trabajo continuado.",
+      "El SEM (publicidad en buscadores, normalmente Google Ads) consiste en pujar para que tu anuncio aparezca, marcado como patrocinado, cuando alguien busca determinadas palabras. Pagas cada clic y controlas al momento a quién, cuándo y dónde se muestra.",
+      { type: "h2", text: "Diferencias entre SEO y SEM" },
+      {
+        type: "table",
+        caption: "Diferencias entre SEO y SEM",
+        head: ["", "SEO", "SEM"],
+        rows: [
+          ["Dónde apareces", "Resultados orgánicos", "Anuncios marcados como patrocinados"],
+          ["Velocidad", "Los primeros resultados suelen verse a partir del tercer mes", "Desde el primer día de campaña"],
+          ["Coste", "Trabajo mensual, sin pagar por cada clic", "Pagas cada clic mientras la campaña está activa"],
+          ["Si dejas de invertir", "Las posiciones se mantienen un tiempo y se pierden poco a poco", "La visibilidad desaparece al momento"],
+          ["Control", "Depende de Google y de la competencia", "Controlas mensajes, horarios, zonas y presupuesto"],
+          ["Ideal para", "Demanda estable y construir un activo propio", "Lanzamientos, fechas puntuales y validar demanda"],
+        ],
+      },
+      { type: "h2", text: "Cuándo conviene el SEM" },
+      {
+        type: "ul",
+        items: [
+          "Necesitas ventas o contactos esta semana: un lanzamiento, una promoción o una fecha comercial concreta.",
+          "Quieres validar si existe demanda para un producto o servicio nuevo antes de invertir en contenido.",
+          "Compites por búsquedas muy disputadas en las que tardarías mucho en posicionar de forma orgánica.",
+          "Tu web todavía no tiene posiciones y necesitas tráfico mientras el SEO madura.",
+        ],
+      },
+      { type: "h2", text: "Cuándo conviene el SEO" },
+      {
+        type: "ul",
+        items: [
+          "Tu negocio tiene cierta estabilidad y quieres reducir la dependencia de pagar por cada clic.",
+          "Tus clientes buscan información antes de comprar: guías, precios, comparativas.",
+          "Trabajas una zona concreta, como Barcelona, y quieres aparecer en Google Maps y en las búsquedas \"cerca de mí\".",
+          "Puedes esperar unos meses a cambio de un canal que sigue trayendo visitas sin pagar por cada una.",
+        ],
+      },
+      "El error más habitual es abandonar el SEO a los dos meses por no ver resultados, cuando suele empezar a dar señal a partir del tercer mes.",
+      { type: "h2", text: "Cómo combinarlos" },
+      "La combinación más sana, cuando el presupuesto lo permite, es usar el SEM para generar ventas mientras el SEO madura en segundo plano. Además, se ayudan entre sí:",
+      {
+        type: "ul",
+        items: [
+          "Las campañas de SEM muestran en días qué búsquedas generan contactos: esos datos ayudan a decidir qué contenidos trabajar en SEO.",
+          "A medida que el SEO posiciona una búsqueda, puedes reducir la puja de esa palabra y mover el presupuesto a otras.",
+          "Ambos llevan a las mismas páginas: si mejoras la web para que convierta, mejoran los dos canales a la vez.",
+        ],
+      },
+      { type: "h2", text: "SEO, SEM y los buscadores con inteligencia artificial" },
+      "Los resúmenes con IA de Google y los asistentes como ChatGPT responden muchas preguntas directamente y citan las páginas de donde sacan la respuesta. Para que tu web sea una de esas fuentes, importa lo mismo que en el SEO: contenido claro que responda a preguntas concretas, datos verificables y una web técnicamente sana. Los anuncios, en cambio, no hacen que una IA te cite.",
+      { type: "h2", text: "Errores habituales" },
+      {
+        type: "ul",
+        items: [
+          "Esperar del SEO resultados en semanas, como si fuera publicidad.",
+          "Esperar que el coste del SEM baje solo con el tiempo: sin optimización, se mantiene o sube.",
+          "Mandar los anuncios a la página de inicio en lugar de a una página específica para esa búsqueda.",
+          "No medir los contactos que llegan de cada canal, solo los clics.",
+        ],
+      },
+      {
+        type: "cta",
+        text: "¿Quieres saber en qué posición está hoy tu web y qué búsquedas puedes ganar? La auditoría SEO es el punto de partida.",
+        href: "/servicios/seo",
+        label: "Ver servicio de SEO",
+      },
+    ],
+    faq: [
+      {
+        question: "¿Qué es mejor, SEO o SEM?",
+        answer: "Depende de la etapa del negocio. El SEM es mejor para resultados inmediatos y fechas concretas; el SEO, para reducir el coste por cliente a largo plazo. Si el presupuesto lo permite, lo ideal es combinarlos.",
+      },
+      {
+        question: "¿Cuánto tarda el SEO en dar resultados?",
+        answer: "Los primeros resultados suelen verse a partir del tercer mes, porque Google necesita tiempo para rastrear, evaluar y dar autoridad a los contenidos nuevos. Por eso el SEO se plantea como un trabajo de medio plazo.",
+      },
+      {
+        question: "¿El SEM mejora el posicionamiento orgánico?",
+        answer: "No directamente: pagar anuncios no mejora tus posiciones orgánicas. Pero los datos de las campañas indican qué búsquedas generan contactos, y eso ayuda a decidir qué trabajar en SEO.",
+      },
+      {
+        question: "¿Se puede hacer SEM con poco presupuesto?",
+        answer: "Sí, si se limita a pocas búsquedas muy concretas y a una zona geográfica. Con un presupuesto muy bajo los datos tardan en ser fiables, así que conviene concentrarlo en lugar de repartirlo.",
+      },
     ],
   },
   {
@@ -138,17 +311,92 @@ export const blogPosts: BlogPost[] = [
     seoTitle: "Automatización de marketing: por dónde empezar",
     title: "Automatización de marketing: por dónde empezar sin complicarte",
     excerpt:
-      "No hace falta un sistema complejo para empezar a automatizar. Estos son los tres flujos con mejor retorno para arrancar.",
+      "No hace falta un sistema complejo para empezar a automatizar. Qué ordenar antes, los tres flujos con mejor retorno para arrancar y qué medir en cada uno.",
     category: "Automatización",
     date: "2026-10-01",
-    readTime: "5 min de lectura",
+    updated: "2026-12-21",
+    readTime: "7 min de lectura",
     variant: 0,
     content: [
-      "Automatización suena a un proyecto grande y técnico, pero la mayoría de los negocios obtienen el 80% del beneficio con apenas tres flujos bien configurados, no con un sistema complejo de decenas de reglas.",
-      "El primero es la respuesta inmediata a un nuevo lead. Si alguien llena un formulario y recibe respuesta recién al día siguiente, ya perdiste una parte de ese interés. Un flujo simple que confirme recepción y avise a tu equipo comercial al instante suele ser la automatización con mejor retorno de todas.",
-      "El segundo es la recuperación de interés: alguien que visitó tu web, pidió información o abandonó un carrito, y no volvió. Un recordatorio automático en las 24 a 48 horas siguientes recupera una parte significativa de esas oportunidades sin que nadie tenga que acordarse manualmente de escribirles.",
-      "El tercero es la bienvenida: el primer contacto automático que recibe alguien apenas se suscribe o se convierte en cliente. Es el momento de mayor atención que vas a tener con esa persona — vale la pena que esté bien pensado, no que sea un mensaje genérico.",
-      "La recomendación es empezar por estos tres, medir su impacto real durante un mes, y recién después evaluar si tiene sentido sumar flujos más complejos. La automatización rinde cuando resuelve una fricción real, no cuando se añade por añadir.",
+      {
+        type: "answer",
+        text: "Para empezar con la automatización de marketing no hace falta una herramienta compleja: primero reúne tus contactos en un solo lugar y define qué quieres conseguir. Después activa tres flujos: respuesta inmediata a cada nuevo contacto, recuperación de quien mostró interés y no volvió, y bienvenida a nuevos suscriptores o clientes. Mide un mes antes de añadir más.",
+      },
+      "Automatización suena a un proyecto grande y técnico, pero la mayoría de los negocios obtiene la mayor parte del beneficio con unos pocos flujos bien configurados, no con un sistema de decenas de reglas.",
+      { type: "h2", text: "Qué es la automatización de marketing" },
+      "Es hacer que ciertos mensajes y tareas ocurran solos cuando un contacto hace algo: rellenar un formulario, suscribirse, abandonar un carrito o no responder en unos días. El objetivo no es sustituir el trato personal, sino que ningún contacto se quede sin respuesta porque alguien olvidó escribirle.",
+      { type: "h2", text: "Antes de automatizar: ordena tus datos" },
+      "El error más común es diseñar flujos antes de tener los contactos en orden. Antes de elegir herramienta:",
+      {
+        type: "ul",
+        items: [
+          "Reúne los contactos en un solo lugar (un CRM o, al principio, una base bien mantenida) que sea la fuente de verdad.",
+          "Decide qué datos necesitas de cada contacto: de dónde llega, qué le interesa y en qué punto está (interesado, cliente, inactivo).",
+          "Asegúrate de tener su consentimiento para enviarle comunicaciones y de que darse de baja sea sencillo.",
+          "Define qué es un contacto cualificado para tu negocio, para que los avisos al equipo comercial tengan sentido.",
+        ],
+      },
+      { type: "h2", text: "Los tres primeros flujos" },
+      "El primero es la respuesta inmediata a un nuevo contacto. Si alguien rellena un formulario y no recibe respuesta hasta el día siguiente, parte de ese interés ya se ha perdido. Un flujo sencillo que confirme la recepción y avise al instante a tu equipo comercial suele ser la automatización con mejor retorno.",
+      "El segundo es la recuperación de interés: alguien que visitó tu web, pidió información o abandonó un carrito y no volvió. Un recordatorio automático en las 24 a 48 horas siguientes recupera parte de esas oportunidades sin que nadie tenga que acordarse de escribirles.",
+      "El tercero es la bienvenida: el primer mensaje que recibe alguien nada más suscribirse o convertirse en cliente. Es el momento de mayor atención que vas a tener con esa persona, así que merece un mensaje bien pensado, no uno genérico.",
+      { type: "h2", text: "Qué medir en cada flujo" },
+      {
+        type: "ul",
+        items: [
+          "Respuesta a nuevos contactos: el tiempo hasta la primera respuesta y cuántos contactos pasan a una llamada o reunión.",
+          "Recuperación: cuántas ventas o solicitudes se recuperan después del recordatorio.",
+          "Bienvenida: la tasa de apertura y de clic, y cuántos nuevos suscriptores acaban comprando.",
+          "En todos: las bajas y quejas, que avisan si el mensaje o la frecuencia no encajan.",
+        ],
+      },
+      { type: "h2", text: "Cuándo añadir más flujos" },
+      "Cuando los tres primeros funcionan y los has medido durante al menos un mes, tiene sentido sumar otros según tu negocio:",
+      {
+        type: "ul",
+        items: [
+          "Posventa: agradecer la compra, pedir una reseña o recordar la reposición.",
+          "Nutrición de contactos: una secuencia de contenidos útiles para quien tarda semanas en decidir.",
+          "Reactivación: un mensaje para clientes que hace tiempo que no compran.",
+          "Avisos internos: tareas automáticas para el equipo cuando un contacto cumple ciertas condiciones.",
+        ],
+      },
+      { type: "h2", text: "Errores al empezar" },
+      {
+        type: "ul",
+        items: [
+          "Comprar la herramienta antes de definir el proceso y los mensajes.",
+          "Enviar mensajes genéricos que no tienen en cuenta qué hizo el contacto.",
+          "Automatizar envíos a contactos que no han dado su permiso.",
+          "Configurar los flujos y no volver a revisarlos.",
+          "Empezar con demasiadas reglas: cuanto más complejo, más difícil saber qué funciona.",
+        ],
+      },
+      "La recomendación es empezar por estos tres, medir su impacto real durante un mes y solo después valorar flujos más complejos. La automatización rinde cuando resuelve una fricción real, no cuando se añade por añadir.",
+      {
+        type: "cta",
+        text: "¿Quieres que ningún contacto se enfríe esperando una respuesta? Te ayudamos a definir y montar tus primeros flujos.",
+        href: "/servicios/automatizacion",
+        label: "Ver servicio de automatización",
+      },
+    ],
+    faq: [
+      {
+        question: "¿Qué herramienta necesito para automatizar mi marketing?",
+        answer: "La que encaje con tu volumen y con lo que ya usas. Para empezar basta con un CRM o una herramienta de email con automatizaciones; lo importante es definir antes los flujos y los mensajes, no la marca del software.",
+      },
+      {
+        question: "¿La automatización de marketing es solo para empresas grandes?",
+        answer: "No. Una pyme con un formulario de contacto y una lista de clientes ya puede beneficiarse de tres flujos sencillos: respuesta inmediata, recuperación y bienvenida.",
+      },
+      {
+        question: "¿Es legal enviar emails automáticos a mis contactos?",
+        answer: "Sí, siempre que tengas su consentimiento o una relación previa que lo permita, y que cada mensaje ofrezca una forma sencilla de darse de baja. Si tienes dudas sobre tu caso, consulta con un asesor en protección de datos.",
+      },
+      {
+        question: "¿Cuánto tarda la automatización en dar resultados?",
+        answer: "Un flujo de respuesta inmediata se nota desde el primer día. Para valorar el conjunto, mide al menos un mes antes de ajustar o añadir flujos nuevos.",
+      },
     ],
   },
 ];

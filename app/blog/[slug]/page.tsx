@@ -58,6 +58,51 @@ function Block({ block }: { block: ContentBlock }) {
       </div>
     );
   }
+  if (block.type === "table") {
+    return (
+      <div>
+        {/* Escritorio: tabla */}
+        <div className="hidden overflow-hidden rounded-2xl border border-line md:block">
+          <table className="w-full text-left text-sm">
+            <caption className="sr-only">{block.caption}</caption>
+            <thead className="bg-violet-soft/40 text-xs uppercase tracking-wider text-graphite">
+              <tr>
+                {block.head.map((h) => (
+                  <th key={h} scope="col" className="px-5 py-3 font-semibold">{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-line">
+              {block.rows.map((row) => (
+                <tr key={row[0]} className="align-top">
+                  <th scope="row" className="px-5 py-4 font-semibold text-ink">{row[0]}</th>
+                  {row.slice(1).map((cell, i) => (
+                    <td key={i} className="px-5 py-4 leading-relaxed text-graphite">{cell}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        {/* Móvil: una ficha por fila */}
+        <div className="space-y-3 md:hidden">
+          {block.rows.map((row) => (
+            <div key={row[0]} className="rounded-2xl border border-line p-5">
+              <p className="font-display text-base font-bold text-ink">{row[0]}</p>
+              <dl className="mt-3 space-y-2 text-sm">
+                {row.slice(1).map((cell, i) => (
+                  <div key={i}>
+                    <dt className="text-xs font-semibold uppercase tracking-wider text-violet">{block.head[i + 1]}</dt>
+                    <dd className="mt-0.5 leading-relaxed text-graphite">{cell}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          ))}
+        </div>
+      </div>
+    );
+  }
   if (block.type === "plans") {
     const plans = block.codes.map((code) => {
       const plan = getPlanByCode(code);

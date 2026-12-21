@@ -42,7 +42,8 @@ Además de la tarea del día:
 - [x] 2026-12-20 · Velocidad (auditoría): el titular de la home se pinta sin esperar a la animación; LCP = primer pintado (PR #16)
 - [x] 2026-12-20 · AEO (auditoría): pregunta + respuesta directa en la home y en /proceso; respuesta corta, tablas de planes y FAQ con FAQPage en los 3 artículos de precios (PR #18)
 - [ ] GEO (auditoría, necesita datos del usuario): nombres, trayectoria, foto y LinkedIn de los dos socios en /nosotros; autor en los artículos con marcado Person; sameAs con los perfiles sociales; dirección o zona de servicio en web y datos estructurados
-- [ ] Contenido (auditoría): ampliar los 3 artículos antiguos (540–585 palabras) con subtítulos, listas y FAQ
+- [x] 2026-12-21 · Contenido (auditoría): 3 artículos antiguos ampliados (canales, SEO vs. SEM, automatización) con respuesta corta, tablas comparativas, temas de la competencia, FAQ con FAQPage y español de España (PR #NUM)
+- [x] 2026-12-21 · Revisión semanal: sitemap (25 URL), canónicas, enlaces internos, redirecciones y 404 correctos; LCP móvil < 1 s en home, servicio y artículo. Sin incidencias
 - [x] 2026-12-20 · GEO (auditoría): /llms.txt generado con los datos de la web (PR #16)
 - [ ] Artículo: "Consultoría de marketing: qué es, cuándo contratarla y cuánto cuesta" (refuerza "consultoría estratégica marketing"), enlazado con el servicio
 - [ ] Artículo: "Branding para pymes: qué incluye y por dónde empezar" (refuerza "servicios de branding"), enlazado con el servicio
