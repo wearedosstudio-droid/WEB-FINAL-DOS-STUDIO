@@ -8,6 +8,7 @@ import ServiceIcon from "@/components/ui/ServiceIcon";
 import Accordion from "@/components/ui/Accordion";
 import CtaBanner from "@/components/CtaBanner";
 import ServiceGuide from "@/components/ServiceGuide";
+import ToolsSection from "@/components/ToolsSection";
 import PageHero from "@/components/ui/PageHero";
 import JsonLd, { breadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { fitDescription, ogImages, siteUrl } from "@/lib/site";
@@ -51,6 +52,22 @@ function shortPrice(plan: Plan) {
 }
 
 /** Preguntas comerciales generadas con los datos del Portfolio (precio y permanencia). */
+/** Herramientas que se muestran en cada servicio (solo donde aportan). */
+const toolsBySlug: Record<string, { groups: ("web" | "design" | "data" | "ai")[]; title: string; intro: string }> = {
+  "diseno-web": {
+    groups: ["web", "design"],
+    title: "Con qué hacemos tu web",
+    intro:
+      "Elegimos la tecnología según el proyecto, no al revés: a medida con Next.js, en WordPress, Webflow o Framer para webs corporativas, y en Shopify o WooCommerce para tiendas online.",
+  },
+  seo: {
+    groups: ["data"],
+    title: "Herramientas de SEO y medición",
+    intro:
+      "Trabajamos el posicionamiento con datos reales: Search Console para posiciones e indexación, Google Analytics para el tráfico y las conversiones, y Semrush para palabras clave y competencia.",
+  },
+};
+
 function commercialFaq(service: Service, category?: Category, fromPlan?: Plan) {
   const name = lower(service.title);
   if (!category || !fromPlan) {
@@ -256,6 +273,15 @@ export default function ServiceDetailPage({
         </section>
 
         {service.guide && <ServiceGuide sections={service.guide} />}
+
+        {toolsBySlug[service.slug] && (
+          <ToolsSection
+            groups={toolsBySlug[service.slug].groups}
+            title={toolsBySlug[service.slug].title}
+            intro={toolsBySlug[service.slug].intro}
+            className="border-t border-line !py-20"
+          />
+        )}
 
         {category && (
           <section className="border-t border-line bg-[#F7F5FF] py-20">
