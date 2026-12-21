@@ -5,6 +5,7 @@ import Manifesto from "@/components/Manifesto";
 import ValueProposition from "@/components/ValueProposition";
 import Problems from "@/components/Problems";
 import AnswerBlock from "@/components/AnswerBlock";
+import ToolsSection from "@/components/ToolsSection";
 import About from "@/components/About";
 import Process from "@/components/Process";
 import Services from "@/components/Services";
@@ -55,6 +56,7 @@ export default function Home() {
         <About />
         <Process />
         <Services />
+        <ToolsSection className="border-t border-line" />
         <Differentiators />
         <FaqSection />
         <ExploreCards />
