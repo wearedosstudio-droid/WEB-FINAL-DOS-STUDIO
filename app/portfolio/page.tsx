@@ -323,6 +323,15 @@ export default function PortfolioPage() {
                     </div>
                   )}
                   <Notes notes={category.notes} />
+                  {category.id === "web-ecommerce" && (
+                    <p className="text-sm text-graphite">
+                      ¿Todavía no tienes identidad corporativa o necesitas renovarla?{" "}
+                      <Link href="/servicios/branding" className="font-semibold text-violet underline-offset-4 hover:underline">
+                        Lo trabajamos en nuestro estudio de branding
+                      </Link>
+                      .
+                    </p>
+                  )}
                 </Sheet>
               ))}
 

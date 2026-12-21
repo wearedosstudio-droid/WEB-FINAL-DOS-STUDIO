@@ -48,7 +48,7 @@ Además de la tarea del día:
 - [x] 2026-12-20 · GEO (auditoría): /llms.txt generado con los datos de la web (PR #16)
 - [x] 2026-12-21 · Presupuesto web: artículo de precios orientado a "presupuesto página web Barcelona" (título, respuesta corta, qué debe incluir un presupuesto, cómo pedirlo, FAQ), FAQ de presupuesto en diseño web, enlaces cruzados y formulario con el servicio preseleccionado (?servicio=diseno-web) (PR #24)
 - [x] 2026-12-21 · Email marketing Barcelona: título y H1 "Agencia de email marketing en Barcelona", guía (tipos de email, entregabilidad SPF/DKIM/DMARC y baja en un clic, protección de datos, qué medimos), 3 FAQ nuevas (precio, legalidad, spam) y descripción con la búsqueda (PR #25)
-- [ ] Estudio de branding (6 + 2 impresiones): reforzar /servicios/branding para "estudio de branding" y "branding studio" (H2 con la búsqueda, proceso de un estudio de branding, entregables) y enlazarlo desde home y portfolio
+- [x] 2026-12-21 · Estudio de branding: sección "Cómo trabaja un estudio de branding" (4 fases con entregables), "branding studio" en el texto local, FAQ "¿Qué hace un estudio de branding?" y "¿Cuánto cuesta?"; enlaces de texto a todos los servicios en la home (las pestañas solo exponían uno) y enlace desde el portfolio (PR #26)
 - [ ] Artículo: "Consultoría de marketing: qué es, cuándo contratarla y cuánto cuesta" (refuerza "consultoría estratégica marketing"), enlazado con el servicio
 - [ ] Artículo: "Branding para pymes: qué incluye y por dónde empezar" (refuerza "servicios de branding"), enlazado con el servicio
 - [x] 2026-12-20 · Blog: listado ordenado por fecha, fecha de actualización visible y en el sitemap; artículos relacionados de la misma categoría primero (PR #18)

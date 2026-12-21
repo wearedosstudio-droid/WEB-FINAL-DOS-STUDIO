@@ -291,11 +291,22 @@ export const services: Service[] = [
     idealFor:
       "Marcas naciendo desde cero, o negocios en crecimiento cuya identidad actual ya no representa lo que realmente venden.",
     local: [
-      "Creamos y ordenamos la identidad de marca de empresas de Barcelona que necesitan verse igual de profesionales en su web, sus redes y cualquier pieza impresa.",
+      "Somos un estudio de branding (branding studio) en Barcelona: creamos y ordenamos la identidad de marca de empresas que necesitan verse igual de profesionales en su web, sus redes y cualquier pieza impresa.",
       "Empezamos por la estrategia (posicionamiento, competencia y tono de voz) antes de diseñar nada, y entregamos un sistema de marca con lineamientos claros para que tu equipo pueda aplicarlo sin depender de nosotros.",
       "El branding se presupuesta a medida y se coordina con el resto del ecosistema digital: una marca bien definida es la base de una buena web y de unas redes reconocibles.",
     ],
     guide: [
+      {
+        title: "Cómo trabaja un estudio de branding",
+        intro: "Un proyecto de branding no empieza por el logotipo. Así trabajamos cada marca en nuestro estudio, y esto es lo que recibes en cada fase.",
+        variant: "steps",
+        items: [
+          { title: "Diagnóstico y estrategia", text: "Entrevistas con tu equipo, análisis de tu competencia y definición del posicionamiento y la personalidad de la marca. Recibes el documento de estrategia que guía todo el diseño." },
+          { title: "Concepto creativo", text: "Traducimos la estrategia en una idea visual y verbal, y te la presentamos aplicada a usos reales (web, redes, papelería) para decidir con contexto, no sobre un logotipo aislado." },
+          { title: "Sistema de identidad", text: "Desarrollamos el logotipo y sus variantes, la paleta de color, las tipografías, el sistema gráfico y el tono de voz." },
+          { title: "Manual y aplicaciones", text: "Entregamos el manual de marca, las plantillas para el día a día y todos los archivos editables, para que tu equipo aplique la marca sin depender de nosotros." },
+        ],
+      },
       {
         title: "Qué incluyen nuestros servicios de branding",
         intro: "Un proyecto de branding no es solo un logotipo: es un sistema completo que tu equipo puede aplicar con criterio. Cada proyecto se presupuesta según las piezas que necesitas.",
@@ -361,6 +372,8 @@ export const services: Service[] = [
       { title: "Manual y aplicación", description: "Entregamos lineamientos claros y aplicamos el sistema en tus canales principales." },
     ],
     faq: [
+      { question: "¿Qué hace un estudio de branding?", answer: "Define la estrategia de una marca (qué representa, para quién y por qué elegirla) y la traduce en un sistema de identidad completo: logotipo, color, tipografía, tono de voz y manual de uso. Un estudio de branding no entrega solo un logo, sino las reglas para que la marca se reconozca en cualquier canal." },
+      { question: "¿Cuánto cuesta un proyecto de branding?", answer: "Se presupuesta a medida, según si partes de cero o es un rebranding, si incluye naming y cuántas aplicaciones y plantillas necesitas. Empezamos con una llamada de 30 minutos y te enviamos un presupuesto cerrado antes de empezar." },
       { question: "¿El proceso incluye el naming de la marca?", answer: "Sí, si todavía no tienes nombre definido podemos trabajarlo dentro de la fase de estrategia, como parte separada del proyecto." },
       { question: "¿Entregan los archivos editables?", answer: "Sí, recibes el logotipo en todos los formatos necesarios (vectorial y raster) junto con el manual de marca completo." },
       { question: "¿Pueden rediseñar una marca que ya existe?", answer: "Sí, trabajamos tanto identidades desde cero como rebrandings de marcas que necesitan evolucionar sin perder lo que ya las identifica." },
