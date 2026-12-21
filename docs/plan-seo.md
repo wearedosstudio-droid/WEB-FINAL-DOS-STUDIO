@@ -28,7 +28,9 @@ Además de la tarea del día:
 
 ## Tareas
 
-> Prioridad: primero las búsquedas que ya tienen impresiones en Search Console (revisión del 2026-12-19).
+> Prioridad: primero las búsquedas que ya tienen impresiones en Search Console (revisión del 2026-12-21).
+>
+> Search Console 2026-12-21 (24 h): 51 impresiones (190 en 3 meses), posición media 75,4. Consultas: "presupuesto página web Barcelona" 15, "estudio de branding" 6, "estudio diseño web" 3, "diseño web Barcelona precios" 3, "email marketing Barcelona" 3, "gestión redes sociales Barcelona" 3, "precios diseño web Barcelona" 2, "branding studio" 2.
 
 - [x] 2026-12-17 · Páginas de servicio: títulos con precio, tabla de precios, sección "… en Barcelona", FAQ con marcado (PR #7)
 - [x] 2026-12-18 · Gestión de redes sociales: temas de la competencia (qué red necesita tu empresa, por qué no venden, mes de trabajo, reels y TikTok, interno vs. freelance vs. agencia), corrección de datos según el Portfolio y cabecera PageHero en todos los servicios (PR #8)
@@ -41,10 +43,12 @@ Además de la tarea del día:
 - [x] 2026-12-20 · Técnico (auditoría): og:image en todas las páginas, títulos ≤60 y descripciones ≤160, image y dateModified en BlogPosting (PR #16)
 - [x] 2026-12-20 · Velocidad (auditoría): el titular de la home se pinta sin esperar a la animación; LCP = primer pintado (PR #16)
 - [x] 2026-12-20 · AEO (auditoría): pregunta + respuesta directa en la home y en /proceso; respuesta corta, tablas de planes y FAQ con FAQPage en los 3 artículos de precios (PR #18)
-- [ ] GEO (auditoría, necesita datos del usuario): nombres, trayectoria, foto y LinkedIn de los dos socios en /nosotros; autor en los artículos con marcado Person; sameAs con los perfiles sociales; dirección o zona de servicio en web y datos estructurados
 - [x] 2026-12-21 · Contenido (auditoría): 3 artículos antiguos ampliados (canales, SEO vs. SEM, automatización) con respuesta corta, tablas comparativas, temas de la competencia, FAQ con FAQPage y español de España (PR #19)
 - [x] 2026-12-21 · Revisión semanal: sitemap (25 URL), canónicas, enlaces internos, redirecciones y 404 correctos; LCP móvil < 1 s en home, servicio y artículo. Sin incidencias
 - [x] 2026-12-20 · GEO (auditoría): /llms.txt generado con los datos de la web (PR #16)
+- [ ] Presupuesto web (15 impresiones/día): artículo de precios y servicio de diseño web orientados a "presupuesto página web Barcelona" y "precios diseño web Barcelona" — título y H1 con "presupuesto", sección "qué debe incluir un presupuesto de página web", "cómo pedir presupuesto" con CTA a contacto y enlazado cruzado entre ambas páginas
+- [ ] Email marketing Barcelona (3 impresiones): ampliar /servicios/email-marketing con temas de la competencia ("agencia de email marketing en Barcelona", qué incluye, herramientas, RGPD, FAQ) sin inventar precios que no estén en el Portfolio
+- [ ] Estudio de branding (6 + 2 impresiones): reforzar /servicios/branding para "estudio de branding" y "branding studio" (H2 con la búsqueda, proceso de un estudio de branding, entregables) y enlazarlo desde home y portfolio
 - [ ] Artículo: "Consultoría de marketing: qué es, cuándo contratarla y cuánto cuesta" (refuerza "consultoría estratégica marketing"), enlazado con el servicio
 - [ ] Artículo: "Branding para pymes: qué incluye y por dónde empezar" (refuerza "servicios de branding"), enlazado con el servicio
 - [x] 2026-12-20 · Blog: listado ordenado por fecha, fecha de actualización visible y en el sitemap; artículos relacionados de la misma categoría primero (PR #18)
@@ -59,3 +63,5 @@ Además de la tarea del día:
 - [ ] Artículo: guía de SEO local en Barcelona y ficha de Google Business
 - [ ] Imagen para redes (Open Graph) propia por artículo y por servicio
 - [x] 2026-12-20 · Rendimiento: LCP de la home en móvil = primer pintado, 0,8–1,1 s en producción (PR #16)
+
+- [ ] BLOQUEADA hasta recibir los datos del usuario (saltar en la rutina) · GEO (auditoría): nombres, trayectoria, foto y LinkedIn de los dos socios en /nosotros; autor en los artículos con marcado Person; sameAs con los perfiles sociales; dirección o zona de servicio en web y datos estructurados
