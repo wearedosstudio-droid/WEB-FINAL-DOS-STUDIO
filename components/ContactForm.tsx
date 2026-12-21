@@ -19,14 +19,24 @@ const services = [
   "Consultoría estratégica",
 ];
 
+/** "Diseño web" → "diseno-web" */
+const toSlug = (s: string) =>
+  s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-");
+
 export default function ContactForm() {
   const [status, setStatus] = useState<Status>("idle");
   const [plan, setPlan] = useState<Plan | null>(null);
+  const [service, setService] = useState("");
 
-  // Plan elegido desde /servicios o /portfolio (?plan=AUD04).
+  // Plan elegido desde /servicios o /portfolio (?plan=AUD04) y servicio
+  // preseleccionado desde un artículo o una página de servicio (?servicio=diseno-web).
   useEffect(() => {
-    const code = new URLSearchParams(window.location.search).get("plan");
+    const params = new URLSearchParams(window.location.search);
+    const code = params.get("plan");
     if (code) setPlan(getPlanByCode(code) ?? null);
+    const slug = params.get("servicio");
+    const match = slug && services.find((s) => toSlug(s) === slug);
+    if (match) setService(match);
   }, []);
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
@@ -46,6 +56,7 @@ export default function ContactForm() {
       if (!res.ok) throw new Error("request-failed");
       setStatus("success");
       form.reset();
+      setService("");
     } catch {
       setStatus("error");
     }
@@ -169,7 +180,8 @@ export default function ContactForm() {
                 id="service"
                 name="service"
                 className="mt-2 w-full rounded-lg border border-line bg-paper px-4 py-3 text-sm outline-none transition-colors focus:border-violet"
-                defaultValue=""
+                value={service}
+                onChange={(e) => setService(e.target.value)}
               >
                 <option value="" disabled>
                   Selecciona un servicio

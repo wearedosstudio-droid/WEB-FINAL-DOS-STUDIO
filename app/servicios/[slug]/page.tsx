@@ -51,7 +51,6 @@ function shortPrice(plan: Plan) {
   return plan.fee === "Mensual" ? `${plan.price}/mes` : plan.price;
 }
 
-/** Preguntas comerciales generadas con los datos del Portfolio (precio y permanencia). */
 /** Herramientas que se muestran en cada servicio (solo donde aportan). */
 const toolsBySlug: Record<string, { groups: ("web" | "design" | "data" | "ads" | "ai")[]; title: string; intro: string }> = {
   "diseno-web": {
@@ -80,6 +79,7 @@ const toolsBySlug: Record<string, { groups: ("web" | "design" | "data" | "ads" |
   },
 };
 
+/** Preguntas comerciales generadas con los datos del Portfolio (precio y permanencia). */
 function commercialFaq(service: Service, category?: Category, fromPlan?: Plan) {
   const name = lower(service.title);
   if (!category || !fromPlan) {
