@@ -53,12 +53,24 @@ function shortPrice(plan: Plan) {
 
 /** Preguntas comerciales generadas con los datos del Portfolio (precio y permanencia). */
 /** Herramientas que se muestran en cada servicio (solo donde aportan). */
-const toolsBySlug: Record<string, { groups: ("web" | "design" | "data" | "ai")[]; title: string; intro: string }> = {
+const toolsBySlug: Record<string, { groups: ("web" | "design" | "data" | "ads" | "ai")[]; title: string; intro: string }> = {
   "diseno-web": {
     groups: ["web", "design"],
     title: "Con qué hacemos tu web",
     intro:
       "Elegimos la tecnología según el proyecto, no al revés: a medida con Next.js, en WordPress, Webflow o Framer para webs corporativas, y en Shopify o WooCommerce para tiendas online.",
+  },
+  "publicidad-digital": {
+    groups: ["ads", "data"],
+    title: "Plataformas de publicidad y medición",
+    intro:
+      "Gestionamos campañas en Meta Ads y Google Ads, y medimos cada euro invertido con Google Analytics para saber qué anuncio trae clientes.",
+  },
+  "email-marketing": {
+    groups: ["ads"],
+    title: "Herramientas de email marketing y CRM",
+    intro:
+      "Trabajamos con Mailchimp, Klaviyo y HubSpot, y elegimos la más adecuada según tu volumen de contactos y las herramientas que ya usas.",
   },
   seo: {
     groups: ["data"],

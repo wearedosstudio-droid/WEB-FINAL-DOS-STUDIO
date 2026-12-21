@@ -53,15 +53,20 @@ export default function ToolsSection({
                     style={{ "--brand": tool.color } as React.CSSProperties}
                     className="group flex min-h-[3.75rem] items-center gap-3 rounded-2xl border border-line bg-paper px-3.5 py-3 sm:px-4 transition-colors duration-300 hover:border-violet/40"
                   >
+                    {tool.path ? (
                     <svg
-                      viewBox={tool.viewBox ?? "0 0 24 24"}
-                      aria-hidden="true"
-                      className={`shrink-0 fill-ink transition-colors duration-300 group-hover:fill-[var(--brand)] ${
-                        tool.viewBox ? "h-[1.05rem] w-[5.2rem]" : "h-6 w-6"
-                      }`}
-                    >
-                      <path d={tool.path} />
-                    </svg>
+                        viewBox={tool.viewBox ?? "0 0 24 24"}
+                        aria-hidden="true"
+                        className={`shrink-0 fill-ink transition-colors duration-300 group-hover:fill-[var(--brand)] ${
+                          tool.viewBox ? "h-[1.05rem] w-[5.2rem]" : "h-6 w-6"
+                        }`}
+                      >
+                        <path d={tool.path} />
+                      </svg>
+                    ) : (
+                      // Sin icono libre: marca neutra en lugar de un logotipo improvisado
+                      <span aria-hidden="true" className="h-6 w-6 shrink-0 rounded-md border-2 border-ink/80 transition-colors duration-300 group-hover:border-violet" />
+                    )}
                     {/* Los logotipos anchos ya incluyen el nombre de la marca */}
                     <span
                       className={
