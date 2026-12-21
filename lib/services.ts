@@ -439,9 +439,10 @@ export const services: Service[] = [
   {
     slug: "email-marketing",
     title: "Email marketing",
+    heading: "Agencia de email marketing",
     tagline: "El canal con mejor retorno cuando se segmenta bien, en lugar de disparar a toda tu lista.",
     summary:
-      "Automatizaciones de bienvenida, recuperación y fidelización, con segmentación real y copys que se leen antes de borrarse.",
+      "Email marketing para empresas de Barcelona: automatizaciones, campañas segmentadas y emails que no acaban en spam.",
     description:
       "Diseñamos flujos automáticos y campañas puntuales que tratan a cada segmento de tu lista de forma distinta, en lugar de mandar el mismo correo a todo el mundo. El objetivo siempre es ingreso incremental, no solo tasa de apertura.",
     deliverables: [
@@ -463,7 +464,54 @@ export const services: Service[] = [
       { title: "Automatizaciones", description: "Construimos los flujos que trabajan solos: bienvenida, recuperación, fidelización." },
       { title: "Campañas y medición", description: "Sumamos campañas puntuales y medimos ingreso incremental generado por el canal." },
     ],
+    guide: [
+      {
+        title: "Qué emails trabajamos",
+        intro: "No todo es el newsletter. Un buen canal de email combina mensajes automáticos que trabajan solos con campañas que empujan las ventas en momentos concretos.",
+        variant: "cards",
+        items: [
+          { title: "Automatizaciones", text: "Bienvenida, carrito abandonado, posventa y reactivación: se configuran una vez y se envían solas cuando el contacto hace algo." },
+          { title: "Campañas puntuales", text: "Lanzamientos, promociones y fechas clave del calendario comercial, enviadas a cada segmento con un mensaje distinto." },
+          { title: "Newsletter de contenido", text: "Un envío periódico con contenido útil que mantiene la relación con quien todavía no está listo para comprar." },
+        ],
+      },
+      {
+        title: "Que tus emails lleguen a la bandeja de entrada",
+        intro: "De poco sirve un buen email si acaba en spam. Desde 2024, Gmail y Yahoo exigen a los remitentes masivos autenticar su dominio y ofrecer la baja en un clic; lo dejamos configurado desde el principio.",
+        variant: "cards",
+        items: [
+          { title: "Dominio autenticado", text: "Registros SPF, DKIM y DMARC en tu dominio para que los proveedores de correo confíen en tus envíos." },
+          { title: "Baja en un clic", text: "Un enlace visible para darse de baja en cada email. Es obligatorio y además reduce las quejas por spam." },
+          { title: "Lista limpia", text: "Fuera los correos que rebotan o que llevan meses sin abrir: envías menos, pero llegas mejor." },
+          { title: "Ritmo constante", text: "Una frecuencia de envío estable y predecible, sin pasar de no enviar nada a enviar a toda la lista de golpe." },
+        ],
+      },
+      {
+        title: "Email marketing y protección de datos",
+        intro: "En España, los emails comerciales necesitan el consentimiento del destinatario o una relación previa como cliente. Lo cuidamos en cada paso.",
+        variant: "cards",
+        items: [
+          { title: "Consentimiento claro", text: "Formularios de suscripción que explican qué va a recibir la persona y casillas que no vienen marcadas de serie." },
+          { title: "Baja siempre disponible", text: "Cada email permite darse de baja de forma sencilla y gratuita, y la baja se aplica en todas las listas." },
+          { title: "Solo los datos necesarios", text: "Pedimos únicamente los datos que se van a usar para segmentar, y nada más." },
+        ],
+      },
+      {
+        title: "Qué medimos",
+        intro: "La tasa de apertura ya no es fiable por sí sola: algunos gestores de correo abren los emails automáticamente para proteger la privacidad. Por eso medimos lo que importa al negocio.",
+        variant: "cards",
+        items: [
+          { title: "Clics y conversiones", text: "Cuántas personas hacen clic y cuántas acaban comprando, reservando o pidiendo información." },
+          { title: "Ingresos atribuidos", text: "Las ventas que llegan desde cada automatización y cada campaña, para saber qué merece más esfuerzo." },
+          { title: "Bajas y quejas", text: "La señal de que la frecuencia o el mensaje no encajan con lo que espera tu lista." },
+          { title: "Crecimiento de la lista", text: "Cuántos contactos nuevos entran y desde dónde, para reforzar las fuentes que mejor funcionan." },
+        ],
+      },
+    ],
     faq: [
+      { question: "¿Cuánto cuesta el email marketing?", answer: "No es un servicio con tarifa fija: se presupuesta a medida según el número de automatizaciones, las campañas al mes y el estado de tu base de contactos. Empezamos con una llamada de 30 minutos y te enviamos un presupuesto cerrado antes de empezar." },
+      { question: "¿Es legal enviar emails comerciales a mis contactos?", answer: "Sí, si han dado su consentimiento o son clientes tuyos y les ofreces productos o servicios similares a los que ya compraron. Cada email debe incluir una forma sencilla de darse de baja. Si tienes dudas sobre tu caso, consulta con un asesor en protección de datos." },
+      { question: "¿Por qué mis emails llegan a spam?", answer: "Lo más habitual es un dominio sin autenticar (SPF, DKIM y DMARC), una lista con muchos correos inválidos o envíos irregulares a toda la base. Revisamos esos puntos antes de la primera campaña." },
       { question: "¿Qué plataforma de email usan?", answer: "Trabajamos con las plataformas más extendidas del mercado (Klaviyo, Mailchimp, Brevo); si ya usas una, nos adaptamos a ella." },
       { question: "¿Necesito tener ya una base de contactos?", answer: "Ayuda, pero no es obligatorio: también diseñamos la estrategia de captación de base como parte del servicio." },
       { question: "¿Cuántas campañas puntuales se envían al mes?", answer: "Se define en la fase de estrategia según tu calendario comercial; lo habitual es entre 2 y 4 campañas puntuales mensuales." },
