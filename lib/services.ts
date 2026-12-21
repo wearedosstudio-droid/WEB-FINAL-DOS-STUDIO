@@ -181,7 +181,7 @@ export const services: Service[] = [
     title: "Diseño web",
     tagline: "Estudio de diseño web en Barcelona: sitios rápidos, medibles y construidos para convertir, no solo para verse bien.",
     summary:
-      "Estudio de diseño web en Barcelona: webs y tiendas online rápidas, medibles y fáciles de mantener, construidas sobre una base técnica sólida en lugar de plantillas genéricas.",
+      "Estudio de diseño web en Barcelona: webs y tiendas online rápidas, medibles y fáciles de mantener, con presupuesto cerrado antes de empezar.",
     description:
       "Diseñamos y desarrollamos sitios web con una arquitectura pensada desde el primer día para SEO, velocidad de carga y conversión. Nada de plantillas genéricas: cada sección responde a cómo navega y decide tu cliente real.",
     deliverables: [
@@ -266,6 +266,7 @@ export const services: Service[] = [
       { question: "¿Cuánto tarda un proyecto típico?", answer: "Un sitio corporativo de alcance medio suele tomar entre 4 y 8 semanas desde el descubrimiento hasta el lanzamiento." },
       { question: "¿El dominio y el hosting están incluidos?", answer: `No están incluidos en el proyecto web. Se contratan aparte con el servicio de hosting gestionado y dominio (${price("HST01")}/mes), que incluye alojamiento, certificado SSL, dominio y cuentas de correo básicas.` },
       { question: "¿Quién aporta los textos y las imágenes?", answer: "Los textos, las imágenes y la identidad corporativa los aporta el cliente, salvo que se contrate su creación." },
+      { question: "¿Cómo pido presupuesto de una página web?", answer: "Escríbenos desde el formulario de contacto con el objetivo de la web, las secciones y funcionalidades que necesitas y el material que ya tienes. Empezamos con una llamada de 30 minutos, respondemos en menos de 24 horas hábiles y te enviamos un presupuesto cerrado por escrito." },
       { question: "¿Cómo se paga una web?", answer: "Los proyectos web se pagan un 50 % al inicio y un 50 % a la entrega. El precio es cerrado y sin IVA." },
       { question: "¿Hacéis mantenimiento después de entregar la web?", answer: `Sí, con cuota mensual: Mantenimiento Esencial (${price("MNT01")}/mes), Pro (${price("MNT02")}/mes) o Ecommerce (${price("MNT03")}/mes), con actualizaciones, copias de seguridad, seguridad y horas de cambios incluidas.` },
       { question: "¿La web será mía?", answer: "Sí. La web, los contenidos y las cuentas son del cliente una vez abonados, y los accesos se entregan al finalizar el proyecto." },
