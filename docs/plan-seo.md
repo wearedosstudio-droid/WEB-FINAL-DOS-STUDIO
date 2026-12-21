@@ -47,7 +47,7 @@ Además de la tarea del día:
 - [x] 2026-12-21 · Revisión semanal: sitemap (25 URL), canónicas, enlaces internos, redirecciones y 404 correctos; LCP móvil < 1 s en home, servicio y artículo. Sin incidencias
 - [x] 2026-12-20 · GEO (auditoría): /llms.txt generado con los datos de la web (PR #16)
 - [x] 2026-12-21 · Presupuesto web: artículo de precios orientado a "presupuesto página web Barcelona" (título, respuesta corta, qué debe incluir un presupuesto, cómo pedirlo, FAQ), FAQ de presupuesto en diseño web, enlaces cruzados y formulario con el servicio preseleccionado (?servicio=diseno-web) (PR #24)
-- [ ] Email marketing Barcelona (3 impresiones): ampliar /servicios/email-marketing con temas de la competencia ("agencia de email marketing en Barcelona", qué incluye, herramientas, RGPD, FAQ) sin inventar precios que no estén en el Portfolio
+- [x] 2026-12-21 · Email marketing Barcelona: título y H1 "Agencia de email marketing en Barcelona", guía (tipos de email, entregabilidad SPF/DKIM/DMARC y baja en un clic, protección de datos, qué medimos), 3 FAQ nuevas (precio, legalidad, spam) y descripción con la búsqueda (PR #25)
 - [ ] Estudio de branding (6 + 2 impresiones): reforzar /servicios/branding para "estudio de branding" y "branding studio" (H2 con la búsqueda, proceso de un estudio de branding, entregables) y enlazarlo desde home y portfolio
 - [ ] Artículo: "Consultoría de marketing: qué es, cuándo contratarla y cuánto cuesta" (refuerza "consultoría estratégica marketing"), enlazado con el servicio
 - [ ] Artículo: "Branding para pymes: qué incluye y por dónde empezar" (refuerza "servicios de branding"), enlazado con el servicio
