@@ -272,4 +272,115 @@ export const pricingPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "consultoria-de-marketing-que-es-y-cuanto-cuesta",
+    title: "Consultoría de marketing: qué es, cuándo contratarla y cuánto cuesta",
+    seoTitle: "Consultoría de marketing: qué es y cuánto cuesta (2026)",
+    excerpt: `Qué hace una consultoría de marketing, en qué se diferencia de una agencia o de un CMO externo, cuándo conviene contratarla y cuánto cuesta: desde ${price("EST01")} al mes.`,
+    category: "Estrategia",
+    date: "2026-12-22",
+    readTime: "8 min de lectura",
+    variant: 1,
+    content: [
+      {
+        type: "answer",
+        text: `Una consultoría de marketing define qué debe hacer tu empresa para conseguir clientes: objetivos, prioridades, canales, presupuesto y cómo medirlo. Conviene cuando inviertes en marketing sin un plan común o no sabes por dónde empezar. En Dos Studio cuesta ${price("EST01")} al mes con una sesión mensual, o ${price("EST02")} al mes con dirección de marketing externa, sin IVA.`,
+      },
+      "Muchas empresas invierten en redes, en una web nueva o en anuncios sin que nadie decida qué va primero ni cómo se mide. Una consultoría de marketing pone orden: no añade más acciones, decide cuáles merecen la pena y en qué orden.",
+      { type: "h2", text: "Qué es una consultoría de marketing" },
+      "Es un servicio de dirección: alguien con criterio externo analiza tu negocio, define el plan y revisa contigo cada mes si se cumple. Una consultoría de marketing completa suele incluir:",
+      {
+        type: "ul",
+        items: [
+          "Diagnóstico de lo que tienes hoy: canales activos, resultados, competencia y datos.",
+          "Objetivos medibles e indicadores (KPI) ligados al negocio: contactos, ventas o clientes, no seguidores.",
+          "Un plan con prioridades trimestrales: qué se hace primero, qué puede esperar y qué se deja de hacer.",
+          "Presupuesto recomendado por canal.",
+          "Coordinación de quien ejecuta: tu equipo, tus proveedores o una agencia.",
+          "Seguimiento periódico con un cuadro de mando para decidir con datos.",
+        ],
+      },
+      { type: "h2", text: "Consultoría, CMO externo, agencia o equipo interno" },
+      "Son modelos distintos y a menudo se combinan. La diferencia principal es quién decide y quién ejecuta:",
+      {
+        type: "table",
+        caption: "Diferencias entre consultoría de marketing, CMO externo, agencia y equipo interno",
+        head: ["Modelo", "Qué hace", "Cuándo encaja"],
+        rows: [
+          ["Consultoría estratégica", "Define el rumbo, prioriza y revisa los resultados; la ejecución la hace tu equipo u otros proveedores", "Tienes equipo o proveedores, pero falta un plan común"],
+          ["Dirección de marketing externa (CMO externo)", "Dirige el marketing de forma continuada y coordina a quien ejecuta, sin contratar un director a jornada completa", "Necesitas dirección estable, pero no un puesto fijo"],
+          ["Agencia", "Ejecuta: campañas, contenidos, web, SEO o redes", "El plan está claro y falta capacidad para llevarlo a cabo"],
+          ["Equipo interno", "Trabajo diario dentro de la empresa", "Hay volumen continuo para justificar uno o varios puestos"],
+        ],
+      },
+      { type: "h2", text: "Cuándo contratar una consultoría de marketing" },
+      {
+        type: "ul",
+        items: [
+          "Inviertes en varios canales y no sabes cuál te trae clientes.",
+          "Cada proveedor (web, redes, anuncios) trabaja por su cuenta y nadie los coordina.",
+          "Hay más ideas que presupuesto y necesitas decidir qué va primero.",
+          "Vas a lanzar algo importante: un producto, una web nueva o una nueva zona.",
+          "La empresa ha crecido y el marketing se sigue haciendo como al principio.",
+          "Tienes equipo de marketing, pero le falta dirección y objetivos claros.",
+        ],
+      },
+      { type: "h2", text: "Cuándo no la necesitas (todavía)" },
+      {
+        type: "ul",
+        items: [
+          "Si ya sabes exactamente qué hacer y solo te faltan manos: necesitas ejecución, no consultoría.",
+          "Si no hay ningún presupuesto para poner en marcha lo que se decida: el plan se quedará en un documento.",
+          "Si buscas resultados inmediatos sin cambiar nada de lo que haces: una consultoría propone cambios.",
+        ],
+      },
+      { type: "h2", text: "Cuánto cuesta una consultoría de marketing" },
+      "Hay tres formas habituales de cobrarla: por horas, por proyecto cerrado (por ejemplo, un plan de marketing) o con una cuota mensual que incluye sesiones y seguimiento. En Dos Studio es una cuota mensual con alcance cerrado:",
+      { type: "plans", caption: "Precios de consultoría estratégica y dirección de marketing externa, sin IVA", codes: ["EST01", "EST02"] },
+      `Los dos planes tienen una permanencia mínima de 3 cuotas, porque la estrategia necesita tiempo para dar resultados; después pasan a ser mensuales. Los trabajos fuera de plan se facturan a ${price("HRS01")} la hora, siempre con presupuesto previo.`,
+      { type: "h2", text: "Qué recibes cada mes" },
+      {
+        type: "ul",
+        items: [
+          `Consultoría estratégica (${price("EST01")}/mes): una sesión mensual de 2 horas, un plan de acción y seguimiento por email.`,
+          `Dirección de marketing externa (${price("EST02")}/mes): dos sesiones al mes, plan trimestral, coordinación de canales y proveedores, cuadro de mando e informe mensual.`,
+        ],
+      },
+      { type: "h2", text: "Cómo elegir una consultoría de marketing" },
+      {
+        type: "ul",
+        items: [
+          "Que empiece por un diagnóstico, no por una lista de tácticas de moda.",
+          "Que hable de objetivos de negocio (contactos, ventas, coste por cliente) y no solo de métricas de plataforma.",
+          "Que te diga también qué dejar de hacer: priorizar es renunciar a algo.",
+          "Que el precio, lo que incluye y la permanencia estén por escrito antes de empezar.",
+          "Que pueda coordinar a tus proveedores o ejecutar si lo necesitas, para que el plan no se quede en un documento.",
+        ],
+      },
+      {
+        type: "cta",
+        text: "¿Inviertes en marketing sin un plan común? En la primera llamada de 30 minutos te decimos por dónde empezaríamos.",
+        href: "/servicios/consultoria-estrategica",
+        label: "Ver consultoría estratégica",
+      },
+    ],
+    faq: [
+      {
+        question: "¿Qué diferencia hay entre una consultoría de marketing y una agencia?",
+        answer: "La consultoría decide qué hacer, en qué orden y cómo medirlo; la agencia ejecuta las acciones (campañas, web, contenidos). Muchas empresas combinan ambas: una consultoría que dirige y uno o varios proveedores que ejecutan.",
+      },
+      {
+        question: "¿Cuánto cuesta una consultoría de marketing?",
+        answer: `Depende del modelo: por horas, por proyecto o con cuota mensual. En Dos Studio, la consultoría estratégica cuesta ${price("EST01")} al mes y la dirección de marketing externa ${price("EST02")} al mes, sin IVA.`,
+      },
+      {
+        question: "¿Hay permanencia en la consultoría estratégica?",
+        answer: "Sí, una permanencia mínima de 3 cuotas. Después el servicio pasa a ser mensual y la baja se comunica con 30 días de antelación.",
+      },
+      {
+        question: "¿Qué es la dirección de marketing externa?",
+        answer: "Es contar con alguien que dirige el marketing de tu empresa de forma continuada, como un CMO externo: define el plan trimestral, coordina a los proveedores y revisa los resultados contigo, sin contratar un director de marketing a jornada completa.",
+      },
+    ],
+  },
 ];
