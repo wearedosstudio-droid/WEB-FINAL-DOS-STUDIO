@@ -39,6 +39,102 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
   ...pricingPosts,
   {
+    slug: "branding-para-pymes-que-incluye-y-por-donde-empezar",
+    title: "Branding para pymes: qué incluye y por dónde empezar",
+    excerpt:
+      "Qué incluye el branding de una pyme, qué es imprescindible y qué puede esperar, los 5 pasos para empezar y los errores que hacen que una marca no se recuerde.",
+    category: "Branding",
+    date: "2026-12-23",
+    readTime: "8 min de lectura",
+    variant: 2,
+    content: [
+      {
+        type: "answer",
+        text: "El branding de una pyme incluye la estrategia de marca (qué representa, para quién y por qué elegirla), la identidad verbal (nombre, mensajes y tono) y la visual (logotipo, color y tipografía), recogidas en un manual de marca. Para empezar, define a tu cliente y en qué te diferencias de la competencia antes de diseñar nada.",
+      },
+      "Muchas pymes piensan que el branding es cosa de grandes empresas, o que se resuelve con un logotipo. En realidad, una marca clara es lo que hace que una empresa pequeña se recuerde, transmita confianza y no tenga que competir solo por precio.",
+      { type: "h2", text: "Branding no es solo un logotipo" },
+      "El logotipo es la firma, pero no la marca. El branding decide qué representa tu empresa, a quién se dirige y cómo habla; el diseño traduce esas decisiones en algo visible. Por eso, una pyme con un logotipo bonito pero sin mensajes claros, o con una web que dice una cosa y unas redes que dicen otra, sigue sin tener una marca reconocible.",
+      { type: "h2", text: "Qué incluye el branding de una pyme" },
+      {
+        type: "table",
+        caption: "Qué incluye el branding de una pyme y qué es imprescindible",
+        head: ["Pieza", "Qué es", "¿Imprescindible para una pyme?"],
+        rows: [
+          ["Estrategia de marca", "Posicionamiento, propuesta de valor, público y personalidad de la marca", "Sí: es la base de todas las decisiones"],
+          ["Identidad verbal", "Nombre, mensajes clave y tono de voz", "Sí, al menos los mensajes y el tono; el naming solo si aún no tienes nombre"],
+          ["Identidad visual", "Logotipo y variantes, colores, tipografías y sistema gráfico", "Sí"],
+          ["Manual de marca", "Las reglas de uso de la marca, con ejemplos", "Sí, aunque sea en una versión práctica y breve"],
+          ["Aplicaciones y plantillas", "Web, redes sociales, presentaciones, papelería o punto de venta", "Solo las que vayas a usar de verdad"],
+        ],
+      },
+      { type: "h2", text: "Por dónde empezar: 5 pasos" },
+      {
+        type: "ul",
+        items: [
+          "1. Conoce a tu cliente: quién te compra, qué problema le resuelves y qué valora al elegir. Habla con clientes reales antes de suponer.",
+          "2. Mira a tu competencia: cómo se presentan, qué colores y mensajes repiten y qué hueco queda libre para diferenciarte.",
+          "3. Define tu propuesta de valor y tu personalidad: en una frase, por qué deberían elegirte a ti, y con qué tono lo cuentas.",
+          "4. Diseña la identidad, después y no antes: logotipo, color y tipografía al servicio de lo que has decidido en los pasos anteriores.",
+          "5. Aplícala igual en todas partes y sé constante: web, redes, documentos y atención al cliente. Una marca se construye con repetición.",
+        ],
+      },
+      { type: "h2", text: "Errores habituales de branding en pymes" },
+      {
+        type: "ul",
+        items: [
+          "Empezar por el logotipo sin haber decidido qué quiere transmitir la marca.",
+          "Copiar a la competencia o seguir la tendencia del momento: así es imposible diferenciarse.",
+          "Cambiar la identidad cada poco tiempo, antes de que nadie la haya llegado a recordar.",
+          "Que cada canal parezca una empresa distinta: colores, tipografías y tono diferentes en la web, las redes y los documentos.",
+          "Tener un logotipo sin manual de uso, de modo que cada proveedor lo aplica a su manera.",
+          "No pensar en digital: un logotipo que no se lee en pequeño, en la foto de perfil de una red social o en la pestaña del navegador.",
+        ],
+      },
+      { type: "h2", text: "¿Branding desde cero o rebranding?" },
+      "Si vas a lanzar tu empresa o todavía no tienes una identidad definida, toca crear la marca desde cero. Si ya tienes una, conviene revisarla cuando ya no representa lo que vendes, cuando te cuesta diferenciarte o cuando vas a renovar la web: rediseñar la web sobre una identidad que no funciona es invertir dos veces. Un rebranding no siempre significa empezar de nuevo; a menudo basta con ordenar y actualizar lo que ya tienes.",
+      { type: "h2", text: "Cuánto cuesta el branding para una pyme" },
+      "No hay un precio único, porque depende del alcance. Estos son los factores que más lo mueven:",
+      {
+        type: "ul",
+        items: [
+          "Si partes de cero o es un rebranding de una marca que ya existe.",
+          "Si incluye naming, es decir, crear el nombre de la marca.",
+          "La profundidad de la fase de estrategia: entrevistas, análisis de competencia y posicionamiento.",
+          "Cuántas aplicaciones y plantillas necesitas (redes, presentaciones, papelería, punto de venta).",
+          "Si el manual de marca es completo o una versión práctica.",
+        ],
+      },
+      "En Dos Studio el branding se presupuesta a medida: empezamos con una llamada de 30 minutos y te enviamos un presupuesto cerrado, con el alcance por escrito, antes de empezar. Desconfía de los presupuestos que solo incluyen un logotipo: sin estrategia ni manual, la marca se queda a medias.",
+      { type: "h2", text: "Branding y web: hazlo en el orden correcto" },
+      "La web es donde más se nota tu marca, y también donde más se nota cuando no la hay. Si vas a hacer o renovar la web, define antes la marca: los textos, los colores y el estilo de las imágenes saldrán de ahí, y la web y las redes contarán la misma historia.",
+      {
+        type: "cta",
+        text: "¿Quieres una marca que se reconozca igual en tu web, tus redes y tus documentos? Así trabajamos el branding en nuestro estudio.",
+        href: "/servicios/branding",
+        label: "Ver estudio de branding",
+      },
+    ],
+    faq: [
+      {
+        question: "¿Una pyme necesita branding?",
+        answer: "Sí. Una marca clara ayuda a una empresa pequeña a que la recuerden, a transmitir confianza y a no competir solo por precio. No hace falta un proyecto enorme: basta con una estrategia clara, una identidad coherente y unas reglas de uso.",
+      },
+      {
+        question: "¿Qué diferencia hay entre branding y logotipo?",
+        answer: "El logotipo es el símbolo o la firma de la empresa. El branding es la estrategia y el sistema completo que hay detrás: qué representa la marca, cómo habla y cómo se ve en cada canal.",
+      },
+      {
+        question: "¿Cuánto cuesta el branding para una pyme?",
+        answer: "Depende de si partes de cero o es un rebranding, de si incluye naming y de cuántas aplicaciones necesitas. En Dos Studio se presupuesta a medida y te enviamos un precio cerrado antes de empezar.",
+      },
+      {
+        question: "¿Qué debe incluir un manual de marca?",
+        answer: "El logotipo y sus variantes, los colores, las tipografías, el sistema gráfico, el tono de voz y ejemplos de aplicación en web, redes y documentos, para que cualquiera pueda usar la marca sin dudas.",
+      },
+    ],
+  },
+  {
     slug: "como-elegir-el-canal-de-adquisicion-adecuado",
     title: "Cómo elegir el canal de adquisición adecuado para tu negocio",
     seoTitle: "Cómo elegir canales de marketing digital para tu negocio",

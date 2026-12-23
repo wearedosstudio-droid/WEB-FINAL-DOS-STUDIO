@@ -20,6 +20,7 @@ import { blogPosts } from "@/lib/blog";
 /** Categoría del blog relacionada con cada servicio (enlazado interno). */
 const blogCategoryBySlug: Record<string, string> = {
   "diseno-web": "Diseño web",
+  branding: "Branding",
   seo: "SEO",
   "gestion-redes-sociales": "Redes sociales",
   "consultoria-estrategica": "Estrategia",
