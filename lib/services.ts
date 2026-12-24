@@ -419,9 +419,10 @@ export const services: Service[] = [
   {
     slug: "seo",
     title: "SEO",
+    heading: "Agencia SEO",
     tagline: "Posicionamiento que no depende de un solo cambio de algoritmo.",
     summary:
-      "Arquitectura, contenido y autoridad de dominio trabajados a la vez, para ranking que no dependa de un solo cambio de algoritmo.",
+      "SEO técnico, contenido, SEO local y visibilidad en buscadores con IA, con auditoría inicial e informe mensual.",
     description:
       "Trabajamos SEO técnico, de contenido y de autoridad en paralelo. No prometemos posición número uno en una palabra clave suelta: construimos tráfico orgánico sostenible que sigue creciendo mes a mes.",
     deliverables: [
@@ -432,7 +433,7 @@ export const services: Service[] = [
       "Reporte mensual de posiciones, tráfico orgánico y conversiones",
     ],
     idealFor:
-      "Negocios que dependen demasiado de canales pagos y quieren un canal de adquisición propio a mediano plazo.",
+      "Negocios que dependen demasiado de la publicidad de pago y quieren un canal de captación propio a medio plazo.",
     local: [
       "Trabajamos el posicionamiento SEO de empresas de Barcelona que quieren aparecer cuando sus clientes las buscan en Google, sin depender únicamente de la publicidad.",
       "Para negocios que atienden sobre todo a clientes de su zona, el SEO local es el punto de partida: ficha de Google Business, presencia en Google Maps y páginas optimizadas para búsquedas en Barcelona y alrededores.",
@@ -443,10 +444,59 @@ export const services: Service[] = [
       { title: "Arquitectura y contenido", description: "Reestructuramos lo necesario y publicamos contenido pensado para intención de búsqueda real." },
       { title: "Autoridad y seguimiento", description: "Construimos enlaces relevantes y medimos evolución mes a mes." },
     ],
+    guide: [
+      {
+        title: "Qué hace una agencia SEO",
+        intro: "El posicionamiento se trabaja en cuatro frentes a la vez. Si falla uno, los demás rinden menos.",
+        variant: "cards",
+        items: [
+          { title: "SEO técnico", text: "Que Google pueda rastrear e indexar tu web sin problemas: velocidad, estructura, versión móvil, enlaces rotos y datos estructurados." },
+          { title: "Contenido", text: "Páginas y artículos que responden a lo que busca tu cliente, con las palabras que usa y la información que necesita para decidir." },
+          { title: "Autoridad", text: "Enlaces y menciones desde otras webs relevantes: para Google, una señal de confianza que no se consigue solo desde tu propia web." },
+          { title: "Medición", text: "Posiciones, tráfico y contactos cada mes, para saber qué funciona y dónde poner el esfuerzo del mes siguiente." },
+        ],
+      },
+      {
+        title: "SEO local en Barcelona",
+        intro: "Si atiendes sobre todo a clientes de tu zona, el SEO local es lo que más rápido se nota: aparecer en Google Maps y en las búsquedas \"cerca de mí\".",
+        variant: "cards",
+        items: [
+          { title: "Ficha de Google Business", text: "Completa y actualizada: categorías, servicios, horarios, fotos y publicaciones. Es lo primero que ve quien te busca en Maps." },
+          { title: "Reseñas reales", text: "Pedir reseñas a tus clientes y responderlas todas. Influyen en el orden de Google Maps y en la decisión de quien compara." },
+          { title: "Páginas por servicio y zona", text: "Si atiendes en barrios o municipios concretos, una página útil por zona ayuda; copiar la misma página cambiando solo el nombre del barrio, no." },
+          { title: "Datos coherentes", text: "El mismo nombre, dirección y teléfono en tu web, tu ficha y los directorios donde apareces." },
+        ],
+      },
+      {
+        title: "SEO para buscadores con inteligencia artificial (GEO)",
+        intro: "Los resúmenes con IA de Google y asistentes como ChatGPT responden preguntas citando páginas web. Trabajamos tu web para que sea una de esas fuentes.",
+        variant: "cards",
+        items: [
+          { title: "Respuestas directas", text: "Preguntas como títulos y respuestas claras de pocas líneas al principio, el formato que más se extrae y se cita." },
+          { title: "Datos estructurados", text: "Marcado de servicios, preguntas frecuentes y artículos para que buscadores e IA entiendan qué ofreces, a qué precio y dónde." },
+          { title: "Quién hay detrás", text: "Información verificable sobre la empresa y sus responsables: los buscadores y las IA priorizan fuentes con autoría clara." },
+          { title: "Menciones fuera de tu web", text: "Directorios, perfiles y artículos que hablan de tu empresa: las IA se fijan en lo que dicen otras fuentes, no solo tú." },
+        ],
+      },
+      {
+        title: "Cómo elegir una agencia SEO",
+        intro: "Antes de contratar, comprueba estos cuatro puntos.",
+        variant: "cards",
+        items: [
+          { title: "No promete posiciones", text: "Nadie controla Google. Desconfía de quien garantiza la primera posición o resultados en pocas semanas." },
+          { title: "Empieza con una auditoría", text: "Sin saber de dónde parte tu web y qué hace tu competencia, cualquier plan es una suposición." },
+          { title: "Informa en lenguaje de negocio", text: "Un informe mensual que hable de visitas y contactos, no solo de métricas técnicas." },
+          { title: "Condiciones claras", text: "Qué incluye cada mes, cuánto cuesta, la permanencia y que los contenidos y accesos son tuyos." },
+        ],
+      },
+    ],
     faq: [
-      { question: "¿Cuánto tarda en verse resultados de SEO?", answer: "Los primeros movimientos suelen verse entre el mes 2 y 3; resultados consolidados normalmente toman de 4 a 6 meses, según la competencia de tu sector." },
-      { question: "¿Escriben ustedes el contenido o lo hace mi equipo?", answer: "Podemos encargarnos de la redacción completa, o trabajar sobre contenido que tu equipo produzca, optimizándolo para SEO." },
-      { question: "¿Garantizan la primera posición en Google?", answer: "No trabajamos con promesas de posición específica — nadie puede garantizarlo honestamente. Sí garantizamos el proceso y la transparencia en el reporte." },
+      { question: "¿Cuánto cuesta una agencia SEO en Barcelona?", answer: `En Dos Studio, el SEO cuesta ${price("SEO01")} al mes el plan SEO Local, ${price("SEO02")} el SEO Growth y ${price("SEO03")} el SEO Pro, sin IVA, con una permanencia mínima de 6 meses. El punto de partida es una auditoría SEO de ${price("AUD03")}, que se descuenta si contratas un servicio en los 60 días siguientes.` },
+      { question: "¿Cuánto se tarda en ver resultados de SEO?", answer: "Los primeros resultados suelen verse a partir del tercer mes, y consolidarlos lleva normalmente de 4 a 6 meses, según la competencia de tu sector." },
+      { question: "¿Qué es el SEO local?", answer: "Es el trabajo para aparecer en Google Maps y en las búsquedas con intención local, como \"agencia de marketing en Barcelona\" o \"cerca de mí\". Se basa en la ficha de Google Business, las reseñas y páginas optimizadas para tu zona." },
+      { question: "¿Qué es el GEO o SEO para inteligencia artificial?", answer: "Es preparar tu web para que los buscadores con IA (como los resúmenes de Google o ChatGPT) la entiendan y la citen: respuestas directas, datos estructurados, autoría clara y menciones en otras webs. Se trabaja junto al SEO de siempre, no en su lugar." },
+      { question: "¿Escribís vosotros el contenido o lo hace mi equipo?", answer: "Podemos encargarnos de la redacción completa o trabajar sobre el contenido que prepare tu equipo, optimizándolo para SEO." },
+      { question: "¿Garantizáis la primera posición en Google?", answer: "No. Nadie puede garantizar posiciones concretas de forma honesta. Sí nos comprometemos con el proceso y con informes transparentes cada mes." },
     ],
   },
   {

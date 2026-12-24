@@ -52,7 +52,7 @@ Además de la tarea del día:
 - [x] 2026-12-22 · Artículo "Consultoría de marketing: qué es, cuándo contratarla y cuánto cuesta": respuesta corta, tabla consultoría vs CMO externo vs agencia vs equipo interno, cuándo sí y cuándo no, precios EST01/EST02/HRS01 del Portfolio, cómo elegir y FAQ; enlazado desde la página de consultoría (PR #27)
 - [x] 2026-12-23 · Artículo "Branding para pymes: qué incluye y por dónde empezar": respuesta corta, tabla de piezas imprescindibles, 5 pasos, errores habituales, desde cero o rebranding, de qué depende el precio (a medida, sin tarifas inventadas) y FAQ; categoría Branding enlazada desde el servicio (PR #28)
 - [x] 2026-12-20 · Blog: listado ordenado por fecha, fecha de actualización visible y en el sitemap; artículos relacionados de la misma categoría primero (PR #18)
-- [ ] SEO: cuánto cuesta una agencia SEO en Barcelona, SEO local por barrios, visibilidad en buscadores de IA (GEO)
+- [x] 2026-12-24 · SEO: página de servicio como "Agencia SEO en Barcelona desde 390 €/mes"; guía (qué hace una agencia SEO, SEO local en Barcelona con barrios, GEO para buscadores con IA, cómo elegir agencia), FAQ de precio, SEO local y GEO, textos en español de España; sin pregunta de precio duplicada en los servicios (PR #29)
 - [ ] Diseño: plantilla de artículo del blog (cabecera, índice de contenidos, lectura cómoda, artículos relacionados por categoría) y listado del blog
 - [ ] Home: sección "Agencia de marketing digital en Barcelona: qué hacemos y para quién" con búsquedas clave
 - [ ] Artículo: diseño web para pymes en Barcelona
