@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Container from "./ui/Container";
 import { getPlanByCode, priceSuffix, type Plan } from "@/lib/portfolio";
@@ -27,6 +27,8 @@ export default function ContactForm() {
   const [status, setStatus] = useState<Status>("idle");
   const [plan, setPlan] = useState<Plan | null>(null);
   const [service, setService] = useState("");
+  // Momento en que se abrió el formulario (trampa de tiempo contra bots).
+  const startedAt = useRef(Date.now());
 
   // Plan elegido desde /servicios o /portfolio (?plan=AUD04) y servicio
   // preseleccionado desde un artículo o una página de servicio (?servicio=diseno-web).
@@ -44,7 +46,7 @@ export default function ContactForm() {
     setStatus("loading");
 
     const form = e.currentTarget;
-    const data = Object.fromEntries(new FormData(form).entries());
+    const data = { ...Object.fromEntries(new FormData(form).entries()), elapsed: Date.now() - startedAt.current };
 
     try {
       const res = await fetch("/api/contact", {
@@ -130,6 +132,11 @@ export default function ContactForm() {
               <input type="hidden" name="plan" value={`${plan.code} · ${plan.name}`} />
             </div>
           )}
+          {/* Campo trampa: invisible para personas, los bots lo rellenan. */}
+          <div aria-hidden="true" className="absolute -left-[9999px] h-px w-px overflow-hidden">
+            <label htmlFor="website">No rellenes este campo</label>
+            <input id="website" name="website" type="text" tabIndex={-1} autoComplete="off" />
+          </div>
           <div className="grid gap-5 sm:grid-cols-2">
             <div>
               <label htmlFor="name" className="text-sm font-medium text-ink">
@@ -138,6 +145,7 @@ export default function ContactForm() {
               <input
                 id="name"
                 name="name"
+                maxLength={100}
                 type="text"
                 required
                 className="mt-2 w-full rounded-xl border border-line bg-paper px-4 py-3 text-sm outline-none transition-colors focus:border-violet"
@@ -151,6 +159,7 @@ export default function ContactForm() {
               <input
                 id="email"
                 name="email"
+                maxLength={200}
                 type="email"
                 required
                 className="mt-2 w-full rounded-xl border border-line bg-paper px-4 py-3 text-sm outline-none transition-colors focus:border-violet"
@@ -167,6 +176,7 @@ export default function ContactForm() {
               <input
                 id="company"
                 name="company"
+                maxLength={120}
                 type="text"
                 className="mt-2 w-full rounded-xl border border-line bg-paper px-4 py-3 text-sm outline-none transition-colors focus:border-violet"
                 placeholder="Nombre de tu marca"
@@ -202,6 +212,7 @@ export default function ContactForm() {
             <textarea
               id="message"
               name="message"
+              maxLength={5000}
               required
               rows={4}
               className="mt-2 w-full resize-none rounded-xl border border-line bg-paper px-4 py-3 text-sm outline-none transition-colors focus:border-violet"

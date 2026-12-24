@@ -31,6 +31,17 @@ const nextConfig = {
   },
   async headers() {
     return [
+      // Cabeceras de seguridad básicas en todas las páginas.
+      {
+        source: "/:path*",
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+          { key: "Content-Security-Policy", value: "frame-ancestors 'self'" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=(), browsing-topics=()" },
+        ],
+      },
       // El PDF duplica el contenido de /portfolio: que Google indexe la página, no el PDF.
       {
         source: "/portfolio/:file*.pdf",
