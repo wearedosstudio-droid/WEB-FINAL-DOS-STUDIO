@@ -157,7 +157,12 @@ export default function ServiceDetailPage({
 
   const otherServices = services.filter((s) => s.slug !== service.slug).slice(0, 3);
   const { category, fromPlan } = pricing(service);
-  const faq = [...service.faq, ...commercialFaq(service, category, fromPlan)];
+  // Si el servicio ya tiene su propia pregunta de precio, no se duplica con la automática.
+  const hasPriceFaq = service.faq.some((f) => f.question.startsWith("¿Cuánto cuesta"));
+  const faq = [
+    ...service.faq,
+    ...commercialFaq(service, category, fromPlan).filter((f) => !(hasPriceFaq && f.question.startsWith("¿Cuánto cuesta"))),
+  ];
   const relatedPosts = blogPosts.filter((p) => p.category === blogCategoryBySlug[service.slug]).slice(0, 3);
 
   return (
