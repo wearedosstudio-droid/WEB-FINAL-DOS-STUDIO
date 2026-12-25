@@ -53,7 +53,8 @@ Además de la tarea del día:
 - [x] 2026-12-23 · Artículo "Branding para pymes: qué incluye y por dónde empezar": respuesta corta, tabla de piezas imprescindibles, 5 pasos, errores habituales, desde cero o rebranding, de qué depende el precio (a medida, sin tarifas inventadas) y FAQ; categoría Branding enlazada desde el servicio (PR #28)
 - [x] 2026-12-20 · Blog: listado ordenado por fecha, fecha de actualización visible y en el sitemap; artículos relacionados de la misma categoría primero (PR #18)
 - [x] 2026-12-24 · SEO: página de servicio como "Agencia SEO en Barcelona desde 390 €/mes"; guía (qué hace una agencia SEO, SEO local en Barcelona con barrios, GEO para buscadores con IA, cómo elegir agencia), FAQ de precio, SEO local y GEO, textos en español de España; sin pregunta de precio duplicada en los servicios (PR #29)
-- [ ] Diseño: plantilla de artículo del blog (cabecera, índice de contenidos, lectura cómoda, artículos relacionados por categoría) y listado del blog
+- [x] 2026-12-25 · Diseño del blog: portada generada con la marca para cada artículo (también imagen para redes y en BlogPosting), índice de contenidos con anclas, portadas en el listado y en "Sigue leyendo" (PR #31)
+- [ ] Blog: listado con artículo destacado y filtro por categoría
 - [ ] Home: sección "Agencia de marketing digital en Barcelona: qué hacemos y para quién" con búsquedas clave
 - [ ] Artículo: diseño web para pymes en Barcelona
 - [ ] Artículo: community manager en Barcelona: precio y freelance vs. agencia
@@ -61,7 +62,7 @@ Además de la tarea del día:
 - [ ] Enlazado interno: enlaces contextuales de artículos a servicios y entre servicios relacionados
 - [ ] Diseño: página de contacto con más confianza (qué pasa tras enviar, plazos, llamada de 30 minutos)
 - [ ] Artículo: guía de SEO local en Barcelona y ficha de Google Business
-- [ ] Imagen para redes (Open Graph) propia por artículo y por servicio
+- [ ] Imagen para redes (Open Graph) propia por servicio (los artículos ya la tienen desde el PR #31)
 - [x] 2026-12-20 · Rendimiento: LCP de la home en móvil = primer pintado, 0,8–1,1 s en producción (PR #16)
 
 - [ ] BLOQUEADA hasta recibir los datos del usuario (saltar en la rutina) · GEO (auditoría): nombres, trayectoria, foto y LinkedIn de los dos socios en /nosotros; autor en los artículos con marcado Person; sameAs con los perfiles sociales; dirección o zona de servicio en web y datos estructurados

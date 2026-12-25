@@ -4,11 +4,15 @@ import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Container from "@/components/ui/Container";
-import AbstractVisual from "@/components/ui/AbstractVisual";
 import JsonLd, { breadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { blogPosts, getPostBySlug, postsByDate, type ContentBlock } from "@/lib/blog";
 import { getPlanByCode, priceSuffix } from "@/lib/portfolio";
-import { fitDescription, ogImages, siteUrl } from "@/lib/site";
+import { fitDescription, siteUrl } from "@/lib/site";
+
+/** "Qué determina el precio" → "que-determina-el-precio" (ancla del índice). */
+function anchor(text: string) {
+  return text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+}
 
 export function generateStaticParams() {
   return blogPosts.map((post) => ({ slug: post.slug }));
@@ -39,7 +43,6 @@ export async function generateMetadata({
       url: `/blog/${post.slug}`,
       publishedTime: post.date,
       modifiedTime: post.updated ?? post.date,
-      images: ogImages,
     },
   };
 }
@@ -49,7 +52,11 @@ function Block({ block }: { block: ContentBlock }) {
     return <p className="text-[1.05rem] leading-relaxed text-ink">{block}</p>;
   }
   if (block.type === "h2") {
-    return <h2 className="!mt-12 font-display text-2xl font-bold tracking-tight">{block.text}</h2>;
+    return (
+      <h2 id={anchor(block.text)} className="!mt-12 scroll-mt-28 font-display text-2xl font-bold tracking-tight">
+        {block.text}
+      </h2>
+    );
   }
   if (block.type === "answer") {
     return (
@@ -182,6 +189,7 @@ export default async function BlogPostPage({
   const { slug } = await params;
   const post = getPostBySlug(slug);
   if (!post) notFound();
+  const toc = post.content.flatMap((b) => (typeof b !== "string" && b.type === "h2" ? [b.text] : []));
 
   const related = [
     ...postsByDate.filter((p) => p.slug !== post.slug && p.category === post.category),
@@ -218,9 +226,31 @@ export default async function BlogPostPage({
 
         <section className="py-16">
           <Container>
-            <div className="mx-auto aspect-[16/7] max-w-3xl overflow-hidden rounded-2xl">
-              <AbstractVisual variant={post.variant} />
-            </div>
+            {/* Portada generada con la marca (la misma imagen que se comparte en redes) */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={`/blog/${post.slug}/opengraph-image`}
+              alt=""
+              width={1200}
+              height={630}
+              className="mx-auto aspect-[1200/630] w-full max-w-3xl rounded-2xl object-cover"
+            />
+
+            {toc.length > 2 && (
+              <nav aria-label="En este artículo" className="mx-auto mt-10 max-w-2xl rounded-2xl border border-line p-6 md:p-7">
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-violet">En este artículo</p>
+                <ol className="mt-4 space-y-2.5">
+                  {toc.map((h, i) => (
+                    <li key={h} className="flex gap-3 text-[0.95rem]">
+                      <span className="font-mono text-xs leading-6 text-graphite">{String(i + 1).padStart(2, "0")}</span>
+                      <a href={`#${anchor(h)}`} className="text-ink underline-offset-4 transition-colors hover:text-violet hover:underline">
+                        {h}
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </nav>
+            )}
 
             <div className="mx-auto mt-12 max-w-2xl space-y-6">
               {post.content.map((block, i) => (
@@ -268,10 +298,17 @@ export default async function BlogPostPage({
             <div className="mt-10 grid grid-cols-1 gap-8 sm:grid-cols-2">
               {related.map((p) => (
                 <Link key={p.slug} href={`/blog/${p.slug}`} className="group">
-                  <div className="aspect-[16/9] overflow-hidden rounded-2xl">
-                    <div className="h-full w-full transition-transform duration-500 group-hover:scale-105">
-                      <AbstractVisual variant={p.variant} />
-                    </div>
+                  <div className="aspect-[1200/630] overflow-hidden rounded-2xl">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={`/blog/${p.slug}/opengraph-image`}
+                      alt=""
+                      width={1200}
+                      height={630}
+                      loading="lazy"
+                      decoding="async"
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
                   </div>
                   <span className="mt-4 inline-block text-xs font-medium text-violet">
                     {p.category}
@@ -292,7 +329,7 @@ export default async function BlogPostPage({
             description: post.excerpt,
             datePublished: post.date,
             dateModified: post.updated ?? post.date,
-            image: `${siteUrl}/opengraph-image`,
+            image: `${siteUrl}/blog/${post.slug}/opengraph-image`,
             inLanguage: "es-ES",
             mainEntityOfPage: `${siteUrl}/blog/${post.slug}`,
             author: { "@type": "Organization", name: "Dos Studio", url: siteUrl },

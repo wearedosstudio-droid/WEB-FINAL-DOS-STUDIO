@@ -4,7 +4,6 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Container from "@/components/ui/Container";
 import PageHero from "@/components/ui/PageHero";
-import AbstractVisual from "@/components/ui/AbstractVisual";
 import { postsByDate } from "@/lib/blog";
 
 export const metadata: Metadata = {
@@ -42,10 +41,17 @@ export default function BlogPage() {
             <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3">
               {postsByDate.map((post) => (
                 <Link key={post.slug} href={`/blog/${post.slug}`} className="group">
-                  <div className="aspect-[4/3] overflow-hidden rounded-2xl">
-                    <div className="h-full w-full transition-transform duration-500 group-hover:scale-105">
-                      <AbstractVisual variant={post.variant} />
-                    </div>
+                  <div className="aspect-[1200/630] overflow-hidden rounded-2xl">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={`/blog/${post.slug}/opengraph-image`}
+                      alt=""
+                      width={1200}
+                      height={630}
+                      loading="lazy"
+                      decoding="async"
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
                   </div>
                   <div className="mt-4 flex items-center gap-3 text-xs text-graphite">
                     <span className="font-medium text-violet">{post.category}</span>
