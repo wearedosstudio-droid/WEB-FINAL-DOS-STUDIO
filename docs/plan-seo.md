@@ -54,7 +54,7 @@ Además de la tarea del día:
 - [x] 2026-12-20 · Blog: listado ordenado por fecha, fecha de actualización visible y en el sitemap; artículos relacionados de la misma categoría primero (PR #18)
 - [x] 2026-12-24 · SEO: página de servicio como "Agencia SEO en Barcelona desde 390 €/mes"; guía (qué hace una agencia SEO, SEO local en Barcelona con barrios, GEO para buscadores con IA, cómo elegir agencia), FAQ de precio, SEO local y GEO, textos en español de España; sin pregunta de precio duplicada en los servicios (PR #29)
 - [x] 2026-12-25 · Diseño del blog: portada generada con la marca para cada artículo (también imagen para redes y en BlogPosting), índice de contenidos con anclas, portadas en el listado y en "Sigue leyendo" (PR #31)
-- [ ] Blog: listado con artículo destacado y filtro por categoría
+- [x] 2026-12-26 · Blog: listado con artículo destacado (el más reciente), filtro por categoría con contador y ?categoria= compartible (todos los artículos en el HTML para buscadores) y datos estructurados Blog (PR #32)
 - [ ] Home: sección "Agencia de marketing digital en Barcelona: qué hacemos y para quién" con búsquedas clave
 - [ ] Artículo: diseño web para pymes en Barcelona
 - [ ] Artículo: community manager en Barcelona: precio y freelance vs. agencia
